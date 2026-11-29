@@ -15861,8 +15861,36 @@
       "path": "content/2026-11-27_x_yes-all-of-this-is-assuming-valid-ideas.md",
       "sha256": "2e932b20ae9feeab713143ebfcdd16142fdc4102c6d2bf123175378f0014839e",
       "source": "x"
+    },
+    {
+      "created_at": "2026-11-28T19:44:25.000Z",
+      "id": "2126764168296743084",
+      "path": "content/2026-11-28_x_100-i-call-that-preventive-removal-it-requires.md",
+      "sha256": "595b9f05c8b944238c08d12bb8476d0c4c98e7e6f5cc81515665f11e29355860",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-28T18:36:18.000Z",
+      "id": "2126747023345082733",
+      "path": "content/2026-11-28_x_knowing-how-to-remove-bad-code-is-becoming.md",
+      "sha256": "0d03462e33f19cfb155514809f2881359e1cf88e1e950ca849c249eabe06c800",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-28T23:08:20.000Z",
+      "id": "2126815483634880878",
+      "path": "content/2026-11-28_x_see-this.md",
+      "sha256": "753699a5c5d6b79349d4b58bf1eee8c0d4b7aa0419db28ef9fe2381976002147",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-29T06:26:50.000Z",
+      "id": "2126925838390358064",
+      "path": "content/2026-11-29_x_bad-code-is-code-that-increases-your-future.md",
+      "sha256": "938a2f2f68edb527cf60b194bdab793a89417d4eeed217b513f3170e0e1d2ef4",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-11-28T10:56:04Z",
+  "updated_at": "2026-11-29T10:54:02Z",
   "version": 1
 }
