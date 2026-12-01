@@ -15891,10 +15891,164 @@
       "source": "x"
     },
     {
+      "created_at": "2026-11-30T22:41:32.000Z",
+      "id": "2127533517055918425",
+      "path": "content/2026-11-30_x_anthropic-is-actually-very-open-with-their-agents.md",
+      "sha256": "974ae312da6ac47656e865339938c33a318c76a975ec8e9c420e96c96f633e05",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:51.000Z",
+      "id": "2127474707763171719",
+      "path": "content/2026-11-30_x_as-a-former-l8-principal-engineer-at-meta.md",
+      "sha256": "d28110b4c2b9d0c7bbba85cf0cbdcbcaa8bd510d1209cf3e103ddbc95f93ea88",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:52.000Z",
+      "id": "2127474713727512691",
+      "path": "content/2026-11-30_x_built-in-event-driven-automation-allows-infinitary-to.md",
+      "sha256": "d000862df0477c1d295b09d990438ca0f187e338bfa97d82723e108d8463429b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:51.000Z",
+      "id": "2127474705703780356",
+      "path": "content/2026-11-30_x_chat-ui-also-doesnt-work-at-high-velocity.md",
+      "sha256": "63b0e345cc410435173d21f1f04daaf3c31aff6a2a5723a5e28fa26a5fdcd6f7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:38:25.000Z",
+      "id": "2127487433222828294",
+      "path": "content/2026-11-30_x_feel-free-to-make-use-of-it-in.md",
+      "sha256": "2ba1f7832e0e186934320e68e3f5ceec3ce4b1b2ff871b0305bfddc1a93616e5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:25:18.000Z",
+      "id": "2127484132259516909",
+      "path": "content/2026-11-30_x_great-question-there-are-a-few-things-providing.md",
+      "sha256": "37ea879636152d938f35ee14f8be725c4492111255e32f10502566d96ea79804",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:21:41.000Z",
+      "id": "2127483221151727731",
+      "path": "content/2026-11-30_x_haha-it-grew-on-me-quick-enough.md",
+      "sha256": "4048577ea5ed66463a4db5c3eb0cc8f32e5fe361ded816480d8f4d7c4bf363b6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:03:36.000Z",
+      "id": "2127478669077778517",
+      "path": "content/2026-11-30_x_haha-yup-thats-the-pain-i-felt-and.md",
+      "sha256": "34128580ec5c00630b1488016918af86feb7f863f540fa7a26bd8197f8c3c151",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:52.000Z",
+      "id": "2127474709679980573",
+      "path": "content/2026-11-30_x_i-believe-its-important-for-ambitious-individuals-to.md",
+      "sha256": "487a7fd954b6965c5656873fc04d1c329c08ec304d54d3e8942d99b39b23bacf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:50.000Z",
+      "id": "2127474701236941278",
+      "path": "content/2026-11-30_x_i-left-my-20-yrs-of-big-tech.md",
+      "sha256": "f0f765810e25e456851334f9131814aee31980c615f111d65cc1eeb469165d38",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:20:22.000Z",
+      "id": "2127482890724553194",
+      "path": "content/2026-11-30_x_i-recommend-a-gradual-transition-so-you-dont.md",
+      "sha256": "bf758571b19bc33c69c3450ed8d64aede6c923e151f092d2158e945e3018780d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:21:03.000Z",
+      "id": "2127483064309985382",
+      "path": "content/2026-11-30_x_i-recommend-a-gradual-transition-so-you-dont_09985382.md",
+      "sha256": "e6aa0b4025a1647d516ec96be4343d2efdd527a958264683cc5069ece51d4762",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T20:33:08.000Z",
+      "id": "2127501201663283497",
+      "path": "content/2026-11-30_x_i-recommend-a-gradual-transition-so-you-dont_63283497.md",
+      "sha256": "d68f1d1d924590b553a9a37ae8cc75c740c72f2dfbd3bc10bf1589418812f51c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:50.000Z",
+      "id": "2127474703652868134",
+      "path": "content/2026-11-30_x_infinitary-is-an-agent-harness-built-for-the.md",
+      "sha256": "f4eb1d0d0f514c01496c48e389522ddfd0b468477184968e98d91786aa1aa1d8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:54.000Z",
+      "id": "2127474719096246497",
+      "path": "content/2026-11-30_x_infinitary-is-free-and-open-source-that-is.md",
+      "sha256": "935f59930c3c2f4e37ee5a7816b1f765c7958ddceb161814ecb29119dd11ff4a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:53.000Z",
+      "id": "2127474717649227930",
+      "path": "content/2026-11-30_x_infinitary-thinks-fast-and-slow-its-designed-with.md",
+      "sha256": "e4fefdac6fcf9f60f5d7c41f1a0c419ec8e8fa9d60ad7d2399ea28d0690e15ca",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T23:08:46.000Z",
+      "id": "2127540368359203216",
+      "path": "content/2026-11-30_x_is-it-because-the-crewmate-is-still-working.md",
+      "sha256": "73140b0fcbed89aa76096e7648c2b33e8c0346246a29a3899d340218aac6d5a2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T22:14:41.000Z",
+      "id": "2127526760237658156",
+      "path": "content/2026-11-30_x_it-only-supports-providers-whose-tos-allow-3rd.md",
+      "sha256": "401f691b26d576a60235cfba4ee4d1119bed91811584c1fcd20a8480f524d885",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:57:25.000Z",
+      "id": "2127477115008544929",
+      "path": "content/2026-11-30_x_its-a-separate-system-but-if-youv-been.md",
+      "sha256": "76ecf07a81b34920c07776a1c14abc2158ea99e87e3e8a18f0448012c064523e",
+      "source": "x"
+    },
+    {
       "created_at": "2026-11-30T01:06:50.000Z",
       "id": "2127207694906097953",
       "path": "content/2026-11-30_x_lol-this-is-genius-get-ai-reply-bots.md",
       "sha256": "7c629f8f3e02c2317159e81ee3b3c89c982e5844b3fe8cf78873c9876ce94884",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:55:41.000Z",
+      "id": "2127491778391818562",
+      "path": "content/2026-11-30_x_oh-you-dont-want-to-hear-what-i.md",
+      "sha256": "f174e06a6dcd4cda55290a976e2d28a7bf1d828f4677349abb3e7f0976ee7e24",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T20:34:07.000Z",
+      "id": "2127501451534778671",
+      "path": "content/2026-11-30_x_thank-you-just-want-to-stay-focused-on.md",
+      "sha256": "43af64234090865ab1bfab0efb462be666ce68715f4fe251ce330b384acca567",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:34:47.000Z",
+      "id": "2127486518323470665",
+      "path": "content/2026-11-30_x_thanks-alex.md",
+      "sha256": "dda09d7dd6b6d32a0ff8fcb671f5dc12bb09b49c638a548f7c8dbef34b5716f9",
       "source": "x"
     },
     {
@@ -15903,8 +16057,274 @@
       "path": "content/2026-11-30_x_thanks-for-the-shout.md",
       "sha256": "5e9a3590135afc590cb000090c043284e2dcb0b08f00893ba5a5291daf4df4dc",
       "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T22:07:59.000Z",
+      "id": "2127525073062068478",
+      "path": "content/2026-11-30_x_thanks-good-feedback.md",
+      "sha256": "6803fd2b334ed3de9db7aa16805123b9106737169b9bb5737911234d323b0dd6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T20:07:40.000Z",
+      "id": "2127494793085510059",
+      "path": "content/2026-11-30_x_thanks-jalal-yup-infinitary-allows-you-to-connect.md",
+      "sha256": "03afce849ab71c304111873476aa98878fbc0d08ae48c454dbe24ca988db56c0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:35:13.000Z",
+      "id": "2127486628516220985",
+      "path": "content/2026-11-30_x_thanks-steve.md",
+      "sha256": "74269023ef5ed344e0fe8e34d90849b1de6ea215e748a42d16f1cd393decb392",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:18:48.000Z",
+      "id": "2127482496912961957",
+      "path": "content/2026-11-30_x_thats-the-plan.md",
+      "sha256": "03c5cab9873f785e902aa830a0b6de39b1a297d9baf9dc992ce4efbb827877ae",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:29:55.000Z",
+      "id": "2127485293972574632",
+      "path": "content/2026-11-30_x_those-20-yrs-are-not-gone-they-are.md",
+      "sha256": "a306126ed2eff91f51ba4efe0760d4efaac86cab3f4979f4df14614a98261641",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:52.000Z",
+      "id": "2127474711743648127",
+      "path": "content/2026-11-30_x_to-leverage-the-diverse-set-of-ai-models.md",
+      "sha256": "0919226bfea2fac4f25a0baac677646aae3c6d8a678bfaa22693bbf06b05f721",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T18:47:53.000Z",
+      "id": "2127474715921109040",
+      "path": "content/2026-11-30_x_were-in-an-era-of-personal-software-every.md",
+      "sha256": "eff7c3451100294cdec728b975921b10b8368a686a72e5eb15c8e55720dab920",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:57:50.000Z",
+      "id": "2127492318597189822",
+      "path": "content/2026-11-30_x_when-things-are-genuinely-ambiguous-it-comes-back.md",
+      "sha256": "d68ef7af822310bae31c4b1f8614632f756525c6b6965257442c2bad0b925cca",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T20:32:01.000Z",
+      "id": "2127500921131483350",
+      "path": "content/2026-11-30_x_will-have-to-see-what-happens-on-dec.md",
+      "sha256": "1e01d94464a42c765c09beb894671c793f10ba0b21adda415ebef445c6617b4a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T19:29:14.000Z",
+      "id": "2127485120638849293",
+      "path": "content/2026-11-30_x_yes-i-actually-tried-very-hard-to-just.md",
+      "sha256": "b6bb48158f2d0c17df477a33bd787b8bc14d7783fb76ca8f2859e963625ea2fa",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T20:33:39.000Z",
+      "id": "2127501331250430435",
+      "path": "content/2026-11-30_x_yes-you-can.md",
+      "sha256": "a653d47f9593e6bbaca4eb0a898a9bba34db583da1aa5ab7b0b2d32de18d04ae",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T21:40:11.000Z",
+      "id": "2127518074794611177",
+      "path": "content/2026-11-30_x_yes.md",
+      "sha256": "eaaec45e1e142740fe20389fe4bee73b78d56fca0f45f168db34f0ed075a3c7f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-11-30T20:34:59.000Z",
+      "id": "2127501667071578185",
+      "path": "content/2026-11-30_x_you-definitely-dont-need-multiple-accounts-to-benefit.md",
+      "sha256": "08bb6b4b6f6ddfc366bc9f404e6c3503e186a0bd270136ff3e9aa4bb9f4f1f62",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T00:58:03.000Z",
+      "id": "2127567873128505396",
+      "path": "content/2026-12-01_x_a-desktop-is-better-setup-to-fully-leverage.md",
+      "sha256": "30e3f913f07fae00a204dd8b3cfb0bed4e5aa80a3dc94e7dda3ed6b390a77d55",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T07:05:47.000Z",
+      "id": "2127660416033792197",
+      "path": "content/2026-12-01_x_about-10-of-the-time-i-work-with.md",
+      "sha256": "9ebd0cec224b92d914fda0bcc22a4bc0c0a43775152f0781560d6f4202f6c507",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T04:43:46.000Z",
+      "id": "2127624674670756234",
+      "path": "content/2026-12-01_x_antigravity-can-now-be-used-in-almost-every.md",
+      "sha256": "7f1d07390d7c0da616d19c4bd4361cc514379d9ad8709f3c38d101b7d516d288",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T03:15:15.000Z",
+      "id": "2127602399200326028",
+      "path": "content/2026-12-01_x_can-you-click-on-the-two-messages-right.md",
+      "sha256": "4a03b43cf5ef87e839ea1afeb6be1d4035f3a658a2d6b8cc3d241e2eded85225",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T10:27:22.000Z",
+      "id": "2127711145750618131",
+      "path": "content/2026-12-01_x_claude-in-infinitary-is-done-in-a-way.md",
+      "sha256": "ad8b080aaf758b5fd5f0cbe9bef112e6562e145d01ee17bc747f1a6c08af76ea",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T09:20:05.000Z",
+      "id": "2127694210526757071",
+      "path": "content/2026-12-01_x_coming-very-soon-google-just-changed-their-terms.md",
+      "sha256": "342ea7157cf24c0c5c6f39dd9289f0cb20e40162353bdbe45f1f4b27382eac32",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T01:34:07.000Z",
+      "id": "2127576948427866614",
+      "path": "content/2026-12-01_x_definitely-on-the-roadmap.md",
+      "sha256": "19a93506342b5f1842ffa8f24d71ff6fb3a7221143df1a66fa66ab11c01dce3f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T02:09:51.000Z",
+      "id": "2127585941984587954",
+      "path": "content/2026-12-01_x_great-to-hear-it-clicks-easily.md",
+      "sha256": "1c8b603c8734d521f5801060f270c58ac637abfc3aeaf9031b1a18a38beaad76",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T05:21:05.000Z",
+      "id": "2127634065268543731",
+      "path": "content/2026-12-01_x_great-to-hear-it-ll-be-an-awesome.md",
+      "sha256": "8b6c9b2a5d1630c3b7ee80d66cd3b4186599f36af520feb3cce199a5e5dc462d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T05:19:23.000Z",
+      "id": "2127633639689376250",
+      "path": "content/2026-12-01_x_great-to-hear-the-aesthetics-resonate.md",
+      "sha256": "9354091386eddc93cabc19e34665a74fe46ffd0d5a04ab099687aa74922e3256",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T01:52:59.000Z",
+      "id": "2127581697764200880",
+      "path": "content/2026-12-01_x_great-to-hear.md",
+      "sha256": "fc87173bba27f8c18fc56babbd6dc2b0bbc5192b0c75d3e6dfc1201633b50574",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T00:58:36.000Z",
+      "id": "2127568009082679576",
+      "path": "content/2026-12-01_x_i-havent-built-a-native-migration-path-yet.md",
+      "sha256": "1ebcc2e2932c504becd52944a1f4e53a6e83eae78cb5bc69ce43be3c97f0f7a3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T00:50:37.000Z",
+      "id": "2127566001206424004",
+      "path": "content/2026-12-01_x_i-recommend-a-gradual-transition-so-you-dont.md",
+      "sha256": "51010bc02570d51c2c4a84501b6cca0604dd0629231c0f3b193c078436a82410",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T00:49:18.000Z",
+      "id": "2127565668572938745",
+      "path": "content/2026-12-01_x_its-a-gray-area-with-anthropic-tos-so.md",
+      "sha256": "11c93aea54ef9254cb0e0f49d1463676c20561d1a5220b93a23a4829004948dd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T01:16:59.000Z",
+      "id": "2127572637878820883",
+      "path": "content/2026-12-01_x_oh-good-catch-its-the-default-window-background.md",
+      "sha256": "e61b9befdddfd6b5b91fcb6739fdda7df715ec90fd5e18fa005b7eaa98b20dc3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T00:54:43.000Z",
+      "id": "2127567033999221245",
+      "path": "content/2026-12-01_x_right-i-havent-built-a-native-migration-path.md",
+      "sha256": "f813b1beff895e9b0754a295bf950d872834adb3f725169428dc7eabbd26b6e2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T02:09:57.000Z",
+      "id": "2127585964738695222",
+      "path": "content/2026-12-01_x_rt-started-using-infinitary-right-after-this-mornings.md",
+      "sha256": "ff9d73babdb87506c6e46aaa25f4fe01d373cbc71bcd16adb98b6cee29139825",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T05:19:41.000Z",
+      "id": "2127633714599661941",
+      "path": "content/2026-12-01_x_rt-very-impressed-with-its-making-me-want.md",
+      "sha256": "e2cf5a1bd877f8a42f0c77c5efa6d5dedc47414101060a3c92b1c01aaa05a4c0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T02:25:19.000Z",
+      "id": "2127589834672026002",
+      "path": "content/2026-12-01_x_seems-something-s-not-running-properly-there-can.md",
+      "sha256": "eec846b073507720f3924d2e0fb84883ab01ab10199e8872738b7e038d9ba617",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T09:33:30.000Z",
+      "id": "2127697588925432257",
+      "path": "content/2026-12-01_x_thanks-good-news-theres-a-new-icon-coming.md",
+      "sha256": "44ff7751bc1bbe8eefb81fb9e58598391f51390dab0e7515e925f6996142de9e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T04:39:45.000Z",
+      "id": "2127623665395343589",
+      "path": "content/2026-12-01_x_thanks-is-your-device-or-claude-managed-by.md",
+      "sha256": "1a6d85af5ab19c88d140aeddd9ae645abb2be9f577fbbbfe6de4ebb7ade27793",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T10:31:49.000Z",
+      "id": "2127712263931105783",
+      "path": "content/2026-12-01_x_untitled.md",
+      "sha256": "eba01547e0de16d058f1cf6c90ac855e242a58b34d7fb5155fe895f89da332cf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T07:24:24.000Z",
+      "id": "2127665100903600544",
+      "path": "content/2026-12-01_x_work-life-balance.md",
+      "sha256": "7e7a8dc0e93e7b394c8e902e57e75e28bd8e9960c6a9161b0db5792ba9509cbe",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T05:37:11.000Z",
+      "id": "2127638117306003859",
+      "path": "content/2026-12-01_x_yes-as-long-as-you-are-running-agy.md",
+      "sha256": "66536da347bcbad3d10a4dacfbcd1281642c239c7acc55f64e04a6213711c7b9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T05:42:36.000Z",
+      "id": "2127639478953197846",
+      "path": "content/2026-12-01_x_yes-there-s-a-link-to-request-from.md",
+      "sha256": "a2b385b9937285d1c3ce20c60025c9085636e42c10387426b0d970cca674d117",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-11-30T10:50:09Z",
+  "updated_at": "2026-12-01T10:48:43Z",
   "version": 1
 }
