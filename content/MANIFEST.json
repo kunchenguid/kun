@@ -16157,6 +16157,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-01T20:31:02.000Z",
+      "id": "2127863060773937565",
+      "path": "content/2026-12-01_x_a-good-agent-harness-should-be-able-to.md",
+      "sha256": "47e760429eb65a18995226bd3208ab434b186c889790d0cd2fc0d23498e0fe2e",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-01T07:05:47.000Z",
       "id": "2127660416033792197",
       "path": "content/2026-12-01_x_about-10-of-the-time-i-work-with.md",
@@ -16168,6 +16175,13 @@
       "id": "2127624674670756234",
       "path": "content/2026-12-01_x_antigravity-can-now-be-used-in-almost-every.md",
       "sha256": "7f1d07390d7c0da616d19c4bd4361cc514379d9ad8709f3c38d101b7d516d288",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T21:58:59.000Z",
+      "id": "2127885196443959658",
+      "path": "content/2026-12-01_x_by-default-it-should-be-able-to-route.md",
+      "sha256": "ca47541ce3f67d99304e32bb8d2ece535cfba8819eb8092c286a73f955d39478",
       "source": "x"
     },
     {
@@ -16199,6 +16213,20 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-01T20:38:34.000Z",
+      "id": "2127864957610217598",
+      "path": "content/2026-12-01_x_definitely-will.md",
+      "sha256": "4ee8549fb6ebb06b41ccc934354aa52ca34c1622d2e5f6316e33fa49c144e8c0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T18:51:37.000Z",
+      "id": "2127838044602712132",
+      "path": "content/2026-12-01_x_good-signal-were-onto-something.md",
+      "sha256": "d247c67476aa78ab7d10ac683d834afa227f21fa4c72e491d663f1289f01a11f",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-01T02:09:51.000Z",
       "id": "2127585941984587954",
       "path": "content/2026-12-01_x_great-to-hear-it-clicks-easily.md",
@@ -16217,6 +16245,13 @@
       "id": "2127633639689376250",
       "path": "content/2026-12-01_x_great-to-hear-the-aesthetics-resonate.md",
       "sha256": "9354091386eddc93cabc19e34665a74fe46ffd0d5a04ab099687aa74922e3256",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T16:27:41.000Z",
+      "id": "2127801822584967366",
+      "path": "content/2026-12-01_x_great-to-hear-yup-that-s-the-powerful.md",
+      "sha256": "b70f03ff0fb977a4ab1e103b11fc55a8df1f6011ea564c64e2a92c9c6df955e2",
       "source": "x"
     },
     {
@@ -16241,10 +16276,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-01T21:57:42.000Z",
+      "id": "2127884870743728369",
+      "path": "content/2026-12-01_x_it-should.md",
+      "sha256": "57d65b9ff45a6968f9b1a5d35878bae294414d7e3dfe0e65cc184e7dd5b6bde2",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-01T00:49:18.000Z",
       "id": "2127565668572938745",
       "path": "content/2026-12-01_x_its-a-gray-area-with-anthropic-tos-so.md",
       "sha256": "11c93aea54ef9254cb0e0f49d1463676c20561d1a5220b93a23a4829004948dd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T19:18:41.000Z",
+      "id": "2127844855535829304",
+      "path": "content/2026-12-01_x_jeff-bezos-heres-a-1-1t-param-model.md",
+      "sha256": "b534e98bbb97533c38a1dbb36811fe80a56fd357a14c3f0dc03d52d73ac99da5",
       "source": "x"
     },
     {
@@ -16255,10 +16304,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-01T21:34:21.000Z",
+      "id": "2127878997153611813",
+      "path": "content/2026-12-01_x_one-of-the-welcome-cards-should-have-offered.md",
+      "sha256": "b3cb4bf5122cb40752296327aa18ecfcd590946feee3a4dddd4d395cce560e9d",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-01T00:54:43.000Z",
       "id": "2127567033999221245",
       "path": "content/2026-12-01_x_right-i-havent-built-a-native-migration-path.md",
       "sha256": "f813b1beff895e9b0754a295bf950d872834adb3f725169428dc7eabbd26b6e2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T18:28:44.000Z",
+      "id": "2127832285978501251",
+      "path": "content/2026-12-01_x_rt-been-loving-s-so-far-he-brought.md",
+      "sha256": "e1bd65088522649720e1ff2b36d463cfb673365ed11ca425eb1ef26b4af81246",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T18:21:31.000Z",
+      "id": "2127830466418139340",
+      "path": "content/2026-12-01_x_rt-guys-i-am-stoked-on-s-its.md",
+      "sha256": "856a81f51ad6ecba37aa2a717056289f75f5a36d064766db686661f6339a0141",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T20:09:12.000Z",
+      "id": "2127857567170965556",
+      "path": "content/2026-12-01_x_rt-i-must-say-i-am-loving-theres.md",
+      "sha256": "9fd83950914dee4a9e701da0e74922f6548844cea745f1922ade1d4047f0c88a",
       "source": "x"
     },
     {
@@ -16283,6 +16360,27 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-01T18:27:57.000Z",
+      "id": "2127832089169158416",
+      "path": "content/2026-12-01_x_sidebar-doesnt-work-at-my-scale.md",
+      "sha256": "b957e2cf594cd58a2958c4ce37ae0836c4d5c7f090bdefb754274b92decd5c2e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T16:11:56.000Z",
+      "id": "2127797855662612550",
+      "path": "content/2026-12-01_x_thank-you-sharing-feedback-and-ideas-on-how.md",
+      "sha256": "0c63d9bc2ea9b81d98359a25c6f6b86f226ef2459d0addfb5704f6dc78ed4e21",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T17:59:54.000Z",
+      "id": "2127825026397470812",
+      "path": "content/2026-12-01_x_thanks-divya-hope-itll-be-helpful.md",
+      "sha256": "e74c037b2a124596774b9ed573c6402d1c80a23929a534be4b53b63dcc5cd79a",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-01T09:33:30.000Z",
       "id": "2127697588925432257",
       "path": "content/2026-12-01_x_thanks-good-news-theres-a-new-icon-coming.md",
@@ -16301,6 +16399,34 @@
       "id": "2127712263931105783",
       "path": "content/2026-12-01_x_untitled.md",
       "sha256": "eba01547e0de16d058f1cf6c90ac855e242a58b34d7fb5155fe895f89da332cf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T18:28:42.000Z",
+      "id": "2127832277841522821",
+      "path": "content/2026-12-01_x_untitled_41522821.md",
+      "sha256": "c752343d3e59e67b8846af636149dfb00e99457355c04cca7fa4da34c8bd591e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T20:09:16.000Z",
+      "id": "2127857583474258128",
+      "path": "content/2026-12-01_x_untitled_74258128.md",
+      "sha256": "401247b47ed6e6dad435aa363d2ef85b868fe7746a679b6ecb27ba522067ea24",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T18:21:28.000Z",
+      "id": "2127830457698095178",
+      "path": "content/2026-12-01_x_untitled_98095178.md",
+      "sha256": "08f213b3697fa34a6e72395e03d6d36e8df8d95b69a9cdc607d5f64f67089279",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T20:42:54.000Z",
+      "id": "2127866049219743951",
+      "path": "content/2026-12-01_x_when-this-was-first-built-an-early-alpha.md",
+      "sha256": "e0b30e03b411f7c059f49895d1be7ece24418a7932ce009ca992faf5304fa358",
       "source": "x"
     },
     {
@@ -16323,8 +16449,43 @@
       "path": "content/2026-12-01_x_yes-there-s-a-link-to-request-from.md",
       "sha256": "a2b385b9937285d1c3ce20c60025c9085636e42c10387426b0d970cca674d117",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T20:43:35.000Z",
+      "id": "2127866220720562397",
+      "path": "content/2026-12-01_x_yes-try-something-like-this-prompt-i-have.md",
+      "sha256": "ab31896ff896b01faa6b72224f3918866c9b7e616f2745a3a211986ca17dc1f8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-01T21:23:43.000Z",
+      "id": "2127876320445227175",
+      "path": "content/2026-12-01_x_yup-when-what-sits-behind-the-window-is.md",
+      "sha256": "32c2587efb63c4cd8dde37759e8f6c2530a09fff4f2653856f69a39e9b72a36e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T08:38:33.000Z",
+      "id": "2128046146014884023",
+      "path": "content/2026-12-02_x_rt-just-tried-love-the-studio-idea-from.md",
+      "sha256": "dd41fdaca61a1025dfa63ba801674630f15760ee0038e4e2e7cc9ea621d7d953",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T06:16:30.000Z",
+      "id": "2128010400528802092",
+      "path": "content/2026-12-02_x_somehow-people-chose-a-terrible-term-software-factory.md",
+      "sha256": "c8934478547b24855da7b0b94d005b354be801e7edc780785555fd5cf75c6b99",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T08:38:24.000Z",
+      "id": "2128046112154206409",
+      "path": "content/2026-12-02_x_team-level-capabilities-are-not-here-yet-but.md",
+      "sha256": "abc9c8636a24f19d706fdcbff767c2dce855f5da45f8ba5ca7dcec1c01b727ad",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-01T10:48:43Z",
+  "updated_at": "2026-12-02T10:52:28Z",
   "version": 1
 }
