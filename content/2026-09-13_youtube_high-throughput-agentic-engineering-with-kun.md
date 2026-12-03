@@ -11,1286 +11,1413 @@ title: High Throughput Agentic Engineering with Kun
 
 # High Throughput Agentic Engineering with Kun
 
+## Description
+
+Find everything from me: https://linktr.ee/kunchenguid
+
+my discord server: https://discord.gg/Wsy2NpnZDu
+firstmate: https://github.com/kunchenguid/firstmate
+
+--------
+
+Chapters:
+00:00 Intro
+00:50 Firstmate
+03:37 First task
+04:58 Remove distractions
+06:34 Crewmates
+07:12 Model routing
+11:49 More tasks
+15:56 Task tracking
+22:07 Second mates
+25:31 Interactive prototypes
+29:26 Discord and X relay
+32:49 Context window management
+37:51 Yolo merge vs no mistakes
+40:58 Giving feedback
+43:40 Catching up
+46:41 More decision making
+51:08 PR with no mistakes
+
 ## Transcript
 
 0:00 Hi everyone, or should I say hi
-0:02 captains. Many of you might have already
+0:02 captains? Many of you might have already
 0:04 watched my previous videos because they
 0:06 got more than a million views. If you
-0:08 haven't yet, my name is Kun. I was an L8
-0:11 principal engineer previously at Meta,
-0:13 Microsoft, and Atlassian. My previous
-0:16 videos shared a lot of the basics about
-0:19 agentic engineering. So this time I'm
-0:21 hoping to share a more advanced workflow
-0:24 focusing on high throughput multitasking
-0:27 through a large number of agents. I'll
-0:29 walk through it by just showing you how
-0:31 I get some real work done. Let's jump
-0:33 in. As always, we will start with a
-0:36 clean terminal. And the first thing I'm
-0:37 going to launch is Herder. Herder is
-0:40 basically my new T-Max. Uh it's a
-0:42 multiplexer. It manages all my agent
+0:08 haven't yet, my name is Kuhn. I was an
+0:11 L8 principal engineer previously at
+0:13 Meta, Microsoft, and Atlassian. My
+0:15 previous videos shared a lot of the
+0:18 basics about agentic engineering. So
+0:20 this time I'm hoping to share a more
+0:22 advanced workflow focusing on high
+0:25 throughput multitasking through a large
+0:27 number of agents. I walk through it by
+0:30 just showing you how I get some real
+0:32 work done. Let's jump in.
+0:34 As always, we will start with a clean
+0:36 terminal and the first thing I'm going
+0:37 to launch is Herder.
+0:39 Herder is basically my new tmux. Uh it's
+0:42 a multiplexer. It manages all my agent
 0:44 sessions and allows me to easily
 0:45 navigate between the sessions. You will
 0:47 see that in a bit in this video. And
-0:49 then I'm going to go into my first mate
-0:52 directory. Uh if you haven't heard of
-0:54 first mate yet uh it is a open source
-0:57 project that I created uh it's got quite
-0:59 some popularity uh a lot of people are
-1:01 using this. This is basically my
-1:03 workflow. First mate is the essence of
-1:05 my workflow and uh the core idea is that
-1:09 uh I only talk to one agent which is the
-1:11 first mate and the first mate will
+0:49 then I'm going to go into my FirstMate
+0:52 directory.
+0:53 Uh if you haven't heard of FirstMate
+0:54 yet, uh it is a open source project that
+0:57 I created. Uh it's got quite some
+0:59 popularity. Uh a lot of people are using
+1:01 this. This is basically my workflow.
+1:04 FirstMate is the essence of my workflow
+1:06 and uh the core idea is that uh I only
+1:10 talk to one agent, which is the
+1:11 FirstMate, and the FirstMate will
 1:13 orchestrate all the other agents for me
 1:15 so that I don't have to juggle between
 1:17 all the sessions and context switch all
-1:19 the time. uh is first mate doing that
+1:19 the time. Uh it's FirstMate doing that
 1:21 and you will see that in a bit. Um the
-1:23 way to set up first mate is super easy.
+1:23 way to set up FirstMate is super easy.
 1:25 You just just clone this repo and launch
 1:27 your agent in this repo. Uh so now that
-1:30 I'm in the first mate directory, I just
-1:32 launch my agent. Uh I use pi. Um I I use
-1:35 both pi and cloud code. Uh I basically
-1:38 use cloud code for whenever I want to
-1:40 use an anthropic model uh like opus and
-1:42 fable. And I use pi for everything else
-1:45 because pi uh basically it can use any
-1:48 other model. Uh allows me to switch
+1:30 I'm in the FirstMate directory, I just
+1:32 launch my agent. Uh I use Pi. Um I I use
+1:35 both Pi and Cloud Code. Uh I basically
+1:38 use Cloud Code for whenever I want to
+1:39 use an anthropic model uh like Opus and
+1:42 Fable, and I use Pi for everything else
+1:45 because Pi uh basically it can use any
+1:48 other model, uh allows me to switch
 1:50 between models very easily as well. Uh I
-1:52 actually um right now I'm using grock
+1:52 actually um right now I'm using Grok
 1:54 4.5. Um right now uh as of this day um
-1:58 Grock 4.6 is already available but I
-2:01 actually like 4.5 better because Grock
-2:04 4.5 is uh faster and more efficient and
-2:07 more straight to the point. Uh 4.6 is a
-2:10 little bit like Opus 5. uh it's got uh
-2:13 this weird uh personality where it
-2:16 doesn't quite speak uh like a human. Um
-2:18 so I like 4.5 better. Uh and that's
-2:21 something I recommend in general that
-2:23 when the new model comes out, don't
-2:25 assume the new model is always better
-2:27 than the last. Uh just use it for a bit
-2:29 and get a sense for how the model
-2:31 behaves uh by yourself and uh look at
-2:34 how other people have summarized their
-2:35 learnings as well. Uh so yeah, this is
-2:38 first mate and this agent session is
-2:40 where I literally do everything. All my
-2:43 projects, all my tasks, I just use this
-2:45 single agent session to do it. And maybe
-2:47 to show you what that looks like, I'll
-2:48 just ask first mate list all the
-2:51 projects that we manage through this
-2:53 fleet.
-2:57 Um yeah, and you notice that I use voice
-3:00 input by default. Uh and that's how I
-3:02 work. uh voice input is just faster than
-3:04 uh typing uh most of the time like this
-3:06 kind of natural language prompts. Uh the
-3:09 only case where I don't use voice is
-3:11 when I have to um type a URL or
-3:13 something like that. Yeah. And you can
-3:14 see first mate has already listed all
-3:16 the projects that I currently manage
-3:18 through first mate. Uh it's a lot of
-3:20 projects. Uh right uh this is like how
-3:22 many 36 projects in total. Um so this is
-3:25 uh I do everything uh across these 36
-3:28 projects. I do a lot of tasks. Uh most
+1:58 Grok 4.6 is already but I actually like
+2:02 4.5 better because Grok 4.5 is faster
+2:06 and more efficient and more straight to
+2:08 the point. 4.6 is a little bit like Opus
+2:11 5. It's got this weird personality where
+2:15 it doesn't quite speak like a human. So
+2:19 I like 4.5 better, and that's something
+2:21 I recommend in general that when the new
+2:23 model comes out, don't assume the new
+2:26 model is always better than the last.
+2:28 Just use it for a bit and get a sense
+2:30 for how the model behaves by yourself
+2:33 and look at how other people have
+2:34 summarized their learnings as well.
+2:37 So yeah, this is First Mate, and this
+2:39 agent session is where I literally do
+2:42 everything. All my projects, all my
+2:44 tasks, I just use this single agent
+2:46 session to do it. And maybe to show you
+2:47 what that looks like, I'll just ask
+2:49 First Mate.
+2:50 List all the projects that we managed
+2:52 through this fleet.
+2:57 Yeah, and you notice that I use voice
+3:00 input by default, and that's how I work.
+3:02 Voice input is just faster than typing
+3:05 most of the time, like this kind of
+3:07 natural language prompts.
+3:08 The only case where I don't use voice is
+3:11 when I have to type a URL or something
+3:13 like that. Yeah, and you can see First
+3:15 Mate has already listed all the projects
+3:16 that I currently manage through First
+3:18 Mate. It's a lot of projects, right?
+3:21 This is like how many? 36 projects in
+3:24 total.
+3:24 So this is I do everything across these
+3:27 36 projects. I do a lot of tasks. Most
 3:30 of these are open source projects that I
-3:32 uh published. Some of them are private
-3:34 projects as well. And I do everything
-3:36 just through first mates. And to show
-3:37 you how I do that, uh maybe I just like
-3:39 walk through some real tasks. Uh the
-3:41 first thing I probably want to do is u
-3:43 this project called backpass. Um
-3:46 backpass is a um tool that you can use
-3:49 to help you improve your agent um
-3:53 agents.mmd or cloth.md. The way this
-3:56 tool works is that it will analyze all
-3:58 your agent sessions in the past and use
-4:00 that to detect what can we improve about
-4:04 your agents.mmd and cloud.md so that
-4:06 your agents can work better next time.
-4:09 Um, and this tool uh I'll probably do a
-4:11 dedicated video about this in the
-4:13 future. Uh, but right now I just want to
-4:15 do one improvement which is uh something
-4:18 I'll just tell first mate. Hey first
-4:20 mate, previously we planned an idea for
-4:23 backpass which is to allow backpass to
-4:26 collect agent sessions across multiple
-4:28 remote machines. Um uh I think the plan
-4:30 is already there. Can we pull that out
-4:33 and then dispatch a crew mate to work on
-4:35 that?
-4:38 All right. Uh so that's how I uh ask
-4:41 first mate to do one task. Uh and first
-4:43 mate will look into um the projects uh
-4:46 and figure out which project this is
-4:48 about and how to uh find the previously
-4:52 um already made plan and use that to
-4:54 delegate to another implement uh agent
-4:57 to do it. Um you will notice that um
-5:00 first made agent is already working. Um
-5:02 but we don't see any tool calls. We
-5:04 don't see anything in in this uh pi
-5:06 agent terminal, right? Um and the uh and
-5:09 the only thing we see is this little
-5:11 boat uh that is like floating around and
-5:13 sometimes the agent uh chain of thoughts
-5:15 is showing up as well but it quickly get
-5:17 dismissed. Um this is done by a custom
-5:21 PI extension that I built. Uh uh it's uh
-5:24 it comes with a first mate repo. Um and
-5:27 the reason I do this is that I really
-5:29 don't need to look at what's the agent
-5:32 is doing. It's making all those tool
-5:33 calls. It's reading files. It's doing
-5:35 this and that. um I don't actually need
-5:38 to know that most of the time those
-5:40 things are distractions and noise. Uh so
-5:42 I built this uh little custom uh
-5:45 extension called com uh com um and this
-5:49 calm uh command in pi will basically
-5:51 allow me to hide all those noise and
-5:54 just show this little boat that I uh can
-5:56 allow me to know the agent is working.
-5:59 It's not stuck. Um, if I do want to see
-6:01 uh what's kind of tool calls were being
-6:03 made, I can just type uh com uh slashcom
-6:07 to toggle uh this uh details. So now I
-6:10 can see, oh, it's making this tool call.
-6:11 It's uh spawning a crew mate, right? Um
-6:14 so yeah, that's what the agent is doing.
-6:16 But most of the time I just turn on com
-6:18 mode and I just uh uh don't need to look
-6:21 at all those noise. Um and then that
-6:24 allows me to focus. that allows me to
-6:26 actually think about what do I actually
-6:28 need to do next, right? Uh so that's
-6:31 what's important in not looking at the
-6:32 tool cost and everything. Um so one
-6:35 thing I do want to uh show here um okay
-6:39 uh first mate said uh it's found uh the
-6:42 plan and dispatched it. Um so now we can
-6:45 see there is a crew mate here uh right
-6:47 uh in the left hand side panel uh where
-6:49 we can look at all the uh sessions all
-6:51 the agents. Uh we can see here there is
-6:53 a backpass SSH u this is basically
-6:56 another terminal tab uh where u another
-6:59 agent has spawn up uh and it's running
-7:01 opus 5 uh it's got the requirements and
-7:04 it's now building the thing uh it's
-7:06 building uh what we uh what I asked this
-7:08 is basically a crew mate uh that's spun
-7:10 up by first mate earlier um and the
-7:13 reason uh we're using opus 5 here is
-7:16 that uh if we look uh if we toggle com
-7:20 mode off uh and Let's see if we can find
-7:23 the uh previous uh tool calls. Um we can
-7:28 probably see that um before first mate
-7:32 decided to um launch the crewmate, it
-7:35 caught a few things. It called this
-7:36 quotota axi uh and it used a skill
-7:40 called quotota array dispatch. Uh this
-7:42 is something that's really important. Uh
-7:44 and uh that's why I want to talk through
-7:46 this. Um, first mate, uh, when first
-7:50 mate is about to dispatch a crewmate to
-7:52 do something, it will look at a bunch of
-7:55 rules to decide which agent and which
-7:57 LLM to use for that crewmate. Um, so let
-8:01 me uh turn this back off and uh let me
-8:03 show you and let me go find the config
-8:06 file. Uh, it's a config file in the
-8:08 config directory called crew
-8:09 dispatch.json.
-8:11 Um, this is my dis uh dispatch rules.
-8:14 You can configure yours. Um, and I
-8:16 actually don't write this rule file by
-8:19 by hand. I ask first mate to uh do this.
-8:22 I just tell firstmate what my
-8:23 preferences are and first mate will
-8:25 configure this file for me. Um, and the
-8:27 rules uh we can look through this for
-8:29 new feature development work on uh this
-8:32 iOS app that I I have always use Fable.
-8:35 Um, Fable is like really good at
-8:37 building good UI. Um, and this iOS app
-8:40 actually uh is a paid app. I really want
-8:42 to make sure it's taken good care of. Uh
-8:45 so I use Fable for that. Um and the task
-8:49 requires uh generating images. Uh if it
-8:52 needs images then I use codeex as the
-8:54 harness and then GPT 5.6 soul. Um codeex
-8:58 has a native tool for generating images
-9:00 because openai has the uh image
-9:02 generation model right. Uh so I use
-9:05 codeex to do that. Um there is also uh
-9:08 when the task is technical product
-9:10 design architecture um or planning work
-9:12 that is like genuinely very difficult.
-9:15 Uh so it's a difficult planning work. I
-9:17 use fable I use uh Kim K3 I use Astra.
-9:22 Uh so I basically allow these three
+3:32 published. Some of them are private
+3:34 projects as well, and I do everything
+3:36 just through First Mate. And to show you
+3:37 how I do that, maybe I just like walk
+3:39 through some real tasks. The first thing
+3:41 I probably want to do is this project
+3:44 called Backpacks.
+3:46 Backpacks is a tool that you can use to
+3:50 help you improve your agent
+3:53 agent.md or cloud.md. The way this tool
+3:56 works is that it will analyze all your
+3:58 agent sessions in the past and use that
+4:01 to detect what can we improve about your
+4:04 agent.md and cloud.md so that your
+4:07 agents can work better next time.
+4:09 Um and this tool I'll probably do a
+4:11 dedicated video about this in the future
+4:13 but right now I just want to do one
+4:15 improvement which is something I'll just
+4:18 tell first mate.
+4:20 Hey first mate, previously we planned an
+4:22 idea for backpack which is to allow
+4:25 backpack to collect agent sessions
+4:27 across multiple remote machines. Um I
+4:30 think the plan is already there. Can we
+4:32 pull that out and then dispatch a crew
+4:34 mate to work on that?
+4:38 All right. So that's how I ask first
+4:41 mate to do one task and first mate will
+4:44 look into the projects and figure out
+4:47 which project this is about and how to
+4:50 find the previously already made plan
+4:53 and use that to delegate to another
+4:55 implementer agent to do it.
+4:58 You will notice that first mate agent is
+5:01 already working
+5:02 but we don't see any tool calls, we
+5:04 don't see anything in in this Pi agent
+5:06 terminal, right?
+5:08 And the and the only thing we see is
+5:10 this little boat that is like floating
+5:12 around and sometimes the agent chain of
+5:15 thought is showing up as well but it
+5:17 quickly gets dismissed.
+5:19 This is done by a custom Pi extension
+5:22 that I built. It's it comes with the
+5:25 first mate repo
+5:26 and the reason I do this is that I
+5:29 really don't need to look at what's the
+5:31 agent is doing. It's making all those
+5:33 tool calls, it's reading files, it's
+5:35 doing this and that.
+5:37 I don't actually need to know that. Most
+5:39 of the time those things are
+5:40 distractions and noise. So I built this
+5:43 little custom extension called calm
+5:47 calm.
+5:48 And this calm command in Pi will
+5:51 basically allow me to hide all those
+5:53 noise and just show this little boat
+5:55 that I can allow me to know the agent is
+5:58 working, is not stuck. If I do want to
+6:01 see what kind of tool calls were being
+6:03 made, I can type a com slash com to
+6:07 toggle this details. So now I can see,
+6:10 oh, it's making this two call. It's
+6:12 spawning a crewmate, right?
+6:14 So yeah, that's what the agent is doing,
+6:15 but most of the time I just turn on com
+6:18 mode and I just
+6:21 don't need to look at all those noise.
+6:23 And then that allows me to focus. That
+6:25 allows me to actually think about what
+6:27 do I actually need to do next, right? So
+6:30 that's what's important, not looking at
+6:32 the two calls and everything.
+6:34 So one thing I do want to show here,
+6:38 okay, First Mate said it's found the
+6:41 plan and dispatched it.
+6:44 So now we can see there is a crewmate
+6:46 here, right, in the left-hand side panel
+6:49 where we can look at all the sessions,
+6:51 all the agents. We can see here there is
+6:53 a backpack SSH. This is basically
+6:56 another terminal tab
+6:58 where another agent has spawned up in
+7:00 its running Opus five.
+7:02 It's got the requirements and it's now
+7:04 building the thing. It's building what
+7:07 we what I asked. This is basically a
+7:09 crewmate that spawned up by First Mate
+7:11 earlier.
+7:12 And the reason we're using Opus five
+7:15 here is that
+7:18 if we look if we toggle com mode off and
+7:21 let's see if we can find the previous
+7:25 two calls.
+7:27 We can probably see that before First
+7:31 Mate decided to launch the crewmate, it
+7:34 called a few things. It called this
+7:36 quota taxi.
+7:38 And it used a skill called quota array
+7:41 dispatch.
+7:42 This is something that's really
+7:43 important and that's why I want to talk
+7:46 through this.
+7:47 First Mate
+7:49 when First Mate is about to dispatch a
+7:51 crewmate to do something, it will look
+7:54 at a bunch of rules to decide which
+7:56 agent and which LLM to use for that
+7:59 crewmate. So let me turn this back off
+8:02 and let me show you.
+8:04 Let me go find the config file. It's a
+8:07 config file the config directory called
+8:09 crewdispatch.json.
+8:11 This is my
+8:13 dispatch rules. You can configure yours.
+8:16 And I actually don't write this rule
+8:18 file by hand. I ask FirstMate to do
+8:21 this. I just tell FirstMate what my
+8:23 preferences are, and FirstMate will
+8:25 configure this file for me.
+8:27 And the rules, we can look through this.
+8:29 For new feature development work,
+8:31 this iOS app that I have always use
+8:34 Fable.
+8:35 Fable is like really good at building
+8:38 good UI. And this iOS app actually is a
+8:41 paid app. I really want to make sure
+8:43 it's taken good care of. So I use Fable
+8:45 for that.
+8:47 And the task requires generating images.
+8:51 If it needs images, then I use Codex as
+8:54 the harness and then GPT 5.6. So
+8:57 Codex has a native tool for generating
+9:00 images because OpenAI has the image
+9:02 generation model, right? So I use Codex
+9:05 to do that.
+9:06 There's also when the task is technical
+9:09 product design, architecture, or
+9:12 planning work that is like genuinely
+9:14 very difficult. So it's a difficult
+9:16 planning work. I use Fable. I use Kimi K
+9:19 3. I use Astra.
+9:22 So I basically allowed these three
 9:24 models to do this kind of very complex
-9:26 and ambiguous planning for me. Uh and
-9:28 there's like Y as well. Uh so it helps
-9:30 the model uh make the decisions. uh and
-9:33 then if the task is a simple bug fix uh
+9:26 and ambiguous planning for me.
+9:28 And there's like why as well. So it
+9:30 helps the model make the decisions. And
+9:33 then if the task is a simple bug fix
 9:36 whose root cause and expected behavior
-9:38 is already well defined then I use Luna
-9:40 I use Sonnet I use uh cursor uh Gro 4.6
-9:46 um and then the default if uh a task
-9:48 doesn't fall under any of those rules
-9:50 then the default is uh claude opus and
-9:53 uh this uh cursor and gro 4.6 six high.
-9:57 Uh so that's basically my uh rules for
-9:59 how I dispatch uh the crewmates and uh
-10:02 when you see I have multiple models
-10:05 defined here right so when uh this rule
-10:07 matches there is three models that's uh
-10:10 available and when this happens uh the
-10:14 first mate will look at which uh model
-10:18 has the most quotota available and
-10:20 choose the one that has the most
-10:21 quotota. So I'll show you um how I look
-10:24 at my quota as well. I use this tool
-10:27 called quota axi. That's another project
-10:29 I built. Uh it can give us um this data
+9:38 is already well defined, then I use
+9:39 Luna. I use Sonnet. I use
+9:43 cursor Grok 4.6.
+9:46 And then the default if a task doesn't
+9:48 fall under any of those rules, then the
+9:50 default is Claude Opus and this cursor
+9:54 and Grok 4.6 high.
+9:57 So that's basically my rules for how I
+9:59 dispatch the crew mates. And when you
+10:03 see I have multiple models defined here,
+10:05 right? So when this rule matches, there
+10:08 There three models that's uh available.
+10:11 And when this happens, uh the first mate
+10:15 will look at which uh model has the most
+10:18 quota available and choose the one that
+10:21 has the most quota. So I'll show you um
+10:23 how I look at my quota as well. I use
+10:26 this tool called quota X E. That's
+10:28 another project I built. Uh it can give
+10:31 us um this data
 10:33 uh where I can just easily monitor how
 10:35 my quota is doing. I have a subscription
-10:37 from cloud. I have a codeex. I have a
-10:40 cursor. I have a gro as well. Uh and
-10:43 this is where they uh sit currently. Uh
-10:45 I actually took a vacation right before
-10:47 this and I have a ton of kota available
+10:37 from Claude. I have a Codex. I have a
+10:40 cursor. I have a Grok as well. Uh and
+10:43 this is where they sit currently. Uh I
+10:45 actually took a vacation right before
+10:47 this and I have a ton of quota available
 10:50 uh which is awesome. Uh so I can build a
-10:52 lot of stuff and this quotota axi is
-10:54 actually um this TUI is for human but uh
-10:58 the default COI is for agent to use. Uh
-11:00 so first mate will call quota axi to get
-11:03 access to all my quota information and
-11:06 use the model that has the most quota
-11:08 available so that I don't waste any
-11:11 quota. Uh so this is like really useful
-11:14 because otherwise I have to constantly
-11:16 look at this myself. Um and with like
-11:18 people like Tibo constantly resetting
-11:21 codeex quota it's really hard to keep
-11:23 track of that right uh so that's why uh
-11:25 I use uh this um way uh left first mate
-11:29 to manage all this dispatching for me uh
-11:31 and first mate for this case uh it
-11:33 decided to use an opus 5 uh so that's
-11:36 why uh it launches uh this opus 5
-11:38 crewmates uh under this uh first mate
-11:40 structure um so I yeah I don't actually
-11:43 look at the the um crewmates um most of
-11:46 the
-11:47 uh I just think about what I want to do
-11:49 next. Uh there is another project um
-11:51 that I want to uh make some improvements
-11:53 on. Uh I'll show you. There is a project
-11:56 I recently built. I really uh find quite
-11:59 interesting. Uh it's called Fry with Me.
-12:02 Uh and this project uh is a uh it's a
-12:05 game basically. Um and let me show you.
-12:08 Uh I'll launch a new seed. Uh it's
-12:10 basically a game, but it's kind of uh
-12:13 it's something to help me relax. I I I
-12:15 usually put this on my uh second monitor
-12:18 uh when I'm coding and it's just like uh
-12:21 I'll turn off sound. Uh it's just like a
-12:23 really relaxing uh bird that is flying
-12:27 across the world. Uh and this whole
-12:29 world is u procedurally generated. Uh so
-12:32 it's always different. Uh and I can just
-12:34 put this on a second monitor and like uh
-12:37 keep focusing on my work. Um, so the
-12:40 thing I want to do with this uh with
-12:41 this game right now uh is that I want to
-12:44 improve some of the visuals uh in this
-12:46 game. Uh so I'll just go back to um my
-12:50 first mate and say uh tell first mate
-12:52 some of the ideas.
+10:52 lot of stuff. And this quota X E is
+10:54 actually um this T U I is for human, but
+10:57 uh the default C O I is for agent to
+11:00 use. Uh so first mate will call quota X
+11:02 E to get access to all my quota
+11:05 information and use the model that has
+11:07 the most quota available so that I don't
+11:10 waste any quota. Uh so this is like
+11:13 really useful because otherwise I have
+11:15 to constantly look at this myself. Um
+11:17 and with like people like T Ball
+11:19 constantly resetting Codex quota, it's
+11:22 really hard to keep track of that,
+11:23 right? Uh so that's why I use this
+11:27 way uh let first mate to manage all this
+11:30 dispatching for me. Uh and first mate
+11:32 for this case uh it decided to use an
+11:34 Opus 5. Uh so that 's why it launched
+11:37 this Opus 5 crew mates under this first
+11:40 mate structure.
+11:41 Um so I yeah I don't actually look at
+11:44 the crew mates
+11:46 most of the time. I just think about
+11:48 what I want to do next. There is another
+11:50 project that I want to make some
+11:52 improvements on.
+11:54 I'll show you.
+11:55 There is a project I recently built I
+11:57 really find quite interesting.
+12:00 It's called Fly With Me.
+12:02 And this project is a is a game
+12:06 basically.
+12:07 And let me show you. I'll launch a new
+12:08 seed.
+12:10 It's basically a game, but it's kind of,
+12:12 uh it's something to help me relax. I I
+12:15 I usually put this on my uh second
+12:17 monitor uh when I'm coding, and it's
+12:20 just like uh I'll turn off the sound. Uh
+12:23 it's just like a really relaxing uh bird
+12:26 that is flying across the world, uh and
+12:28 this whole world is uh procedurally
+12:31 generated, uh so it's always different.
+12:33 Uh and I can just put this on the second
+12:35 monitor and like uh keep focusing on my
+12:38 work. Um so the thing I want to do with
+12:40 this uh with this game right now uh is
+12:43 that I want to improve some of the
+12:44 visuals uh in this game. Uh so I'll just
+12:47 go back to um my first mate and say uh
+12:51 tell first mate some of the ideas.
 12:54 Hey um I want to make some uh
-12:56 improvements to uh fry with me. Uh I
-13:00 have three ideas. One is that I want to
-13:03 prototype uh some better looking snowy
-13:06 mountains. Uh so when there's a mountain
-13:09 with snow uh right now it doesn't look
-13:12 as good. Uh I want to prototype a few
-13:14 really goodlooking uh mountains um that
+12:56 improvements to uh Fly With Me. Uh I
+12:59 have three ideas. One is that I want to
+13:02 prototype uh some better-looking snowy
+13:06 mountains.
+13:07 Uh so when there's uh a mountain with
+13:10 snow uh right now it doesn't look as
+13:12 good. Uh I want to prototype a few
+13:14 really good-looking uh mountains um that
 13:17 we can uh render. Uh so that's one.
 13:20 Another idea I have is that uh at night
 13:23 right now uh we just show a uh night
-13:27 sky. We have the Milky Way which is
-13:29 good. Uh but I also want to have
-13:31 northern lights. Um they should show up
-13:33 kind of rand randomly. uh not always uh
-13:36 but uh they should look like uh
-13:38 realistic northern lights. Um the third
-13:41 idea is that right now there's only one
-13:43 bird and we cannot choose between
-13:45 different kind of birds. Uh I want to
-13:47 prototype uh a few different kind of
-13:49 birds that people can choose. Um so yeah
-13:53 for each of these ideas I want you to um
-13:56 prototype three different variants. Uh
-13:58 so I can choose uh which one uh I like.
-14:02 Um and uh once the prototypes are ready,
-14:07 uh ask the crew mates to give me uh that
-14:10 in lavish for me to review. And each
-14:13 idea should be done by a fable crew mate
-14:16 uh in parallel.
-14:20 All right. Uh so basically I gave a long
-14:22 ramble of uh ideas that I have. Uh I
-14:25 like to do this a lot. Um and you can
-14:27 see I asked for prototypes. Um and I
-14:30 asked the prototypes to be given to me
-14:33 uh through lavish which we'll look at uh
-14:35 in a bit. Uh it's a really good way to
-14:37 visually validate uh the ideas and just
-14:40 pick uh very easily and give feedback as
-14:42 well. Um and I specifically asked for
-14:45 fable uh because uh the reason uh was
-14:48 like uh I was looking at the quota,
-14:50 right? We have a whole bunch of fable
-14:52 quota available. Uh so why not uh use
-14:54 that? Uh so I use fable uh to do this
-14:57 prototypes uh and uh they usually uh can
-14:59 give really good results. Yeah. So um
-15:02 this is basically uh while the previous
-15:04 backpass uh task is still ongoing uh the
-15:07 crew mate is still working on that. uh I
-15:09 just keep giving more and more ideas to
-15:11 first mate and first mate uh is not uh
-15:15 because first mate is not the one that's
-15:17 actually doing the work uh it's always
-15:18 available to talk to me uh and whenever
-15:21 there is some more work uh first mate
-15:22 will just spin up more crew mates to do
-15:24 that and then come back to me uh and I
-15:26 can talk to it as well um if I have more
-15:28 like more ideas although first mate is
-15:31 working like this boat is still moving
-15:33 uh that's saying like first mate is
-15:35 working I can just keep typing more
-15:36 ideas here I can just talk to first mate
-15:39 type more and more prompts and kill
-15:40 those prompts. All right, so I don't
-15:42 actually have to wait for first mate to
-15:45 uh finish up or anything. Uh I just keep
-15:47 giving more and more prompts. Um and
-15:50 that's how I uh work with first mate uh
-15:52 to like get a lot of tasks spun up in
-15:55 parallel. Um something else that I also
-15:58 uh like to do is um when I work through
-16:00 so many projects, there's usually a lot
-16:03 of decisions that were previously
-16:04 discussed but haven't been made. Uh
-16:07 right. Um and and sometimes it's really
-16:09 easy to like lose track of which things
-16:12 we talk about that have been done versus
-16:15 have not been done yet. Um in first mate
-16:17 there is a built-in skill called
-16:19 bearings that can do this. Uh this will
-16:22 basically allow first mate to collect a
-16:24 snapshot of all the uh active tasks
-16:28 across the fleet and give me a snapshot.
-16:30 Um but uh the default bearings will give
-16:33 me that uh in the terminal. Uh which
-16:36 sometimes is like a little bit hard to
-16:37 read. Uh so I actually have a variant of
-16:39 that called bearings lavish which will
-16:42 get first mate to give me that report in
-16:44 lavish. Uh so I'll just show you. Um I
-16:47 used the follow-up prompt to cue this uh
-16:49 right u behind the current actions. Uh
-16:52 so first mate will not run this yet. Uh
-16:54 it's queued as a follow-up. So only when
-16:57 first mate has done the current set of
-16:59 actions then it will uh do the follow-up
-17:02 prompt. Uh so this is a good way to make
-17:04 sure first mate is not being distracted
-17:06 uh it's actually doing things one by
-17:08 one. Um if I need to uh actually steer
-17:11 first mate uh to do something I can also
-17:13 steer instead of follow-up. Uh so
-17:15 followup I think is alt enter and steer
-17:18 is just enter. So if I type a prompt and
-17:20 enter it will become a steer that will
-17:22 immediately send to first mate. Um
-17:25 that's a PI feature actually. Um and uh
-17:28 it's very handy to have a distinction
-17:30 between follow-up and steer. Um so we
-17:32 can see here first mate has spun up uh
-17:35 backpass this crew mates um and
-17:37 [clears throat] three uh other fly
-17:39 something crew mates right these are the
-17:41 three ideas uh that I asked um just now
-17:44 and first mate is just finishing up uh
-17:46 dispatching all the crew mates uh and we
-17:48 can check right it's using fable uh so
-17:50 just as we asked u that is something
-17:53 that's very useful is like I can
-17:55 specifically ask for a certain uh agent
-17:58 harness or a certain model to be used uh
-18:01 for the task task that I uh am about to
-18:03 do. Um this is useful when I have some
-18:07 opinion or judgment on what is the right
-18:09 model. Um and um yeah uh for different
-18:13 tasks I can just easily uh get the right
-18:15 model to work on them. Uh and right
-18:17 right now uh first mate said all those
-18:19 three um fly with me prototypes uh
-18:21 underway. Uh and now the follow-up
-18:24 prompt bearing stavish uh just uh got
-18:26 sent right. Uh so that's how a follow-up
-18:28 prompt work. All right. First May just
-18:31 brought up this uh lavish uh report um
-18:33 this uh bearings report in lavish um and
-18:36 it's a really uh nicely structured um
-18:39 like uh interactive HTML that has uh
-18:43 what's uh what's charted next uh what is
-18:45 currently underway. Uh these are the
-18:47 things that's already happening and uh
-18:49 what's recently landed at the top
-18:51 there's like all these captain's call
-18:53 these are the decisions I have to make.
-18:55 Uh so let me look through this. These
-18:58 were usually like things that were
-18:59 previously discussed uh and haven't been
-19:02 done. So uh it's good to u make a
-19:04 decision on. So there's a workaround for
-19:07 lavish onboard. Uh this one yeah I
-19:10 remember this one but I don't want to do
-19:11 that right now. Uh I just decide claude
-19:14 exit confirm dialogue. Uh this is for
-19:16 first mate. Uh and uh Claude recently
-19:18 introduced a new dialogue where um when
-19:21 you try to exit claude when some
-19:23 background tasks are running uh it will
-19:25 show up a dialogue that blocks the exit
-19:27 which is really annoying. Uh so I think
-19:29 we actually have to do this uh treat as
-19:32 non uh non wedge. Yep.
-19:36 Uh this le props up sub uh yeah this one
-19:39 I remember I I don't want to do that
-19:41 right now. Um uh and I'll just look
-19:44 through like all these decisions. These
-19:45 were usually like things that we
-19:46 previously discovered. Uh herder missing
-19:49 end points recreate. Yep, that's a bug.
-19:51 Uh keep refuse escalate. Um
-19:56 yep, that's the right behavior. Uh URL
-20:00 wrap. Uh this is for the ship app. Um
-20:02 and this is a bug uh will uh we'll fix
-20:05 now. Uh ship a follow-up. Um this is a
-20:09 another improvement for ship uh for a uh
-20:12 first-time user experience uh to teach
-20:14 user about the multiplexer. Uh this is
-20:16 quite complex. Uh so I'm going to keep
-20:18 that held uh and discuss that a little
-20:21 bit deeper. Uh this is the diaglide
-20:23 banner. Um yeah, this one I actually
-20:25 want to build now. Uh so I'll do that.
-20:28 Uh design kit mock removal. Yep, I
-20:31 remember this one needs to be done. Uh
-20:33 I'll decide as well. Um yeah, you can
-20:36 see there are quite some decisions,
-20:38 right? Uh because I'm walking through a
-20:39 lot of different projects and uh these
-20:42 projects as I walk through them uh I
-20:44 usually have like a lot of discussions
-20:46 with first mate and some of the
-20:47 decisions I just haven't made. Um so uh
-20:50 it's good to have this like first mate
-20:52 keeping track of that for me. Um dial
-20:55 nested fan editor. Yep, I need that now.
-20:58 Um what else? Drag into group. Uh yeah,
-21:03 this is uh where like um users can
+13:26 sky. We have the Milky Way, which is
+13:28 good, uh but I also want to have
+13:30 northern lights. Um they should show up
+13:33 kind of randomly, uh not always, uh but
+13:36 uh they should look like uh realistic
+13:38 northern lights. Um the third idea is
+13:41 that right now there's only one bird and
+13:43 we cannot choose between different kind
+13:45 of birds. Uh I want to prototype uh a
+13:48 few different kind of birds that people
+13:49 can choose.
+13:51 Um
+13:52 so yeah, for each of these ideas I want
+13:55 you to um prototype three different
+13:57 variants uh so I can choose uh which one
+14:01 uh I like.
+14:02 Um and uh
+14:05 once the prototypes are ready uh ask the
+14:07 crew mates to give me uh that in lavish
+14:11 for me to review. And each idea should
+14:13 be done by a Fable crew mates uh in
+14:16 parallel.
+14:20 All right. So basically I gave a long
+14:22 ramble of ideas that I have. I like to
+14:25 do this a lot. Um and you can see I
+14:27 asked for prototypes um and I asked the
+14:30 prototypes to be given to me through
+14:33 Lavish, which we'll look at in a bit.
+14:36 It's a really good way to visually
+14:38 validate the ideas and just pick very
+14:40 easily and give feedback as well.
+14:43 And I specifically asked for Fable
+14:46 because
+14:47 the reason was like I was looking at the
+14:49 quota, right? We have a whole bunch of
+14:51 Fable quota available. So why not use
+14:54 that? So I use Fable to do these
+14:56 prototypes and they usually can give
+14:59 really good results. Yeah. So this is
+15:02 basically while the previous back pass
+15:05 task is still ongoing, the crew mate is
+15:08 still working on that. I just keep
+15:10 giving more and more ideas to First
+15:11 Mate. And First Mate is not
+15:15 because First Mate is not the one that's
+15:16 actually doing the work, it's always
+15:18 available to talk to me. And whenever
+15:21 there is some more work, First Mate will
+15:22 just spin up more crew mates to do that
+15:25 and then come back to me and I can talk
+15:26 to it as well.
+15:28 If I have more like more ideas, although
+15:30 First Mate is working like this boat is
+15:32 still moving, that's saying like First
+15:34 Mate is working, I can just keep typing
+15:36 more ideas here. I can just talk to
+15:38 First Mate, type more and more prompts
+15:40 and queue those prompts. All right? So I
+15:42 don't actually have to wait for First
+15:44 Mate to finish up or anything. I just
+15:47 keep giving more and more prompts.
+15:49 And that's how I work with First Mate to
+15:53 like get a lot of tasks spun up in
+15:55 parallel.
+15:56 Something else that I also like to do is
+15:59 when I work through so many projects,
+16:02 there's usually a lot of decisions that
+16:03 were previously discussed but haven't
+16:06 been made, right? And and sometimes it's
+16:09 really easy to like lose track of which
+16:12 things we talked about that have been
+16:14 done versus have not been done yet.
+16:16 In First Mate there is built-in skill
+16:19 called bearings that can do this. This
+16:21 will basically allow First Mate to
+16:24 collect a snapshot of all the active
+16:27 tasks across the fleet and give me a
+16:29 snapshot.
+16:31 But the default bearings will give me
+16:33 that in the terminal, which sometimes is
+16:36 like a little bit hard to read. So I
+16:38 actually have a variant of that called
+16:40 bearings lavish, which will get First
+16:42 Mate to give me that report in lavish.
+16:45 So I'll just show you.
+16:47 I used the follow-up prompt to queue
+16:48 this right behind the current actions.
+16:52 So First Mate will not run this yet.
+16:54 It's queued as a follow-up. So only when
+16:57 First Mate has done the current set of
+16:59 actions, then it will do the follow-up
+17:02 prompt. So this is a good way to make
+17:04 sure First Mate is not being distracted.
+17:07 It's actually doing things one by one.
+17:09 If I need to actually steer First Mate
+17:11 to do something, I can also steer
+17:13 instead of follow-up. So follow-up, I
+17:15 think it's Alt Enter, and steer is just
+17:19 Enter. So if I type a prompt and Enter,
+17:21 it will become a steer that will
+17:22 immediately send to First Mate.
+17:25 That's a Pi feature actually, and it's
+17:28 very handy to have the distinction
+17:30 between follow-up and steer.
+17:32 So we can see here First Mate has spun
+17:34 up back pass this crew mate
+17:37 and three [clears throat]
+17:38 other fly something crew mates, right?
+17:41 These are the three ideas that I asked
+17:43 just now. And First Mate is just
+17:45 finishing up dispatching all the crew
+17:47 mates.
+17:48 And we can check, right? It's using
+17:49 fable. So just as we asked. That is
+17:52 something that's very useful is like I
+17:55 can specifically ask for a certain agent
+17:58 harness or a certain model to be used
+18:01 for the task that I am about to do.
+18:04 This is useful when I have some opinion
+18:07 or judgment on what is the right model.
+18:10 And
+18:12 yeah, for different tasks, I can just
+18:14 easily get the right model to work on
+18:16 them.
+18:16 And right right now First Mate said all
+18:19 those three fly with the new prototypes
+18:21 underway. And now the follow-up prompt
+18:24 Bearing lavish just got sent, right? So
+18:27 that's how a follow-up prompt work. All
+18:29 right. First mate just brought up this
+18:32 lavish report. This Bearing report in
+18:35 lavish.
+18:36 And it's a really nicely structured like
+18:40 interactive HTML
+18:42 that has what's what's charted next,
+18:45 what is currently underway. These are
+18:47 the things that's already happening and
+18:49 what's recently landed. As the top,
+18:51 there's like all these captain's call.
+18:53 These are the decisions I have to make.
+18:55 So let me look through this.
+18:57 These were usually like things that were
+18:59 previously discussed and haven't been
+19:01 done. So it's good to make a decision
+19:05 on. So there is a workaround for lavish
+19:07 onboard.
+19:09 This one Yeah, I remember this one, but
+19:11 I don't want to do that right now. I
+19:12 just decide Claude exit confirm
+19:15 dialogue. This is for first mate. And
+19:18 Claude recently introduced a new
+19:19 dialogue where when you try to exit
+19:22 Claude when some background tasks are
+19:24 running,
+19:25 it will show up a dialogue that blocks
+19:27 the exit, which is really annoying. So I
+19:29 think we actually have to do this.
+19:31 Treat as non non wedge. Yep.
+19:36 This lease props up. Yeah, this one I
+19:39 remember. I I don't want to do that
+19:41 right now.
+19:43 And I'll just look through like all
+19:44 these decisions. These were usually like
+19:46 things that we previously discovered.
+19:48 Herder missing endpoints recreate. Yep,
+19:50 that's a bug.
+19:52 Keep refuse escalate.
+19:56 Yep.
+19:57 That's the right behavior.
+19:59 URL wrap. This is for the ship app. And
+20:02 this is a bug we'll
+20:05 we'll fix now. Ship a follow-up.
+20:08 This is a another improvement for ship
+20:11 for a first time user experience to
+20:13 teach user about the multiplexer. This
+20:16 is quite complex. So I'm going to keep
+20:18 that held and discuss that a little a
+20:21 deeper.
+20:22 This is the die glide banner. Um yeah,
+20:24 this one I actually want to build now.
+20:26 Uh so,
+20:27 I'll do that. Uh design kit mock
+20:29 removal. Yep, I remember this one needs
+20:32 to be done. Uh I'll decide as well.
+20:35 Um yeah, you can see there are quite
+20:37 some decisions, right? Because I'm
+20:38 working through a lot of different
+20:40 projects, and uh these projects as I
+20:43 work through them, uh I usually have
+20:45 like a lot of discussions with First
+20:46 Mate, and some of the decisions I just
+20:48 haven't made. Um so, uh it's good to
+20:50 have this like First Mate keeping track
+20:52 of that for me. Um dial nested fan
+20:56 editor. Yep, I need that now. Um
+20:59 what else?
+21:00 Drag into group.
+21:02 Uh
+21:03 yeah, this is uh where like um users can
 21:06 customize uh the dial in the ship app.
-21:09 Um I will do that later. Um so okay, so
-21:13 all the decisions uh we have recorded uh
-21:16 the follow-up. Uh so I'll just send this
-21:18 back. Yeah, we can see here this working
+21:09 Um I will do that later.
+21:12 Um so, okay. So, all the decisions uh we
+21:14 have recorded uh the follow-up. Uh so, I
+21:17 just send this back.
+21:18 Yeah, we can see here there's a working
 21:20 spinner. That means uh the feedback uh
-21:22 was sent back to first mate. Uh and uh I
+21:22 was sent back to First Mate. Uh and uh I
 21:25 can actually just end the session now.
-21:27 Uh if I go back to first mate, yep,
-21:29 first mate is now um having a boat. uh
-21:31 which means first mate is working. Um so
-21:34 it's likely that first mate just
+21:27 Uh if I go back to First Mate, yep,
+21:29 First Mate is now um having a boat, uh
+21:31 which means First Mate is working. Um
+21:33 so, it's likely that First Mate just
 21:35 received the feedback and is now acting
-21:37 on them. Uh we'll give first mate a bit
-21:40 of time to see uh what first mate does.
-21:42 Okay, here we can see uh first mate just
-21:44 got back to us. Uh it said um the uh the
-21:48 four uh decisions about first mate uh is
-21:50 listed here. Uh actually there's like
-21:52 nothing needed. Uh the one thing I
-21:55 decided to build was actually already
-21:56 released. It's already in the codebase.
-21:59 Um so uh ship uh we decided to um build
-22:04 this now build this now and fix that and
-22:06 prioritize this. Uh so there's a lot of
-22:08 work on this ship project and we can see
-22:12 um the work is actually being routed to
-22:14 this uh second mate. We can see there's
-22:16 a crew mate under here that's uh
-22:18 currently running. Um second mate is
-22:21 basically a way to scale up uh first
-22:23 mate's charter. Um so you can see as we
-22:25 give more and more tasks to first mate
-22:28 uh we already have four tasks right um
-22:30 if we keep giving more and more tasks um
-22:32 to first mate at some point you will
-22:35 realize oh first mate is like way too
-22:37 busy uh because it's always
-22:38 orchestrating those tasks and have no
-22:40 time to even talk to me um so at some
-22:43 point you will have to scale up and this
-22:45 is uh what I did I basically created a
-22:48 whole bunch of second mates to own
-22:50 different domains um of the charter so
-22:52 these second mates uh ship
-22:54 uh owns everything related to this ship
-22:57 app. So every uh piece of work that's on
-23:00 this ship app will get routed to this
-23:01 second mate. So first mate doesn't have
-23:03 to orchestrate all that. Uh it can just
+21:37 on them.
+21:38 Uh we'll give First Mate a bit of time
+21:40 to see uh what First Mate does. Okay,
+21:42 here we can see First Mate just got back
+21:44 to us. Uh it said um
+21:47 the uh the four uh decisions about First
+21:49 Mate uh it's listed here. Uh actually,
+21:52 there's like nothing needed. Uh the one
+21:54 thing uh I decided to build was actually
+21:56 already released. It's already in the
+21:58 code base. Um so, uh ship.
+22:01 Uh we decided to um build this now,
+22:05 build this now, and fix that, and
+22:06 prioritize this. Uh so, there's a lot of
+22:08 work on this ship project.
+22:11 And we can see um the work is actually
+22:13 being routed to this uh second mate. We
+22:15 can see there's a crew mate under here
+22:17 that's uh currently running. Um second
+22:20 mate is basically a way to scale up uh
+22:23 First Mate's charter. Um so, you can see
+22:25 as we give more and more tasks to first
+22:27 mate, uh we already have four tasks,
+22:29 right? Um, if we keep giving more and
+22:31 more tasks um to first mate, at some
+22:34 point you will realize, oh, first mate
+22:36 is like way too busy uh because it's
+22:38 always orchestrating those tasks and
+22:40 have no time to even talk to me. Um, so
+22:42 at some point you will have to scale up
+22:45 and this is uh what I did. I basically
+22:47 created a whole bunch of second mates to
+22:49 own different domains um of the charter.
+22:52 So this second mate uh ship uh owns
+22:55 everything related to this ship app. So
+22:58 every uh piece of work that's on this
+23:00 ship app will get routed to this second
+23:02 mate. So first mate doesn't have to
+23:03 orchestrate all that. Uh it can just
 23:05 send the ask to this second mate and the
-23:08 second mate will do it. Um and we can
+23:08 second mate will do it. Um, and we can
 23:10 see here first this second mate is
 23:12 already has already spun up this crew
-23:14 mate uh for the URL rep bug fix. Uh
+23:14 mate uh for the URL wrap bug fix. Uh
 23:17 there's a few more that will likely be
 23:19 spun up soon as well. Um, every second
 23:22 mate is actually a first mate by itself.
-23:25 Um, so I can actually just go into this
-23:28 second mate and see what it's doing. Uh,
-23:30 I can talk to it just like a normal
-23:31 first mate. Um, and uh, maybe uh, let me
-23:35 show one example. Uh, this is uh, a
-23:37 second mate for the Edis wallets app.
-23:39 Uh, this app was the app I built in my
-23:41 last video. This app is actually already
-23:43 released in the app store. U, but I
-23:45 actually forgot uh, which features got
-23:48 in versus not. So, I'll just ask uh
-23:51 which features have already landed
-23:54 that's not released to the app store
-23:56 yet,
-23:59 right? Um so I can just talk to this
+23:25 Um, so I can actually just go into uh
+23:27 this second mate and see what it's
+23:29 doing. Uh I can talk to it just like a
+23:31 normal first mate. Um, and uh maybe uh
+23:34 let me show one example. Uh this is uh a
+23:36 second mate for the Addis Wallet app. Uh
+23:39 this app was the app I built in my last
+23:42 video. This app is actually already
+23:43 released in the App Store uh but I
+23:45 actually forgot uh which features got in
+23:48 versus not, so I'll just ask.
+23:51 Uh which features have already landed
+23:54 that's not released to the App Store
+23:56 yet?
+23:59 Right? Um, so I can just talk to this
 24:01 second mate. Every second mate is also a
 24:04 first mate. Uh so it will manage its own
 24:06 crew mates. Uh it has its own memory and
-24:08 uh instructions and everything. Um so I
+24:08 instructions and everything. Um, so I
 24:11 can just talk to it. Uh I can also talk
 24:14 to it through first mate, right? I can
-24:16 ask first mates the same question here
+24:16 ask first mate the same question here
 24:18 and first mate will route the question
 24:20 to that second mate uh whenever
 24:22 appropriate. Most of the time uh I
-24:25 actually go with the easy route where I
-24:26 just talk to first mate. Yeah. So this
-24:28 second mate is now uh trying to answer
-24:30 our question uh and we can let it do its
-24:33 work. Um and you can see here um there
-24:36 is a local versus mini. Uh this is a
-24:39 herder feature. So Herder has the
-24:41 ability to manage all the agent sessions
-24:44 across multiple machines. Um so this
-24:47 mini is my Mac Mini uh which is uh uh
+24:24 actually go with the easy route where I
+24:26 just talk to first mate. Yeah, so second
+24:28 mate is now uh trying to answer our
+24:31 question and we can let it do its work.
+24:33 Um and you can see here um there is a
+24:36 local versus mini. Uh this is a herder
+24:39 feature. So herder has the ability to
+24:42 manage all the agent sessions across
+24:44 multiple machines. Um so this mini is my
+24:47 Mac mini uh which is uh
 24:50 actually on my shelf right now. Um it's
-24:52 running headlessly. Uh so I don't
-24:55 connect any monitors or mouse or
-24:56 keyboard to the Mac Mini. I just let it
-24:58 run uh headlessly. And this mini
-25:01 actually manages a lot of uh have a lot
-25:03 of second mates running on it. Uh so um
-25:06 the mini has the second mate for first
-25:08 mate development for ship for Eddie's
-25:10 wallet for axi for uh there's a default
-25:13 one as well. Um so the mini uh has uh
-25:16 basically more hardware resources than
-25:19 my MacBook. This current local machine
-25:21 is a MacBook. Uh it has uh a little bit
-25:24 less power uh than what my mini has. Uh
-25:26 so I assigned a lot of domains uh to the
-25:29 Mac Mini uh so it can do more work.
-25:32 Okay. Uh there's actually a lavish board
-25:34 that's just brought up to me. Um and we
-25:36 can see it's the bird kinds for fly with
-25:39 me. Uh this is what I asked earlier,
-25:41 right? Uh and it's done by Fable. Uh so
-25:43 now it's ready for review. Um it's
-25:45 really nice to have this lavish uh
-25:47 interactive artifact. You will see um
-25:49 the current bird, right? This is the
-25:51 current bird. It took screenshots so
-25:53 that I can see what's the current bird
-25:55 looks like. Uh and
-25:58 board soaring raptor. Okay, this is the
-26:01 prototype, right? So, this is a new kind
-26:02 of bird. Uh, and it's giving me this
-26:05 preview. Uh, this is really nice. Uh, I
-26:07 I really like um looking at this
-26:10 previews. Um, so I actually like this
-26:12 one. Uh, this this is okay. Uh, what is
-26:15 this slender swallow? Uh, what is a what
-26:19 is a slender swallow? I I don't know
-26:21 either of those words. Um, but uh it it
-26:25 looks nice. Uh, it's okay. This one I
-26:28 probably will also keep. Uh there is a
-26:30 large ocean glider. Okay, this is just
-26:34 like the current one, right? Like it's
-26:35 uh a little bit different but very
-26:38 similar. Okay, there's a long necked
-26:41 crane. Oh, cranes. I like cranes. Uh
-26:44 they are good. What is this soft night
-26:48 owl? Wow, it has so many prototypes.
-26:50 It's done a lot of work for us. Um so,
-26:53 okay. Uh so there's an owl. I kind of
-26:55 like this owl as well. It's like round
-26:57 and cute. Um, so, uh, what do we need to
-27:01 look at here? Each kind closer. Okay,
-27:03 closer. Uh, okay, that's closer. Um, it
-27:08 actually explained, uh, like the key
-27:10 features, um, of each, um, bird. Uh,
-27:13 that's really nice. Uh, but I think I
-27:15 already like have seen enough about
-27:17 these birds to know what I like. Uh,
-27:19 usually at the bottom it will list uh,
-27:21 the decisions for me to make, right? So,
-27:23 recommendations. Uh, carry forward,
-27:25 carry forward. Uh oh, it actually um it
-27:30 actually recommended to iterate before
-27:32 deciding um okay so uh let's pick right
-27:37 um current bird uh current birds we
-27:40 don't need to do anything right um broad
-27:44 this raptor yes uh the swallow I uh I I
-27:49 like it um the glider uh the glider is
-27:53 kind of like uh the same as the current
-27:55 one so I'm not going uh want it. Uh I
-27:57 need the crane. I need the owl. Okay. Uh
-28:00 so yeah, these are our decisions. And
-28:03 we'll just kill this uh and send it
-28:06 back. Uh I'll just say like uh let's
-28:08 build uh the birds we decided. Okay. And
-28:13 send it an end. And that's it. That's my
-28:16 feedback back to Fable. and Fable um
-28:18 that crewmate who uh prototyped this
-28:21 should uh receive my feedback about
+24:52 running headlessly. So I don't connect
+24:55 any monitors or mouse or keyboard to the
+24:57 Mac mini. I just let it run headlessly.
+25:00 And this mini actually manages a lot of
+25:03 have a lot of second mates running on
+25:05 it. Uh so the mini has the second mate
+25:07 for first mate development, for ship,
+25:10 for Alice wallet, for Axie, for
+25:12 there's a default one as well. Um so the
+25:15 mini has basically more hardware
+25:18 resources than my MacBook. This current
+25:20 local machine is a MacBook. It has a
+25:23 little bit less power than what my mini
+25:25 has. So I assigned a lot of the domains
+25:28 to the Mac mini
+25:30 so it can do more work. Okay, there's
+25:33 actually a lavish board that's just
+25:34 brought up to me. Um and we can see it's
+25:37 the bird kinds for fly with me. This is
+25:39 what I asked earlier, right? And it's
+25:42 done by fable. So now it's ready for
+25:44 review.
+25:45 It's really nice to have this lavish
+25:47 interactive artifact. You will see the
+25:49 current bird, right? This is the current
+25:51 bird. It took screenshots so that I can
+25:54 see what the current bird looks like.
+25:57 And
+25:58 board soaring raptor. Okay, this is a
+26:01 prototype, right? So this is a new kind
+26:02 of bird and it's giving me this preview.
+26:06 This is really nice. I really like
+26:08 looking at these previews.
+26:11 So I actually like this one. This this
+26:13 is okay.
+26:15 What is this?
+26:16 Slender swallow. What is a what is a
+26:19 slender swallow? I I don't know either
+26:22 of those words.
+26:23 But
+26:25 it looks nice. It's okay. This one I
+26:28 probably will also keep.
+26:30 There is a large ocean glider. Okay,
+26:32 this is just like the current one,
+26:34 right? Like it's uh a little bit
+26:36 different, but very similar. Okay.
+26:39 This is a long-necked crane. Oh, cranes.
+26:43 I like cranes.
+26:44 Uh they are good.
+26:46 What is this? Soft night owl. Wow, it
+26:49 has so many prototypes. It's done a lot
+26:51 of work for us. Um so okay. Uh so
+26:53 there's an owl. I kind of like this owl
+26:56 as well. It's like round and cute. Um so
+26:59 uh
+27:00 what do we need to look at here? Each
+27:02 kind closer. Okay, closer.
+27:04 Uh okay, that's closer.
+27:07 Um it actually explained uh like the key
+27:10 features um of each um bird. Uh that's
+27:13 really nice. Uh but I think I already
+27:15 like have seen enough about these birds
+27:17 to know what I like. Uh usually at the
+27:20 bottom it will list uh the decisions for
+27:22 me to make, right? So recommendations.
+27:24 Uh carry forward, carry forward.
+27:26 Uh
+27:27 oh, it actually um
+27:29 it actually recommended to iterate
+27:31 before deciding.
+27:33 Um okay. So uh let's pick, right?
+27:36 Um current bird. Uh current bird, we
+27:40 don't need to do anything, right? Um
+27:43 broad this raptor, yes. Uh the swallow,
+27:47 I uh
+27:48 I I like it. Um the glider Uh the glider
+27:52 is kind of like uh the same as the
+27:54 current one, so I'm not going to uh want
+27:56 it. Uh I need the crane, I need the owl.
+27:59 Okay?
+28:00 Uh so yeah, these are our decisions and
+28:03 we'll just kill this
+28:05 uh and send it back. Uh I I'll just say
+28:07 like uh let's build
+28:09 uh the birds we
+28:11 decided. Okay?
+28:13 And send it and end. And that's it.
+28:15 That's my feedback back to Fable. And
+28:17 Fable um that crewmate who uh prototyped
+28:20 this should uh receive my feedback about
 28:24 which birds that we wanted to forward.
 28:26 Um and uh that's it. Uh so that's the um
 28:29 only thing we had to do with that
-28:32 prototype. Um we can see here uh ship
-28:35 has already spun up three ship crew
-28:37 mates, right? Uh working on three things
-28:39 in parallel. So right now how many do we
-28:41 have? We have one, two, three, four, uh
-28:44 five, six, seven. We have seven crew
-28:45 mates working in parallel. Um, and we
-28:48 can keep giving more. Like first mate is
-28:50 idle right now, right? First mate is not
-28:52 doing anything. We can just keep giving
-28:53 more ideas. Um, I uh that's what I will
-28:56 typically do. I just keep giving more
-28:58 and more. Um, and this edi wallet just
-29:01 answered our question as well. The
-29:03 second mate, uh, it landed since this
-29:06 not released. Uh, there's a few Okay,
-29:08 there's a few new userfacing features
-29:10 that's landed but not released. Uh, auto
-29:13 pay local. Oh, these are not released
-29:15 yet. Okay. Uh yeah. So now I can decide
-29:18 uh do I want to like release those
-29:20 features. Uh but I'll probably put that
-29:22 aside for now. Uh we have enough uh to
-29:25 like work through here. Yeah. So while
-29:27 we wait for these current uh work items
-29:29 to uh finish, uh something I want to
-29:30 show you that's really cool uh is that
-29:33 uh I have a Discord channel here uh
-29:35 built with We actually have a lot
-29:37 of cool people uh in this server now. Uh
-29:39 there's a lot of people online and uh I
-29:42 think there's like more than a thousand
-29:43 2,000 people now uh in the server. Um so
-29:47 um we have um like constant discussions
-29:49 about first made about uh models and
-29:51 harnesses uh as well. Uh it's a really
-29:54 cool community um and if you uh want to
-29:57 build with agents uh you enjoy
-29:59 discussing like tips and tricks with
-30:00 others uh this discord server is a
-30:02 really good place. Uh but the thing I
-30:04 want to show you is like uh I have this
-30:06 bug reports channel uh that I usually
-30:09 come here uh to look at what things uh I
-30:11 should be fixing. Um let me see uh what
-30:14 I haven't looked at yet. Um I think this
-30:17 one I um probably haven't looked at yet.
-30:19 So this one uh what is this? Um
-30:22 [clears throat] uh it's a treehouse.
-30:23 Okay. Treehouse is another project I
-30:25 have. Uh and uh it's a bug report saying
-30:28 this uh hook is not firing. Okay. So uh
-30:32 it seems there's a lot of debug
+28:32 prototype.
+28:33 Um we can see here that ship has already
+28:35 spawned up three ship crew mates, right?
+28:38 Working on three things in parallel. So
+28:40 right now, how many do we have? We have
+28:42 1 2 3 4
+28:44 5 6 7. We have seven crew mates working
+28:46 in parallel.
+28:47 Um, and we can keep giving more. Like
+28:49 first mate is idle right now, right?
+28:51 First mate is not doing anything. We can
+28:53 just keep giving more ideas. Um, I
+28:55 that's what I will typically do. I just
+28:57 keep giving more and more. Um,
+29:00 and this this wallet just answered our
+29:02 question as well, the second mate.
+29:04 It landed since this not released.
+29:07 There's a few Okay, there's a few new
+29:09 user facing features that's landed but
+29:11 not released.
+29:12 Auto pay local Oh, these are not
+29:14 released yet. Okay.
+29:16 Yeah, so now I can decide do I want to
+29:19 like release those features. I will
+29:21 probably put that aside for now.
+29:23 We have enough to like work through
+29:25 here. Yeah, so while we wait for this
+29:27 current work items to finish, something
+29:30 I want to show you that's really cool
+29:32 is that I have a Discord channel here
+29:35 built with Kun. We actually have a lot
+29:37 of cool people in this server now.
+29:39 There's a lot of people online and I
+29:42 think there's like more than 1,000 2,000
+29:43 people now in the server.
+29:46 So we have like constant discussions
+29:49 about first mate, about models and
+29:51 harnesses
+29:52 as well. It's a really cool community.
+29:55 And if you want to build with agents,
+29:58 you enjoy discussing like tips and
+30:00 tricks with others, this Discord server
+30:02 is a really good place.
+30:04 But the thing I want to show you is like
+30:06 I have this bug reports channel that I
+30:08 usually come here to look at what things
+30:11 I should be fixing.
+30:12 Let me see what I haven't looked at yet.
+30:16 I think this one I probably haven't
+30:18 looked at yet. Yeah, so this one
+30:20 What is this?
+30:22 [clears throat] It's a tree house. Okay.
+30:23 Tree house is another project I have.
+30:26 And it's a bug report saying this hook
+30:28 is not firing. Okay.
+30:31 So it seems there's a lot of debug
 30:33 information already available. So
 30:35 something I will show you here is that I
-30:37 can actually add my first mate. Uh so I
-30:40 can just uh there's a bot here. Uh
-30:42 that's my first mate. I can just ask my
-30:44 first mate uh to uh investigate this,
-30:48 right? Uh so I can just uh add my first
-30:50 mate here. And this bot is actually
-30:54 relay uh relaying this uh message back
-30:58 to my actual first mate here running
-31:00 this local session. Uh so this uh boat
-31:02 that's moving is likely uh from that
-31:05 mention. So u I can just like basically
-31:08 summon my first mate uh this single
-31:11 agent session that I have from different
-31:13 places. Uh I can right now it supports
-31:16 discord and uh x as well. Uh maybe I can
-31:19 also show you that. Uh so on X uh I also
-31:22 sometimes uh when people report problems
-31:24 uh right so this uh uh a person
-31:27 reporting something uh saying confused
-31:30 by settings send feedback uh in this
-31:32 ship app uh okay so here I can also just
-31:36 uh add my first mate uh right and say uh
-31:43 let's improve uh this confusing uh
+30:37 can actually add my first mate. Uh so, I
+30:40 can just there's a bot here that's my
+30:42 first mate. I can just ask my first mate
+30:45 to
+30:46 investigate this,
+30:48 right? So, I can just add my first mate
+30:50 here. And this bot is actually relay
+30:55 relaying this message back to my actual
+30:59 first mate here running this local
+31:00 session. So, this bot that's moving is
+31:03 likely from that mention. So, I can just
+31:07 like basically summon my first mate,
+31:10 this single agent session that I have
+31:12 from different places. I can right now
+31:15 it supports Discord and X as well.
+31:18 Maybe I can also show you that. So, on X
+31:22 I also sometimes when people report
+31:24 problems, right? So, this
+31:26 a person reporting something saying
+31:29 confused by settings, send feedback in
+31:32 this ship app.
+31:33 Okay. So, here I can also just add
+31:37 my first mate,
+31:39 right? And say
+31:43 Let's improve this confusing
 31:47 message.
-31:52 All right. Um, [clears throat] yeah. So,
-31:54 this at uh this mention will also get
-31:57 relayed to my first mate session. Yeah.
-32:00 So, now if we come back to this Discord
-32:02 thread, uh we should see first mate
-32:05 reply uh very soon. Now, yeah, it just
-32:07 replied uh I captain looking into the
-32:09 treehouse predestroy hook uh not firing
-32:12 on destroy. Uh we'll report back. Yeah.
-32:14 So now if we come back to this X thread,
-32:16 uh first mate also replied uh saying I
-32:18 captain clarifying that send feedback
-32:19 version message. Uh right. So uh that's
-32:22 really good. Uh this is just like how I
-32:24 uh work across different surfaces. It's
-32:27 so nice to have all these messages from
-32:29 all these different channels and
-32:30 surfaces all funneled into this single
-32:33 agent session. Right? So this first made
-32:35 agent session literally holds all my
-32:37 intent and all the context across every
-32:40 project that we have. Uh so it can play
-32:42 a really good role in coordinating
-32:44 across everything and orchestrating all
-32:46 the crew uh to get things done for us.
-32:49 Okay, while we wait for um the other
-32:51 crew mates to come back to us, uh maybe
-32:53 one thing that I want to uh quickly talk
-32:55 through here is the context window. Um
-32:58 so here you can see um the Gro 4.5 uh
-33:01 the default context window limits is
-33:03 500k tokens. So here it says we already
-33:05 used more than 40% of that. Um and a lot
-33:08 of people ask me um whether uh they
-33:11 should u manually manage this context
-33:14 window and when they should compact when
-33:16 they should reset uh and everything to
-33:18 keep uh the context window uh efficient
-33:20 and optimized. Um so my take on this is
-33:24 that there's a lot of things you can do
-33:27 uh to manage this context window and
-33:29 optimize that and get some savings. Um,
-33:32 sometimes you can get the agent to use
-33:34 less context to do the same things uh
-33:36 and get things done with less cost. Uh,
-33:38 sometimes you can also um uh optimize
-33:42 this uh so that the agent is a little
-33:44 bit smarter because uh if you have a lot
-33:46 of context loaded, it can degrade your
-33:48 agent's performance as well. Um, so
-33:50 there's a lot of things you can do. Um,
-33:52 but my take is that I actually advise
-33:55 against uh managing that yourself
-33:57 manually. The reason is that our most
-34:00 precious resource right now, the biggest
+31:52 All right?
+31:53 [clears throat] Yeah. So, this add this
+31:55 mention will also get relayed to my
+31:59 first mate session. Yeah. So, now if we
+32:01 come back to this Discord thread,
+32:03 we should see first mate reply very soon
+32:06 now. Yeah. It just replied. I captain
+32:09 looking into the treehouse pre-destroy
+32:10 hook, not firing on destroy. We will
+32:13 report back. Yeah. So, now if we come
+32:14 back to this X thread, first mate also
+32:16 replied saying I captain clarifying that
+32:19 send feedback version message. Right?
+32:21 So, that's really good. This is just
+32:23 like how I work across different
+32:25 surfaces. It's so nice to have all these
+32:28 messages from all these different
+32:29 channels and surfaces all funneled into
+32:32 this single agent session, right? So,
+32:34 this first mate agent session literally
+32:36 holds all my intent and all the context
+32:39 across every project that we have. Uh so
+32:41 it can play a really good role in
+32:44 coordinating across everything and
+32:45 orchestrating all the crew to get things
+32:48 done for us. Okay, while we wait for the
+32:51 other crewmates to come back to us,
+32:53 maybe one thing that I want to quickly
+32:55 talk through here is the context window.
+32:57 So here you can see the Grok 4.5, the
+33:01 default context window limit is 500k
+33:03 tokens. So here it says we already used
+33:06 more than 40% of that.
+33:08 And a lot of people ask me whether they
+33:11 should manually manage this context
+33:13 window and when they should compact,
+33:16 when they should reset and everything to
+33:18 keep the context window efficient and
+33:21 optimized.
+33:22 So my take on this is that there's a lot
+33:25 of things you can do to manage this
+33:28 context window and optimize that and get
+33:30 some savings. Sometimes you can get the
+33:33 agents to use less context to do the
+33:35 same things and get things done with
+33:37 less cost.
+33:38 Sometimes you can also
+33:41 optimize this so that the agent is a
+33:44 little bit smarter because if you have a
+33:46 lot of context loaded, it can degrade
+33:48 your agent's performance as well. So
+33:50 there's a lot of things you can do. But
+33:52 my take is that I actually advise
+33:55 against managing that yourself manually.
+33:57 The reason is that our most precious
+34:00 resource right now, the biggest
 34:02 bottleneck across everything we do with
-34:04 agents is our attention and time. Uh our
-34:08 human attention and time. So uh if you
-34:10 use your mental bandwidth to deal with
-34:13 this like little optimizations here and
+34:04 agents is our attention and time, our
+34:07 human attention and time. So if you use
+34:10 your mental bandwidth to deal with this
+34:13 like little optimizations here and
 34:15 there, then you don't have enough time
-34:17 and enough uh energy to think about what
-34:20 should we build and that is actually the
-34:23 most important thing. Um so I actually
+34:17 and enough energy to think about what
+34:20 should we build. And that is actually
+34:22 the most important thing. So I actually
 34:25 think you can just waste a little bit.
 34:27 It's okay to not be optimal about
-34:30 everything, right? Um there's um there's
-34:32 going to be tools, there's going to be
-34:34 things that will help us manage that
-34:36 automatically. Um and uh eventually
-34:38 things will just catch up and those
-34:40 features will get built into the harness
-34:43 and we don't have to worry about that
-34:44 anymore. So right now uh I actually
-34:47 suggest what you do is that you set a
-34:49 constant threshold. Um so 500k for grock
-34:52 is actually a very reasonable threshold.
-34:55 Um for codeex uh for cloud uh cloud code
-34:58 may be a little bit different uh because
-35:00 cloud code uh has a default of 1 million
-35:02 tokens as the context window limit. That
-35:05 is a little bit too high I would say. Um
-35:07 so uh cloud code uh there's different
-35:09 settings. I think there's a environment
-35:11 variable you can set to uh limit your
-35:14 context window size. Uh let me see if I
-35:16 can find it actually. Um I have that in
-35:18 my dot files. uh files uh if I search
-35:23 for auto compaction
-35:25 uh yeah so this is the environment
-35:28 variable you can set cloud code autoco
-35:30 compact window uh and I have that set to
-35:33 500k um so that means every time the
-35:36 session reaches 500k tokens it will
-35:38 automatically compact um and that's all
-35:41 I suggest right now um you just set a
-35:44 threshold that allows the agent to
-35:46 automatically compact uh the session so
-35:49 it doesn't become too expensive and too
-35:51 uh inefficient. Um otherwise just forget
-35:54 about it. Don't think about the context
-35:56 window too much. If your brain is
-35:58 thinking about the context window all
-36:00 the time, you don't have enough time to
-36:02 think about what to build. Um so I want
-36:05 you to optimize your time and attention
-36:08 on what is the right thing to build
-36:10 because that is the most important
+34:30 everything, right? There's there's going
+34:32 to be tools, there's going to be things
+34:34 that will help us manage that
+34:36 automatically.
+34:37 And eventually things will just catch up
+34:40 and those features will get built the
+34:42 harness, and we don't have to worry
+34:44 about that anymore. So, right now, I
+34:46 actually suggest what you do is that you
+34:48 set a constant threshold.
+34:51 So, 500K for Grok is actually a very
+34:53 reasonable threshold. For Codex, for
+34:56 Claude,
+34:57 Claude code may be a little bit
+34:59 different because Claude code has a
+35:01 default of 1 million tokens as the
+35:03 context window limit. That is a little
+35:05 bit too high, I would say. So, Claude
+35:08 code, there is different settings. I
+35:10 think there is a environment variable
+35:12 you can set to limit your context window
+35:15 size. Let me see if I can find it
+35:16 actually.
+35:17 I have that in my dotfiles.
+35:20 Dotfiles.
+35:22 If I search for auto compaction.
+35:26 Yeah, so this is the environment
+35:28 variable you can set, Claude code auto
+35:30 compact window, and I have that set to
+35:33 500K. So, that means every time the
+35:35 session reaches 500K tokens, it will
+35:38 automatically compact.
+35:40 And that's all I suggest right now.
+35:43 You just set a threshold that allows the
+35:45 agent to automatically compact the
+35:48 session so it doesn't become too
+35:50 expensive and too inefficient.
+35:53 Otherwise, just forget about it. Don't
+35:55 think about the context window too much.
+35:57 If your brain is thinking about the
+35:59 context window all the time, you don't
+36:01 have enough time to think about what to
+36:02 build.
+36:03 So, I want you to optimize your time and
+36:07 attention on what is the right thing to
+36:09 build because that is the most important
 36:12 thing. If you do that right, you will
-36:14 get back much much more value than what
-36:17 you can save with this little tricks. Uh
-36:20 I hope that makes sense. Oh, and here uh
-36:22 actually first mate reported uh the
-36:24 treehouse finding right. So uh treehouse
-36:27 investigation is done. Finding is here
-36:29 not a destroy bug. Uh real defect is
-36:31 hooks uh intentionally discarded for
-36:34 safety. What? Uh and that drop is
-36:37 silent. We dropped hooks. Uh
-36:41 okay. Oh, so hooks in the repo is being
-36:44 discarded. Uh destroy never run.
-36:48 Keep ignoring repo hooks. Uh I now
-36:51 remembered that is a security thing.
-36:53 Yes. Um so emit a one-time warning. Um
-36:58 okay. Uh
-37:01 yes. Uh let's ship the warning fix and
+36:14 get back much, much more value than what
+36:17 you can save with these little tricks.
+36:20 I hope that makes sense. Oh, and here
+36:22 actually first made reported the
+36:24 treehouse finding, right? So, treehouse
+36:27 investigation is done. Finding is here,
+36:29 not a destroy bug.
+36:30 Real defect is hooks intentionally
+36:33 discarded for safety. What?
+36:35 And that drop is silent. We dropped
+36:38 hooks.
+36:41 Okay. Oh, so hooks in the repo is being
+36:44 discarded.
+36:46 Uh, destroy, never run.
+36:48 Keep ignoring repo hooks. Uh, I now
+36:51 remembered. That is a security thing.
+36:53 Yes. Um, so it makes a one-time warning.
+36:57 Um, okay.
+36:59 Uh,
+37:01 yes. Uh, let's ship the warning fix and
 37:03 also reply uh to that Discord thread uh
 37:06 for what is happening here.
-37:10 Um yeah so uh we'll do that uh and that
-37:14 is the closure for the treehouse uh buck
-37:17 report. Um so there there's a lot of bug
-37:19 reports coming in discord uh in GitHub
-37:21 issues. Uh I just funnel them all into
-37:24 my agent session uh here in the first
-37:26 mates and that first mate helped me do
-37:28 the investigations uh and all the stuff.
-37:30 Uh I didn't even have to look into the
-37:32 crew mates that did the investigation
-37:34 here right uh so that is the benefit of
-37:36 first mate. I just talk to first mate
-37:38 and first mate will orchestrate
-37:40 everything for me. Uh I don't have to
-37:42 like actually juggle between all these
-37:43 sessions. uh how many sessions like we
-37:46 had like uh I think at some point we had
-37:47 nine sessions or 10 sessions and most of
-37:49 the time I don't really look at any of
-37:51 them. Oh, first mate gave another
-37:53 update. Uh so um there is this uh
-37:56 treehouse warning fix is dispatched. Uh
-37:58 discord update is posted. Um fry with
-38:01 [clears throat] me bird clients merged.
-38:02 Okay. Uh if you missed it, I did miss
-38:05 it. Uh so there's a PR and we can see uh
-38:08 this PR didn't even ask for my review.
-38:11 Uh and I'll show you why. um is because
-38:13 uh I told first mate to do do that. Uh
-38:16 I'll show you the rules. Uh so in first
-38:18 mate uh I think it's in config uh config
-38:24 or in data in data um projects
-38:29 uh MD. Uh so in this project MD there is
-38:33 a policy being set on every single
-38:35 project. Uh so if I search for fly with
-38:38 me uh this is uh policy that I set is
-38:41 called direct PR plus yolo. Um so this
-38:45 basically says first mate you make your
-38:48 judgment calls on this uh and every
-38:50 change should raise a PR um without
-38:53 going through no mistakes uh and just
-38:55 yolo merge if it looks good. Um so this
-38:58 is for projects where uh I don't think
-39:01 uh an a problem will actually cause any
-39:04 harm uh because this fly with me uh
-39:06 project is just like a toy u no one is
-39:08 actually depending on it. So yeah so you
-39:11 can see every project has a different
-39:12 policy here uh for most of the project I
-39:15 have uh I have no mistakes on uh and uh
-39:19 some of them have yolo some of them
-39:20 don't have yolo. The ones that have YOLO
-39:23 on is usually the projects where a code
-39:25 change will not get released
-39:27 immediately. Um and we have a chance to
-39:29 test them out before we uh release them.
-39:32 Uh so yeah, this is where um the
-39:34 policies are being managed and you can
-39:36 tell your first mate as well which
-39:38 projects actually need no mistakes,
-39:40 which projects actually uh need your
-39:42 eyes before merging a PR. Um so this is
-39:45 very um helpful for managing different
-39:48 levels of uh guardrails. Uh not
-39:50 everything need no mistakes. Not
-39:52 everything need uh a uh human review. Uh
+37:10 Um, yeah. So uh we will do that uh and
+37:14 that is the closure for the treehouse uh
+37:16 bug report. Um, so there there's a lot
+37:19 of bug reports coming in Discord uh in
+37:21 GitHub issues. Uh, I just funnel them
+37:24 all into my agent session uh here in the
+37:26 First Mate and that First Mate helped me
+37:28 do the investigations uh and all the
+37:30 stuff. Uh, I didn't even have to look
+37:32 into the crew mate that did the
+37:33 investigation here, right? Uh, so that
+37:35 is the benefit of First Mate. I just
+37:37 talked to First Mate and First Mate will
+37:39 orchestrate everything for me. Uh, I
+37:41 don't have to like actually juggle
+37:43 between all these sessions. Uh, how many
+37:45 sessions? Like we had like uh I think at
+37:47 some point we had nine sessions or 10
+37:48 sessions and most of the time I don't
+37:50 really look at any of them. Oh, First
+37:52 Mate gave another update. Uh, so um
+37:54 there's this
+37:55 uh treehouse warning fix is dispatched.
+37:58 Uh, Discord update is posted. Um, Friday
+38:01 with [clears throat] me bird kinds
+38:02 merged. Okay.
+38:03 Uh, if you missed it, I didn't miss it.
+38:05 Uh, so there's a PR
+38:07 and we can see uh this PR didn't even
+38:09 ask for my review uh and I'll show you
+38:11 why. Um, it's because uh I told First
+38:14 Mate to do that. Uh, I'll show you the
+38:16 rules. Uh, so in First Mate uh I think
+38:20 it's in config uh
+38:24 config or in data? In data?
+38:26 Um, projects
+38:28 uh .md.
+38:31 Uh, so in this projects .md there is a
+38:33 policy being set on every single
+38:35 project. Uh, so if I search for Fly With
+38:38 Me uh this is uh policy that I set. It's
+38:41 called direct PR plus YOLO. Um, so this
+38:45 basically says First Mate,
+38:47 make your judgment calls on this uh and
+38:50 every change should raise a PR um
+38:53 without going through no mistakes uh and
+38:55 just YOLO merge if it looks good. Um, so
+38:58 this is for projects where uh I don't
+39:01 think uh an uh problem will actually
+39:03 cause any harm because this fly with me
+39:06 uh project is just like a toy. Um, no
+39:08 one is actually depending on it. So
+39:10 yeah. So you can see every project has a
+39:12 different policy here. Uh for most of
+39:14 the project I have uh I have no mistakes
+39:16 on uh and some of them have YOLO, some
+39:20 of them don't have YOLO. The ones that
+39:22 have YOLO on is usually the projects
+39:24 where a code change will not get
+39:27 released immediately um and we have a
+39:29 chance to test them out before we
+39:31 release them. Uh so yeah, this is where
+39:33 um the policies are being managed and
+39:35 you can tell your first mate as well
+39:37 which projects actually need no
+39:39 mistakes, which projects actually need
+39:41 your eyes before merging a PR. Um, so
+39:44 this is very um helpful for managing
+39:47 different levels of uh God Rails. Uh not
+39:50 everything need no mistakes, not
+39:52 everything need uh a human review uh
 39:55 depending on how high stake that is. Uh
 39:57 and for no mistakes uh for those of you
-40:00 who are already familiar with that no
+40:00 who are already familiar with that, no
 40:02 mistakes uh is a very strong validation
 40:06 pipeline that will do adversarial review
 40:08 and uh make sure the code change is
 40:10 really safe to merge. Uh that takes a
 40:13 long time and use a lot of tokens. So I
-40:15 don't actually always use no mistakes uh
+40:15 don't actually always use no mistakes
 40:17 for every change I do. A good way to
 40:19 think about this is like for this code
-40:22 change, would you have asked a another
+40:22 change, would you have asked another
 40:24 human to review this code? Uh if you
 40:27 would not have have another code
-40:29 reviewer, then you probably don't need
+40:28 reviewer, then you probably don't need
 40:30 no mistakes. Um if the code change is
 40:33 risky and high stake enough that you
 40:36 would otherwise ask a human peer to
 40:38 review, then it's probably worth uh
 40:40 activating no mistakes to make sure
-40:42 that's really good. Um, and I'll
-40:44 probably like show you an example of a
-40:46 PR that's merged through no mistakes for
-40:48 you to see what that looks like. Um,
-40:50 there's actually another uh ship uh
-40:52 change that's landed as well. Uh, the
-40:54 design kit mock removal. Uh, good.
-40:57 That's good. Um, I think we just had
-41:00 another uh lavish artifact ready for
-41:03 review as well. This is the snow capped
-41:05 mountains uh that I asked for. Uh, I'm
-41:07 very excited to look at what this looks
-41:09 like. Uh, what the snow does today.
-41:12 Okay. Yeah, I don't need to know that.
-41:14 Uh yeah, today uh it's good to uh for
-41:16 you to see that it's uh like this and
-41:18 it's not like very mountain uh looking,
-41:21 right? That's the reason I asked for a
-41:24 better snowy mountain. Uh Fable Fable is
-41:28 like really uh careful here. It's like
-41:30 done some calculations and everything.
-41:33 Uh and it's it's got a good like climate
-41:36 model. Uh interesting. um three shading
-41:40 studies. I did a lot of studies. That's
-41:43 why it took so much time. So there is
-41:45 this like painted alpine. Okay. There's
-41:48 this uh story book cap. Okay. Ah
-41:51 interesting. Uh
-41:55 uh there's this glacial jade. Uh how's
-41:58 this different from the other ones? It
-42:01 looks like kind of similar. Uh and uh
-42:04 what's this? Carved peaks. The terrain
-42:07 study. Oh. Okay.
-42:11 Uh oh, this looks good. Uh this is uh
-42:15 like it'll go above the cloud. Uh that
-42:17 is also nice.
-42:20 Uh compare. We can actually um preview
-42:22 these different uh variants.
-42:29 This is so nice. like um
+40:42 that's really good. Um and I'll probably
+40:44 like show you an example of a PR that's
+40:47 merged through no mistakes for you to
+40:49 what that looks like.
+40:50 Um there's actually another uh ship uh
+40:52 change that's landed as well. Uh the
+40:54 design kit mock removal. Uh good. That's
+40:57 good.
+40:58 Um I think we just had another uh lavish
+41:02 artifact ready for review as well. This
+41:04 is the snow capped mountains that I
+41:06 asked for. Uh I'm very excited to look
+41:08 at what this looks like.
+41:10 Uh
+41:10 what the snow does today. Yeah I don't
+41:12 need to know that. Uh yeah today uh it's
+41:15 good to for you to see that. It's like
+41:17 this. And it's not like very mountain
+41:21 looking, right? That's the reason I
+41:22 asked for a better snowy mountain. Uh
+41:26 Fable
+41:27 Fable is like really
+41:29 careful here. It's like done some
+41:31 calculations and everything. Uh
+41:33 and it's it's got a good like climate
+41:36 model.
+41:37 Uh
+41:38 interesting.
+41:39 Um three shading studies. I did a lot of
+41:42 studies. That's why it took so much
+41:43 time.
+41:44 So there is this like painted alpine,
+41:47 okay? There is this uh storybook cap,
+41:50 okay?
+41:51 Uh interesting. Uh
+41:55 Uh there's this glacial jade.
+41:58 Uh how's this different from the other
+41:59 ones?
+42:00 It looks like kind of similar. Uh
+42:03 and what's this? Carved peaks, the
+42:07 terrain study. Oh okay.
+42:11 Uh
+42:12 oh this looks good.
+42:14 Uh this is like it'll go above the
+42:16 cloud. That is also nice.
+42:20 Uh compare. We can actually preview this
+42:23 different uh
+42:24 variant.
+42:26 Ooh
+42:29 This is so nice. Like um
 42:33 uh it's just really good to have this
-42:35 visual uh validation for what this is
-42:38 actually going to look like. Uh it's a
+42:35 visual validation for what this is
+42:37 actually going to look like. Uh it's a
 42:40 really good way to discuss prototypes.
-42:42 Um I actually quite like uh these curved
-42:45 peaks. Uh this uh look pretty nice. Um
-42:48 but I don't uh want to accept this just
-42:51 yet. Um I think I actually want this uh
-42:55 the mountain peaks to look more like
-42:58 Mount Everest. that kind of mountain if
-43:00 you know what I mean. Um so I will uh
-43:03 give some feedback here.
-43:06 Uh this is mostly good. This is a good
-43:08 improvements. Uh but I actually want the
-43:11 mountain peaks to look more like Mount
-43:13 Everest. Uh can you go like find some uh
-43:16 photos of Mount Everest uh and K2 um
-43:20 those mountain peaks and try to get our
-43:23 uh mountains to be closer to that
-43:25 looking
-43:28 All right. Uh, so that feedback goes
-43:30 back to the fable crew mates. Uh, so
-43:32 that's my feedback. Um, and let's, uh,
-43:35 come back here and we can see, uh,
-43:37 treehouse warning fix, uh, is also
-43:39 underway. Maybe one thing I'll show you
-43:41 is like, uh, you can see like we went to
-43:44 the lavish artifact to review stuff,
-43:46 right? Uh, and while we are reviewing,
-43:48 uh, the first mate has already like
-43:50 printed a lot of information. Uh, right?
-43:52 It's got so many things. uh and across
-43:55 this whole session, did I miss
+42:42 Um I actually quite like uh this carved
+42:45 peaks. This look pretty nice. Um but I
+42:48 don't
+42:50 want to accept this just yet.
+42:52 Um, I think I actually want this
+42:55 uh the mountain peaks to look more like
+42:58 Mount Everest, that kind of mountain if
+43:00 you know what I mean. Um, so I will give
+43:03 some feedback here.
+43:06 Uh, this is mostly good. This is a good
+43:08 improvement, but I actually want the
+43:10 mountain peaks to look more like Mount
+43:13 Everest.
+43:14 Can you go like find some photos of
+43:17 Mount Everest and K2,
+43:19 those mountain peaks, and try to get our
+43:23 mountains to be closer to that looking?
+43:28 All right. So that feedback goes back to
+43:30 the fable crewmates. So that's my
+43:32 feedback.
+43:34 And let's
+43:35 come back here and we can see treehouse
+43:37 warning fix is also underway. Maybe one
+43:40 thing I'll show you is like you can see
+43:43 like we went to the lavish artifact to
+43:45 review stuff, right? And while we are
+43:47 reviewing, the first mate has already
+43:50 like printed a lot of information,
+43:52 right? It's got so many things. And
+43:54 across this whole session, did I miss
 43:57 something, right? Did I actually look
 43:59 through everything First Mate told me?
 44:01 It's really unclear. And this is where
-44:03 the chat UX is a little bit limiting. Um
-44:06 so what I have here is like in First
+44:03 the chat UX is a little bit limiting.
+44:06 So what I have here is like in First
 44:08 Mate repo, there is a built-in skill
-44:11 called AOY. It's just a really good way
-44:13 to catch up on things. Um so a Hoy
-44:16 basically tells First Mate to summarize
-44:18 what First Mate has told you since your
-44:21 last message. and uh also pull out any
-44:24 open decisions that you haven't made
-44:26 yet. Right? So uh here we can see uh it
-44:28 uh told us uh it's landed uh this bird
-44:31 kinds uh this uh mock removal uh there's
-44:34 a bunch of things still underway uh and
-44:36 there's still some things waiting for
-44:38 me. Uh and these things uh I actually
-44:40 directly gave feedback uh to the crew
-44:42 mate. So uh it should be okay. Uh
-44:45 there's an open call uh snowy mountains.
-44:47 Yep. Uh so um the uh the reason uh first
-44:51 mate doesn't know we already made a
-44:52 decision on snowy mountains uh I already
-44:55 gave feedback uh to uh the crew mates is
-44:57 because I gave that directly through
-44:59 lavish and that goes straight to the
-45:02 crew mates and doesn't uh go through
-45:04 first mate uh so first mate thinks uh
-45:06 it's still open uh which is okay um and
-45:09 uh very soon the crewmate will give an
-45:10 update and first mate will catch up as
-45:13 well. Uh so this is basically a good way
-45:15 for uh me to get a sense uh did I miss
-45:18 something? Is everything okay? Uh just a
-45:21 hoy and I can just keep spamming a hoy.
-45:23 It's a very cheap uh call. It's this
-45:25 skill doesn't cost too many tokens. Uh
-45:28 it's basically a summarization across
-45:29 the previous session. Just uh make it a
-45:32 lot easier uh for me to um keep uh
-45:36 getting a very clear sense of what is
-45:38 the next step. Yeah, I think for now I
-45:40 just want to wait for at least one PR
-45:42 that went through no mistakes pipeline
-45:45 so I can show you what does a PR that
-45:48 went through no mistakes uh and has done
-45:50 the more rigorous validation looks like.
-45:53 Uh it's very different from the YOLO PR
-45:55 that we merged earlier. Oh, here we can
-45:57 see something interesting is happening.
-45:59 the treehouse warning fix. Uh it's
-46:01 already validated uh pushed to this
-46:03 commit but we couldn't create a PR
-46:05 because GitHub seems to be returning
-46:07 internal server error. Um so first mate
-46:10 received this update and it basically
-46:13 authorized a retry asking the crew mates
-46:16 to just try again. Uh it seems it's
-46:18 healthy now. Um and gave me this updates
-46:20 and I didn't have to do anything. Um I
-46:22 didn't uh I may not even be looking at
-46:24 this message right now. So this is one
-46:26 of the values that you can get from
-46:28 firstmates which is that it's an
-46:30 orchestrator that will take care of
-46:31 these things for you. So you don't have
-46:33 to worry about oh there's a GitHub error
-46:36 and uh I need to retry. You don't need
-46:38 to think about that. First mate will
-46:40 just take care of it. Okay we have a new
-46:42 lavish board to review. Uh let's take a
-46:45 look. Um five kinds. This is a followup
-46:50 uh on the five birds. Um I think yeah so
-46:55 it's figuring out how do we let people
-46:57 choose the birds uh and it proposed uh
-47:00 all these different colors as well. Uh
-47:02 so each kind of bird can have many many
-47:05 different kind of colors. This is pretty
-47:06 cool. Um okay.
-47:11 Yeah. Looks nice, right? Looks really
+44:10 called Ahoy. It's just a really good way
+44:13 to catch up on things. So Ahoy basically
+44:16 tells First Mate to summarize what First
+44:19 Mate has told you since your last
+44:21 message and also pull out any open
+44:24 decisions that you haven't made yet,
+44:26 right? So here we can see it told us
+44:29 it's landed this bird kinds, this mock
+44:33 removal. There's a bunch of things still
+44:35 underway and there's still some things
+44:37 waiting for me. And these things I
+44:40 actually directly gave feedback to the
+44:42 crewmates, so it should be okay.
+44:45 There's an open call, snowy mountains.
+44:47 Yep. So
+44:49 the reason First Mate doesn't know we
+44:52 already made a decision on snowy
+44:53 Mountains. I already gave feedback to
+44:56 the crewmates. It's because I gave that
+44:58 directly through Lavish.
+45:00 And that goes straight to the crewmates
+45:02 and doesn't
+45:04 go through First Mate. So First Mate
+45:06 thinks it's still open, which is okay.
+45:08 And very soon the crewmate will give an
+45:10 update and First Mate will catch up as
+45:12 well.
+45:13 So this is basically a good way for me
+45:16 to get a sense. Did I miss something? Is
+45:19 everything okay? Just ahoy. And I can
+45:22 just keep spamming ahoy. It's a very
+45:24 cheap call. This skill doesn't cost too
+45:26 many tokens. It's basically a
+45:28 summarization across the previous
+45:30 session. Just make it a lot easier
+45:33 for me to keep getting a very clear
+45:37 sense of what is the next step. Yeah, I
+45:39 think for now I just want to wait for at
+45:41 least one PR that went through No
+45:43 Mistakes pipeline so I can show you what
+45:46 does a PR that went through No Mistakes
+45:49 and has done the more rigorous
+45:51 validation looks like. It's very
+45:53 different from the YOLO PR that we
+45:55 merged earlier. Oh, here we can see
+45:57 something interesting is happening. The
+45:59 Treehouse warning fix is already
+46:01 validated, pushed to this commit, but we
+46:04 couldn't create a PR because GitHub
+46:06 seems to be returning internal server
+46:08 error.
+46:09 So First Mate received this update and
+46:12 it's basically authorized a retry,
+46:15 asking the crewmates to just try again.
+46:17 It seems it's healthy now
+46:19 and gave me this update. And I didn't
+46:21 have to do anything. I didn't I may not
+46:23 even be looking at this message right
+46:25 now. So this is one of the values that
+46:27 you can get from First Mate, which is
+46:29 that it's an orchestrator that will take
+46:31 care of these things for you. So you
+46:33 don't have to worry about, oh, there's a
+46:35 GitHub error and I need to retry. You
+46:38 don't need to think about that. First
+46:39 Mate will just take care of it. Okay, we
+46:41 have a new Lavish board to review. Let's
+46:44 take a look.
+46:47 Five kinds.
+46:48 This is a follow-up on the five birds.
+46:52 I think
+46:54 Yeah, so it's figuring out how do we let
+46:56 people choose the birds uh and it
+46:59 proposed uh all these different colors
+47:01 as well. Uh so each kind of bird can
+47:04 have many many different kind of colors.
+47:05 This is pretty cool.
+47:07 Um
+47:08 okay.
+47:11 Yeah, looks nice, right? Looks really
 47:13 nice. Um okay. So this is pretty
 47:16 straightforward. I would say we just do
-47:17 it. Um the word opens. Uh oh. How how
-47:21 does it open? Okay. Um
+47:17 it. Um the word opens uh oh how how does
+47:21 it open? Okay.
+47:23 Um
 47:26 I think that's pretty straightforward.
 47:29 Yeah.
 47:31 Um
-47:33 let's see what decisions do we have. Oh,
-47:35 it's even made sure um the UI will work
-47:37 well on the phone. Um that's very
-47:40 thorough.
-47:41 Uh cool. So decisions, recommendations,
+47:33 let's see what decisions we have. Oh it
+47:35 even made sure um the UI will work well
+47:37 on the phone.
+47:38 Um that's very thorough.
+47:41 Uh cool.
+47:43 So decisions, recommendations,
 47:46 uh decisions for the captain. What does
 47:48 the corner word do?
-47:50 Uh, opens the strip. Yeah. Uh, grouped
-47:54 by kind on colors first. Keep cycling
-47:58 kinds. Yeah, I think we should do a
-48:01 Yeah, just a straightforward chooser.
-48:04 Whose colors fly when nobody chooses?
-48:08 Each kind has its own color. Yeah,
-48:10 that's good. Uh, what should be promoted
-48:13 from this scout? Uh we want uh I want to
-48:16 build this um and together with the list
-48:20 under Yeah. everything. Okay. Uh send it
-48:23 back. Let's build it. Uh oh, another
-48:27 board, the Snowy Mountains. Okay. Uh
-48:29 that's also ready for review. Okay. So,
-48:32 it looked at some real photos of uh
-48:35 Mount Everest, right? Uh that's what I
-48:36 asked. And it's got these reference
-48:39 images. Uh it like this made sure the
-48:42 agent actually understood what I mean by
-48:45 like goodlooking mountains. Um so this
-48:48 is um good. Uh so uh okay.
+47:50 Uh opens the strip. Yeah.
+47:53 Uh
+47:54 grouped by kind, own colors first, keep
+47:57 cycling kinds.
+47:59 Yeah, I think we should do A. Yeah. Just
+48:01 a straightforward chooser.
+48:04 Who whose colors fly when nobody
+48:07 chooses? Each kind has its own color.
+48:10 Yeah, that's good.
+48:11 Uh what should be promoted from the
+48:14 scout? Uh we want uh I want to build
+48:16 this.
+48:17 Um
+48:18 and together with the list under. Yeah,
+48:21 everything. Okay. Uh send it back. Let's
+48:24 build it.
+48:25 Uh
+48:26 oh another board, the snowy mountains.
+48:28 Okay. Uh that's also ready for review.
+48:31 Okay. So it looked at some real photos
+48:34 of uh Mount Everest, right? Uh that's
+48:36 what I asked. And it's got this
+48:38 reference images. Uh it like this made
+48:42 sure the agent actually understood what
+48:44 I mean by like good looking mountains.
+48:47 Um so this is um good.
+48:50 Uh
+48:51 so uh okay.
 48:54 Uh oh yeah, this is starting to look
 48:56 better because it's got like the rocks
-48:58 and um the snow. Um Oh yeah.
+48:58 and um the snow.
+49:01 Um oh yeah.
 49:04 Um okay.
 49:08 What else do we need to review?
-49:11 Um, okay. So, these are the previous
-49:13 variants, right? And I think, uh, the
-49:15 agent just introduced this new variants
-49:18 D, uh, here.
-49:22 Uh, okay, cool. I think this is better.
-49:25 Um, so let's probably make a decision on
-49:27 this as well. Um,
+49:11 Um okay, so these are the previous
+49:13 variants, right? And I think the agent
+49:16 just introduced this new variant D
+49:19 uh
+49:20 here.
+49:22 Uh okay, cool. I think this is better.
+49:25 Um so let's probably make a decision on
+49:27 this as well.
+49:28 Um
 49:31 compare.
-49:35 Uh, okay. Let's see. Uh, I think the
-49:38 variant D is the new one. Um, and yeah,
-49:41 I think it's like better than the other
-49:43 ones. Um, so let's do it.
-49:48 Uh, let's do it. Let's do it. Um, D.
-49:53 Wait.
-49:55 Uh, yeah, it's just straightforward D,
-49:58 right? Uh, okay. Let's just choose D.
+49:35 Uh
+49:35 okay, let's see.
+49:37 Uh I think the variant D is the new one.
+49:40 Um and yeah, I think it's like better
+49:42 than the other ones.
+49:44 Um
+49:45 so let's do it.
+49:48 Uh
+49:49 let's do it. Let's do it. Um D
+49:53 wait.
+49:55 Uh
+49:56 yeah, it's just straightforward D,
+49:57 right?
+49:58 Uh okay, let's just choose D.
 50:01 Should the mountains themselves change?
 50:04 Uh
 50:07 what? How does the mountain change?
 50:09 Pyramid peaks as shown. Uh taller. Yeah,
 50:13 I do want the shapes to change. Uh
 50:17 taller and sharper.
-50:20 Um okay, cool. That's it as well. So
-50:25 yeah, this is basically how I make
-50:27 decisions. uh the agents will bring
-50:28 these decisions to me with a lot of
-50:31 context with a lot of the um uh the
-50:33 homework that I can see um and the
-50:36 visuals the prototypes as well. This
-50:38 process really helps me understand what
-50:40 the agent has done what we are actually
-50:42 choosing between and also helps the
-50:44 agent get to a good implementation that
-50:47 I will be happy with as well. Uh so
-50:49 let's get back to this. Um yeah the
-50:51 choices are locked in. I think I might
-50:53 have made a mistake in the beginning and
-50:55 I didn't actually get the northern
-50:57 lights uh prototype to start uh because
-51:00 there's no crew mates that's doing the
-51:02 northern lights. Uh yeah, I guess that's
-51:05 okay. I'll do that later. Uh for now uh
-51:07 we'll just ignore that. Okay, we just
-51:09 have two more PRs landed. Uh the bird
-51:11 varants uh selector and the treehouse
-51:13 warning fix. Uh let's look at the
-51:15 treehouse one. Um because I think this
-51:18 one went through no mistakes. Uh and I
-51:20 also let um first mate do yolo merge for
-51:23 this one because treehouse does not
-51:25 automatically release. Uh every time I
-51:27 create a new release I will test things
-51:29 out as well. Um but even at this PR
-51:31 level um no mistakes does a lot of heavy
-51:34 lifting for us. Uh so I'll just walk
-51:36 through the PR structure here. The
-51:38 intent was basically my requirements uh
-51:40 for this task. Um and what changed
-51:42 there's a quick summary uh uh the
-51:45 duplicated uh warning. Yep. Uh that's
-51:48 what we asked. Uh and there's a risk
-51:50 assessment. This is very helpful because
-51:52 um usually when the PR is having a uh
-51:56 big blast radius or having some kind of
-51:58 unresolved uh problem, it will have a
-52:01 medium or high uh risk assessment for
-52:03 me. When I see this is low, I already
+50:20 Um okay.
+50:23 Cool.
+50:23 That's it as well. So yeah, this is
+50:25 basically how I make decisions. Uh the
+50:28 agents will bring these decisions to me
+50:30 with a lot of context, with a lot of the
+50:32 um uh the homework that I can see um and
+50:35 the visuals, the prototypes as well.
+50:37 This process really helps me understand
+50:39 what the agent has done, what we are
+50:41 actually choosing between, and also
+50:43 helps the agent get to a good
+50:45 implementation that I will be happy with
+50:48 as well.
+50:48 Uh so let's get back to this. Um yeah,
+50:51 the choices are locked in. I think I
+50:53 might have made a mistake in the
+50:54 beginning and I didn't actually get the
+50:57 Northern Lights uh prototype to start uh
+51:00 there's no crewmates that's doing the
+51:02 northern lights.
+51:03 Uh
+51:04 yeah, I guess that's okay. I'll do that
+51:05 later. Uh for now uh we'll just ignore
+51:07 that. Okay, we just have two more PRs
+51:10 landed. Uh the bird variants uh selector
+51:13 and the treehouse warning fix. Uh let's
+51:15 look at the treehouse one
+51:17 um because I think this one went through
+51:18 no mistakes uh and I also let um first
+51:22 mate do YOLO merge for this one because
+51:24 treehouse does not automatically
+51:25 release. Uh every time I create a new
+51:27 release I will test things out as well.
+51:29 Uh but even at the this PR level um no
+51:32 mistakes does a lot of heavy lifting for
+51:35 us. Uh so I'll just walk through the PR
+51:37 structure here. The intent was basically
+51:39 my requirements uh for this task. Um and
+51:42 what changed? There's a quick summary.
+51:44 Uh uh de duplicated uh warning. Yep. Uh
+51:48 that's what we asked. Uh and there's a
+51:49 risk assessment. This is very helpful
+51:52 because um usually when the PR is having
+51:55 a uh big blast radius or having some
+51:58 kind of unresolved uh problem it will
+52:00 have a medium or high uh risk assessment
+52:03 for me. When I see this is low I already
 52:05 know like I don't I probably don't need
 52:07 to take too much look. Um and there's a
 52:09 testing section. Uh these are the live
 52:11 validation that um no mistakes the
 52:14 agents in the no mistakes pipeline did.
 52:17 Uh so it did uh nine out of 10
-52:19 scenarios. Uh and these scenarios are
-52:21 basically the things that prove this
-52:24 change does work according to our
-52:26 intent. Right? So uh it said get this um
-52:30 uh this lease will wants on std error um
-52:34 repository level hooks remain untrusted
-52:36 uh not executed. Yeah. So it basically
-52:38 like validated everything that we care
-52:41 about this live with the product end to
-52:43 end. Uh and there's evidence as well. Um
-52:46 and I think there's like yeah there is
-52:48 further like uh logs that we can look at
-52:51 to uh understand uh what was really
-52:54 tested. There was one scenario skipped
-52:57 uh and this one is untested uh
+52:19 scenarios.
+52:20 Uh and these scenarios are basically the
+52:22 things that prove this change does work
+52:25 according to our intent. Right? So uh it
+52:28 said get this um uh this lease will
+52:31 warns on STD error.
+52:33 Um repository level hooks remain
+52:35 untrusted uh not executed. Yeah, so it
+52:38 basically like validated everything that
+52:40 we care about this live with the product
+52:43 end to end. Uh and there's evidence as
+52:45 well. Um and I think there's like yeah,
+52:48 there's further like uh logs that we can
+52:50 look at to uh understand uh what was
+52:53 really tested. There was one scenario
+52:56 skipped uh and this one was untested. Uh
 52:59 repository config configuration
-53:01 documentation directs user to places. Oh
-53:04 documentation okay yeah documentation
-53:06 does not need a live testing. So uh
-53:09 that's probably it. Yeah. So this risk
-53:11 assessment and testing uh this
-53:12 validation is basically how I develop uh
-53:15 confidence in a code change without
-53:18 having to look through every single line
-53:19 of the code. Usually when the risk
-53:21 assessment is not low then I will go
-53:23 take a look at the code as well. Uh but
-53:25 when it's low and it's well tested I
-53:27 don't even look at the code. Uh it's
-53:29 usually just good. Okay. We are probably
-53:31 not going to wait for every single uh
-53:33 crew mate to finish. Hopefully this
-53:35 video so far has already given you a
-53:37 look into how I work, how I direct a
-53:39 large number of agents to work in
-53:41 parallel without going insane. I will
-53:44 drop a link to everything I mentioned in
+53:01 documentation directs user to place
+53:03 this. Oh documentation. Okay. Yeah,
+53:06 documentation does not need a live
+53:07 testing. So, uh that's probably it.
+53:09 Yeah, so this risk assessment and
+53:11 testing, uh this validation is basically
+53:13 how I develop uh confidence in a code
+53:16 change without having to look through
+53:18 every single line of the code. Usually
+53:20 when the risk assessment is not low,
+53:22 then I will go take a look at the code
+53:24 as well. Uh but when it's low and it's
+53:26 well tested, I don't even look at the
+53:28 code. Uh it's usually just good. Okay,
+53:30 we are probably not going to wait for
+53:32 every single uh crewmate to finish.
+53:34 Hopefully this video so far has already
+53:36 given you a look into how I work, how I
+53:39 direct a large number of agents to work
+53:41 in parallel without going insane. I will
+53:43 drop a link to everything I mentioned in
 53:46 the description of this video. And if
 53:47 you have any questions, please just
 53:49 leave a comment or join my Discord

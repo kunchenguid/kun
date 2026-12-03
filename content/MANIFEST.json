@@ -6549,7 +6549,7 @@
       "created_at": "2026-09-13T14:12:43+00:00",
       "id": "MSbacZ99E14",
       "path": "content/2026-09-13_youtube_high-throughput-agentic-engineering-with-kun.md",
-      "sha256": "2c98a299b50f063925037cc79d21bd91cdb5a498bc189f805466b7fa4ccfd1b1",
+      "sha256": "444682a65ac24d6afcfe99e2690fe58cdbe750409b1711053da24d516d1ec113",
       "source": "youtube"
     },
     {
@@ -16465,10 +16465,80 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-02T20:02:54.000Z",
+      "id": "2128218370181079383",
+      "path": "content/2026-12-02_x_fortunately-yes-but-i-dont-know-if-itll.md",
+      "sha256": "414fcd1065d9bbbca5eb4091e58630da2b290eb8bcb2bacd4ef69078daa99763",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T22:23:48.000Z",
+      "id": "2128253828550320136",
+      "path": "content/2026-12-02_x_i-think-itll-be-more-ready-for-mainstream.md",
+      "sha256": "6047ed018b299ae3de71c4c5d27775a765482c1b77c36525401e85c99e143d3b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T20:21:58.000Z",
+      "id": "2128223167340781585",
+      "path": "content/2026-12-02_x_i-think-the-word-factory-is-fundamentally-pointing.md",
+      "sha256": "9b018001e3e6ce8f853932c5203a0b3cdbca929333afe9df1f5b2d508a789658",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T19:55:00.000Z",
+      "id": "2128216380533256478",
+      "path": "content/2026-12-02_x_im-lowkey-a-little-scared-of-newer-llms.md",
+      "sha256": "5da9b9b844bfd333112f4f747abbf593039a58c37eba488418a173de8cc45a07",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T20:45:39.000Z",
+      "id": "2128229128814076011",
+      "path": "content/2026-12-02_x_its-possible-we-can-continue-to-scale-through.md",
+      "sha256": "65e6fff67d9ce4e3d055d3eed6dff18a5b9ed6acd28c7ada210617f6c5b06753",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T17:16:17.000Z",
+      "id": "2128176441405964386",
+      "path": "content/2026-12-02_x_looking.md",
+      "sha256": "1c1ab93ecb11abacbb5477f989db55d9132fa3c78c00094a4ef2a422c8a5e1ca",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T21:31:55.000Z",
+      "id": "2128240771015000396",
+      "path": "content/2026-12-02_x_love-that-you-made-a-cost-per-task.md",
+      "sha256": "5f8ba0c2d0b7fe2a522b3238e4cdaa5710bf41b7060cb53afb38b7cdd91df6d0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T19:58:33.000Z",
+      "id": "2128217274247188970",
+      "path": "content/2026-12-02_x_people-want-to-see-the-prompt-you-used.md",
+      "sha256": "b91fa816c2756cfd615413112f9d07b3a08be76686bab34604b2aca1617d2892",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T21:06:37.000Z",
+      "id": "2128234403772194874",
+      "path": "content/2026-12-02_x_rt-cooked-so-hard-with-infinitary-i-need.md",
+      "sha256": "2fe3fe44c969426d84c6fdb23e73010ed555782e88836281ba107989950ff514",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-02T08:38:33.000Z",
       "id": "2128046146014884023",
       "path": "content/2026-12-02_x_rt-just-tried-love-the-studio-idea-from.md",
       "sha256": "dd41fdaca61a1025dfa63ba801674630f15760ee0038e4e2e7cc9ea621d7d953",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T22:20:14.000Z",
+      "id": "2128252932487623011",
+      "path": "content/2026-12-02_x_size-of-the-model-is-a-proven-axis.md",
+      "sha256": "fb27a2df73b58368031a9124e890dddccc76bd71c712a7b74990ec9342cf6ac9",
       "source": "x"
     },
     {
@@ -16484,8 +16554,183 @@
       "path": "content/2026-12-02_x_team-level-capabilities-are-not-here-yet-but.md",
       "sha256": "abc9c8636a24f19d706fdcbff767c2dce855f5da45f8ba5ca7dcec1c01b727ad",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T16:59:08.000Z",
+      "id": "2128172125320290379",
+      "path": "content/2026-12-02_x_there-is-a-built-in-browser-in-infinitary.md",
+      "sha256": "857579ff8f48a089fe3767b73b02791e78753070e65c9abf17999767c3f5c025",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T17:11:04.000Z",
+      "id": "2128175125606605273",
+      "path": "content/2026-12-02_x_very-few-teams-actually-set-out-to-build.md",
+      "sha256": "3f95b04d781b906bf03b6e06689b53b4cd5071739854c31289c3976198503236",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T17:55:50.000Z",
+      "id": "2128186394552181225",
+      "path": "content/2026-12-02_x_woot-congrats-trevin.md",
+      "sha256": "d286ea150bca8ef7d6a94090c3cbae64b3d441d93a54efea260e17303f8d5896",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-02T16:50:01.000Z",
+      "id": "2128169829198942439",
+      "path": "content/2026-12-02_x_yup-i-feel-it-s-like-having-some.md",
+      "sha256": "6ce93e743256056606c9d675237013d9b12e45f2ff9274f410ac28e8858d960a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T07:30:49.000Z",
+      "id": "2128391490066120846",
+      "path": "content/2026-12-03_x_agy-support-is-coming-very-soon.md",
+      "sha256": "8b009912dfc57d74333d7b5ff80920a0cd136c5026215da6e196805641d70d28",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T04:11:34.000Z",
+      "id": "2128341348445266323",
+      "path": "content/2026-12-03_x_good-one-for-sure.md",
+      "sha256": "7bbba316fb8a7456208d10057b0acfb99102eb20e4094880e42d8ec6d881d180",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T05:11:57.000Z",
+      "id": "2128356543037112715",
+      "path": "content/2026-12-03_x_great-ideas.md",
+      "sha256": "bd089b23206e7dc12c17b29dd1e3d593494a90f6f4649b25c7f53f8cc1f81b1d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T01:19:02.000Z",
+      "id": "2128297926095183968",
+      "path": "content/2026-12-03_x_haha-looks-like-more-and-more-people-ran.md",
+      "sha256": "b06793d624548a820978bf0d4dd4cc7bc75f808b35475394ba2c4954c2bf5a16",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T04:07:16.000Z",
+      "id": "2128340263978619317",
+      "path": "content/2026-12-03_x_how-are-you-hosting-the-model-and-what.md",
+      "sha256": "0f3aba1e91304a19a08d46e68a8a555922d3d0373854176d70183d80945a376e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T04:57:56.000Z",
+      "id": "2128353017128968335",
+      "path": "content/2026-12-03_x_i-couldnt-care-less-about-number-of-commits.md",
+      "sha256": "678a03d01ba6413b471e08bb9b70318a2cf9ac8d2e4ceb59a57892b811751a1f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T04:03:08.000Z",
+      "id": "2128339223564689486",
+      "path": "content/2026-12-03_x_i-don-t-have-a-software-factory-16.md",
+      "sha256": "92b93357c84591a895c7b1b59d3e18c937bb55c69e1df3634f9cc26346a4fed2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T05:18:18.000Z",
+      "id": "2128358142639763840",
+      "path": "content/2026-12-03_x_i-know-what-you-mean-but-personally-i.md",
+      "sha256": "7cd9a019b7f4c74230a6fb4ab17da4a92342d3c642259309110ea6bea09688a0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T03:52:24.000Z",
+      "id": "2128336525515706412",
+      "path": "content/2026-12-03_x_i-ll-definitely-show-it-but-mainly-you.md",
+      "sha256": "e3e4a6e085b3c63040a1a7789c155e9034b502ec1aa0b0b8ea83413af7554974",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T03:13:05.000Z",
+      "id": "2128326628061438270",
+      "path": "content/2026-12-03_x_i-ve-been-very-careful-about-the-tos.md",
+      "sha256": "6e603842495a25f99203fa8f7a8c6ddcdf1dad16acbaf4d1024b50ee029e28b9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T06:17:01.000Z",
+      "id": "2128372915880284513",
+      "path": "content/2026-12-03_x_infinitary-is-self-aware-multi-account-can-be.md",
+      "sha256": "49f13b485ea4f4ea0c67ca754ad47ee905b25e4a263287345555b5836c15ba6b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T02:57:35.000Z",
+      "id": "2128322730106015897",
+      "path": "content/2026-12-03_x_it-s-planned.md",
+      "sha256": "ae40c0f5359ba39b00d3eaea975df8e2b189da963e753d4b082c2abc3f8b5c3a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T05:52:37.000Z",
+      "id": "2128366776828449012",
+      "path": "content/2026-12-03_x_not-a-grind-when-its-fun.md",
+      "sha256": "d4a4dccff35a591be0554de00037d8a865ec21663e27290a13bf17c1cc60bcd0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T02:43:54.000Z",
+      "id": "2128319284212572210",
+      "path": "content/2026-12-03_x_oooh-must-be-s-uptick.md",
+      "sha256": "23c7a3084a472eaac803e1ef336e89a963b4e7bf73fb7688e84970871373e5d2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T02:53:03.000Z",
+      "id": "2128321589561405453",
+      "path": "content/2026-12-03_x_planning-on-recording-a-video-of-how-i.md",
+      "sha256": "33a9f1e4f4c6e76b33b24082a4ebd5a02ce90a8976664ad47da8f51dae2dd5af",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T03:29:54.000Z",
+      "id": "2128330859732468170",
+      "path": "content/2026-12-03_x_that-s-perfect-although-it-s-not-a.md",
+      "sha256": "20e6a8f6b99c74a1c6738d4e7b6cd980c502ba40d5d989cf0385518425366f78",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T04:53:11.000Z",
+      "id": "2128351821756608985",
+      "path": "content/2026-12-03_x_thats-not-the-only-metric-on-the-chart.md",
+      "sha256": "99beb79755244cb6a79804f64bd0f75d6461a0d690c585a73ac253d850e7325e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T00:46:41.000Z",
+      "id": "2128289786242953465",
+      "path": "content/2026-12-03_x_untitled.md",
+      "sha256": "83019ccb7783a1f96b43e22b82ad1c03e32da2cc34d6e965773a2807afe5e018",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T04:44:49.000Z",
+      "id": "2128349713636417556",
+      "path": "content/2026-12-03_x_where-are-your-skills-and-instructions-written-if.md",
+      "sha256": "56b49f3f480ee6bff2956599dcb2218cf107b222506c33202d9705b8b40edec8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T04:41:26.000Z",
+      "id": "2128348861714616627",
+      "path": "content/2026-12-03_x_yeah-the-learning-curve-is-a-common-feedback.md",
+      "sha256": "10b13683df63df7978a2f9acef1d5241de726d27e932b75010c4670321d725c6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T05:06:40.000Z",
+      "id": "2128355214080332148",
+      "path": "content/2026-12-03_x_yup-i-do-this-very-often-will-cover.md",
+      "sha256": "20bdede43cd5ca4c4551745ca5fc4c1883f67f994c8524d1559c39c497b8b8c4",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-02T10:52:28Z",
+  "updated_at": "2026-12-03T10:54:04Z",
   "version": 1
 }
