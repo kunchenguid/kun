@@ -16591,6 +16591,20 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-03T16:19:58.000Z",
+      "id": "2128524653572620455",
+      "path": "content/2026-12-03_x_can-you-share-more-details-what-model-was.md",
+      "sha256": "364b8b2142cb6110bfe8fcfe06b00858bbeb98faeacb853bf07eaf8679938815",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T21:06:04.000Z",
+      "id": "2128596652412023068",
+      "path": "content/2026-12-03_x_diversity-of-models-is-good.md",
+      "sha256": "4a2f683aefdd4025cb6f43b090a946c8757b61dd0fd5be2dcf3d41c53b82c47a",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-03T04:11:34.000Z",
       "id": "2128341348445266323",
       "path": "content/2026-12-03_x_good-one-for-sure.md",
@@ -16619,10 +16633,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-03T16:07:43.000Z",
+      "id": "2128521570809512238",
+      "path": "content/2026-12-03_x_i-built-it-because-chat-was-limiting-me.md",
+      "sha256": "525bd123c8f2bfaae138207080ff63b9dd527df9ff09147e843f5e8ae420cd8d",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-03T04:57:56.000Z",
       "id": "2128353017128968335",
       "path": "content/2026-12-03_x_i-couldnt-care-less-about-number-of-commits.md",
       "sha256": "678a03d01ba6413b471e08bb9b70318a2cf9ac8d2e4ceb59a57892b811751a1f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T20:38:37.000Z",
+      "id": "2128589745584537970",
+      "path": "content/2026-12-03_x_i-do-have-a-whole-roadmap-of-team.md",
+      "sha256": "69b5c4a7302ecb9deb1bb43086b2e9e959bc166ec42d2b1eb6939e1a981ef8cd",
       "source": "x"
     },
     {
@@ -16654,6 +16682,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-03T19:08:34.000Z",
+      "id": "2128567085425111287",
+      "path": "content/2026-12-03_x_if-you-click-on-the-messages-that-sit.md",
+      "sha256": "af47601ab3569bcba09dc694d6c485ce9da779fde9e746839393d14a1693b379",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-03T06:17:01.000Z",
       "id": "2128372915880284513",
       "path": "content/2026-12-03_x_infinitary-is-self-aware-multi-account-can-be.md",
@@ -16675,6 +16710,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-03T20:21:08.000Z",
+      "id": "2128585346623635955",
+      "path": "content/2026-12-03_x_oh-yeah-not-everything-from-og-firstmate-can.md",
+      "sha256": "8dc5f2d597308928b9397e658d8fa1e4536d16863e79535ac0b58ad6af773627",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-03T02:43:54.000Z",
       "id": "2128319284212572210",
       "path": "content/2026-12-03_x_oooh-must-be-s-uptick.md",
@@ -16686,6 +16728,48 @@
       "id": "2128321589561405453",
       "path": "content/2026-12-03_x_planning-on-recording-a-video-of-how-i.md",
       "sha256": "33a9f1e4f4c6e76b33b24082a4ebd5a02ce90a8976664ad47da8f51dae2dd5af",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T20:42:19.000Z",
+      "id": "2128590675889545571",
+      "path": "content/2026-12-03_x_really-appreciate-it.md",
+      "sha256": "830ec2a2046aabc2c14645f48745f36910f4e99783638a9835c9c4bf714fb86e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T21:27:08.000Z",
+      "id": "2128601957342629970",
+      "path": "content/2026-12-03_x_rt-psa-can-be-used-for-more-than.md",
+      "sha256": "094eaae5216656d59c8a306f06e94b0b916bc66d4e5be116e33a3a94064f7cbc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T20:07:14.000Z",
+      "id": "2128581847919792457",
+      "path": "content/2026-12-03_x_short-answer-yes-will-try-to-cover-more.md",
+      "sha256": "3d60c26f22febba39902450260fa180bc42a04c1d56b2ebafc9ad70f0e2f550e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T20:09:11.000Z",
+      "id": "2128582341253898274",
+      "path": "content/2026-12-03_x_skills-installed-in-each-repo-are-still-all.md",
+      "sha256": "683303fd0138d174a06ad8b0a9f664c37dbdb547d085b2c810f315182039a71d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T21:28:04.000Z",
+      "id": "2128602190390706527",
+      "path": "content/2026-12-03_x_so-much-power.md",
+      "sha256": "0339e385a2915746b6c905e56c7ef5e86c4bbf2be15d445aaa96dcce9c95a959",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T19:04:43.000Z",
+      "id": "2128566116213768391",
+      "path": "content/2026-12-03_x_thanks-for-filing-the-issue-will-look-into.md",
+      "sha256": "dc34afbae823ff8e31b24cb52fb99ce537b556f2170b221cd1aa0c9171bca9bf",
       "source": "x"
     },
     {
@@ -16703,10 +16787,45 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-03T21:03:48.000Z",
+      "id": "2128596085132419093",
+      "path": "content/2026-12-03_x_the-way-i-count-my-claude-quota-now.md",
+      "sha256": "fb98a9795d3ab4eaa8f6de8dc2f13304d0fee13ea57e1a52a0baf19abbbbdfcf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T22:14:22.000Z",
+      "id": "2128613841261228521",
+      "path": "content/2026-12-03_x_they-are-this-is-not-a-niche-use.md",
+      "sha256": "726c3a49e6d91b11ad853bff6b48be5058c767e2ec7362f47affe60722d4fe0b",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-03T00:46:41.000Z",
       "id": "2128289786242953465",
       "path": "content/2026-12-03_x_untitled.md",
       "sha256": "83019ccb7783a1f96b43e22b82ad1c03e32da2cc34d6e965773a2807afe5e018",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T22:12:54.000Z",
+      "id": "2128613473869566317",
+      "path": "content/2026-12-03_x_untitled_69566317.md",
+      "sha256": "a50e01d7dc18d3d77c57a832319d965afceba3534473359406d0eedf6f13ea21",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T21:56:02.000Z",
+      "id": "2128609228424388847",
+      "path": "content/2026-12-03_x_what-a-great-name-for-new-products.md",
+      "sha256": "59961be5659cd582c672ed8e900e732e5d96e95b282b09da46e095f182c9cdbb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T21:38:53.000Z",
+      "id": "2128604913613865128",
+      "path": "content/2026-12-03_x_when-everything-is-charged-with-api-pricing-many.md",
+      "sha256": "d6e4902930657c48a66ec4466e66d80c63a9dbbef61913a07f5e41da11bfaced",
       "source": "x"
     },
     {
@@ -16717,10 +16836,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-03T19:57:51.000Z",
+      "id": "2128579489181679998",
+      "path": "content/2026-12-03_x_will-provide-an-option-for-it.md",
+      "sha256": "801cf862b615c1bb794b927b735653c55c573b3c79bdffd3d6aafb82c8c35879",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-03T04:41:26.000Z",
       "id": "2128348861714616627",
       "path": "content/2026-12-03_x_yeah-the-learning-curve-is-a-common-feedback.md",
       "sha256": "10b13683df63df7978a2f9acef1d5241de726d27e932b75010c4670321d725c6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-03T20:51:03.000Z",
+      "id": "2128592876963762376",
+      "path": "content/2026-12-03_x_yep-thats-exactly-describing-the-card-ux-in.md",
+      "sha256": "ae8a61f8a692c0204335cabc6c0c97a7cb084cdc08bb50878333915da3b54384",
       "source": "x"
     },
     {
@@ -16729,8 +16862,85 @@
       "path": "content/2026-12-03_x_yup-i-do-this-very-often-will-cover.md",
       "sha256": "20bdede43cd5ca4c4551745ca5fc4c1883f67f994c8524d1559c39c497b8b8c4",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T00:23:07.000Z",
+      "id": "2128646244713284053",
+      "path": "content/2026-12-04_x_been-a-bit-busy-since-the-monday-launch.md",
+      "sha256": "ff20e57dd0ed2f9aa97a9a61f21bb827a075e9b334c0bae122f124964ba1792e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T01:28:01.000Z",
+      "id": "2128662576523612523",
+      "path": "content/2026-12-04_x_good-use-case-will-try-to-provide-a.md",
+      "sha256": "457e8e97cdd19461a6e2c1e88a9f161e19ee4724424f4a26d748a2b45ade4cf8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T00:46:37.000Z",
+      "id": "2128652156605694140",
+      "path": "content/2026-12-04_x_hmm-whats-your-machine-setup-theres-a-gap.md",
+      "sha256": "3ab7de0ff3de671a8774897f33b07a3fc53d80a5fea7dcfc36312d7c9ee9380c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T03:34:52.000Z",
+      "id": "2128694499136491838",
+      "path": "content/2026-12-04_x_i-have-a-cpu-ram-monitor-and-a.md",
+      "sha256": "b760b0472e7509870bfff04eacacc01d9289875b4f45e2120d8cb027f202f0ab",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T00:35:55.000Z",
+      "id": "2128649466945397091",
+      "path": "content/2026-12-04_x_infinitary-allows-a-single-app-even-from-your.md",
+      "sha256": "900af78d167965ae61cb877f3a3cef459f16dd277192baa4cbf10fe9664178e6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T02:18:55.000Z",
+      "id": "2128675385496002929",
+      "path": "content/2026-12-04_x_it-runs-on-your-own-machines-avoiding-vendor.md",
+      "sha256": "26ad33e5650f2e03f762acc963bd315a5b9d151fd4841a0f8c64357b9273262e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T00:52:26.000Z",
+      "id": "2128653621915263405",
+      "path": "content/2026-12-04_x_ok-ill-ship-another-release-with-this-support.md",
+      "sha256": "4f91cda01f3d9b7ec3245e325725e998ad633aa24863feeabea29a24eb2167d8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T09:18:44.000Z",
+      "id": "2128781035391594784",
+      "path": "content/2026-12-04_x_rt-feel-like-euphoria-when-ambient-music-is.md",
+      "sha256": "fc1dbcc5ce6ca6757573abf800276cc9226deb5f67f0cfad9460c2d2cd323e9a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T05:17:33.000Z",
+      "id": "2128720339630997757",
+      "path": "content/2026-12-04_x_rt-real-footage-of-first-mate-in-infinitary.md",
+      "sha256": "03295d1c1b701a620450e793f6451384e1445222078dce859cd7e1cf55b0d8ff",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T01:14:28.000Z",
+      "id": "2128659168013983846",
+      "path": "content/2026-12-04_x_they-are-separate-systems-so-they-dont-interfere.md",
+      "sha256": "562c332f66c537973514fb4bb70b3dcd61a19d89b345c60f372f2c98c3788228",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T09:18:40.000Z",
+      "id": "2128781019033764018",
+      "path": "content/2026-12-04_x_untitled.md",
+      "sha256": "a1e6cce9266e2cb20fb0779c8a7b63d12cc261496dafa09b216f25c8a311c74e",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-03T10:54:04Z",
+  "updated_at": "2026-12-04T10:49:37Z",
   "version": 1
 }
