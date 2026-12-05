@@ -16864,6 +16864,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-04T20:41:37.000Z",
+      "id": "2128952887770579102",
+      "path": "content/2026-12-04_x_and-the-orchestrator-in-infinitary-is-designed-to.md",
+      "sha256": "c9401d07bb5dde72c2f1a771e1284030dfbef2290d12d967ae67b920d7007187",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-04T00:23:07.000Z",
       "id": "2128646244713284053",
       "path": "content/2026-12-04_x_been-a-bit-busy-since-the-monday-launch.md",
@@ -16878,10 +16885,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-04T20:26:41.000Z",
+      "id": "2128949132660560000",
+      "path": "content/2026-12-04_x_hello-neon.md",
+      "sha256": "edb79383dca918d91fcb799fe8d9e3d8596f66e45c8ecbb0a98181b10da7bb59",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-04T00:46:37.000Z",
       "id": "2128652156605694140",
       "path": "content/2026-12-04_x_hmm-whats-your-machine-setup-theres-a-gap.md",
       "sha256": "3ab7de0ff3de671a8774897f33b07a3fc53d80a5fea7dcfc36312d7c9ee9380c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T19:10:38.000Z",
+      "id": "2128929994076467259",
+      "path": "content/2026-12-04_x_i-constantly-have-50-100-agents-running-on.md",
+      "sha256": "bbb4d8193845b6f5d2ec402cbf820f32bdff9f46870c77ee684b874c9b4874e5",
       "source": "x"
     },
     {
@@ -16892,6 +16913,27 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-04T19:49:23.000Z",
+      "id": "2128939744272990605",
+      "path": "content/2026-12-04_x_i-love-neon-so-fun-to-chat-with.md",
+      "sha256": "2c224a632aa81c8b3cbb71d804d6e690161febaab31586a020be58ea7d3f19ae",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T21:06:26.000Z",
+      "id": "2128959135765164521",
+      "path": "content/2026-12-04_x_i-really-like-how-it-talks-and-presents.md",
+      "sha256": "29263ac3052169b7858f8d59379f8fc02b3d4e97770ff3a3b4c97d1dcd68b406",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T19:29:24.000Z",
+      "id": "2128934716216943092",
+      "path": "content/2026-12-04_x_i-said-id-get-a-google-ai-ultra.md",
+      "sha256": "ad2626a4bfa81a138275f4dc4c55826b1c1ec1de83fd66807c89b0794d573284",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-04T00:35:55.000Z",
       "id": "2128649466945397091",
       "path": "content/2026-12-04_x_infinitary-allows-a-single-app-even-from-your.md",
@@ -16899,10 +16941,52 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-04T20:54:16.000Z",
+      "id": "2128956072530792453",
+      "path": "content/2026-12-04_x_infinitary-is-more-of-a-harness-than-pure.md",
+      "sha256": "b786fa537676b3ed2c03ab42a3f87868e6d9e420d0762dfa771e5f5e04550bb1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T21:03:33.000Z",
+      "id": "2128958408812572942",
+      "path": "content/2026-12-04_x_it-doesnt-even-last-12-minutes-when-i.md",
+      "sha256": "97b571e470d53e190aae8acfcf6982e43dee4340a68e7d25df7678974b5ac720",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-04T02:18:55.000Z",
       "id": "2128675385496002929",
       "path": "content/2026-12-04_x_it-runs-on-your-own-machines-avoiding-vendor.md",
       "sha256": "26ad33e5650f2e03f762acc963bd315a5b9d151fd4841a0f8c64357b9273262e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T17:11:37.000Z",
+      "id": "2128900043163996385",
+      "path": "content/2026-12-04_x_lol-seems-the-chat-button-bugged-shouldn-t.md",
+      "sha256": "eb2a0d0e5eae4ad962d52e897664342c5d3095a5508fba791d58fc6e41e59040",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T20:57:34.000Z",
+      "id": "2128956904303136916",
+      "path": "content/2026-12-04_x_neon-arrived-just-on-time.md",
+      "sha256": "7b5395f52f355ada28dc6f9a8889c7f5db400e930fb5bf10b15a8e980e6d32aa",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T21:12:23.000Z",
+      "id": "2128960631575601473",
+      "path": "content/2026-12-04_x_non-agy-harnesses-can-call-agy-via-acp.md",
+      "sha256": "87bb9f6b9b253de84bb520504bc8eeb229f2d4bde3e0ba0e15eb42335fa9edf0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T20:31:24.000Z",
+      "id": "2128950319325540437",
+      "path": "content/2026-12-04_x_not-3p-harness-gt-api-its-3p-harness.md",
+      "sha256": "2f13b1170f7e528e749eb319e9b85aa5beb3baf608c3ba2fab891f19330fe81f",
       "source": "x"
     },
     {
@@ -16920,10 +17004,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-04T17:11:42.000Z",
+      "id": "2128900063237919047",
+      "path": "content/2026-12-04_x_rt-now-also-request-refunds-for-me-for.md",
+      "sha256": "ebc57266fa3ce93b306b4656015d8f4b34a1e6796b95388cd0d0de08351fe26f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T20:37:38.000Z",
+      "id": "2128951886200156304",
+      "path": "content/2026-12-04_x_rt-one-thing-that-i-like-with-is.md",
+      "sha256": "92dd1897f1fb6e99d7ed8c2adb73d8ae041659bf164776edcf59d3787f36e62e",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-04T05:17:33.000Z",
       "id": "2128720339630997757",
       "path": "content/2026-12-04_x_rt-real-footage-of-first-mate-in-infinitary.md",
       "sha256": "03295d1c1b701a620450e793f6451384e1445222078dce859cd7e1cf55b0d8ff",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T17:28:09.000Z",
+      "id": "2128904200050667524",
+      "path": "content/2026-12-04_x_there-are-two-motives-1-higher-stickiness-and.md",
+      "sha256": "1f111ec7f9fbbe8b4d2fb672aaa43a3e11c37e16e13c41d149c6e152d3cc7f0d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T17:17:50.000Z",
+      "id": "2128901604887998916",
+      "path": "content/2026-12-04_x_they-are-not-even-great-for-coding.md",
+      "sha256": "d6f3dec545fab2feff2054b9536e1a16a38a4b874ce29a748f8c29549e44d113",
       "source": "x"
     },
     {
@@ -16934,13 +17046,111 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-04T20:23:16.000Z",
+      "id": "2128948271326613738",
+      "path": "content/2026-12-04_x_they-were-very-explicit-about-whats-okay-vs.md",
+      "sha256": "fdabe827e91cc1bf4468ece5ffca04c7fa2b2f205343febb9d59719af99a0a8d",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-04T09:18:40.000Z",
       "id": "2128781019033764018",
       "path": "content/2026-12-04_x_untitled.md",
       "sha256": "a1e6cce9266e2cb20fb0779c8a7b63d12cc261496dafa09b216f25c8a311c74e",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T19:53:02.000Z",
+      "id": "2128940660837478894",
+      "path": "content/2026-12-04_x_untitled_37478894.md",
+      "sha256": "c29cdaed59b2c29df75f262812be3c4bba95dc2ff2af8dcf603aeba4e8370d2e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T23:23:09.000Z",
+      "id": "2128993538855882806",
+      "path": "content/2026-12-04_x_untitled_55882806.md",
+      "sha256": "a0a6c5d608e158495751c4b2f0206dde6e7bc62ccac5b7aaabebb42e05e81564",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T19:17:00.000Z",
+      "id": "2128931593494593899",
+      "path": "content/2026-12-04_x_way-less-than-50k.md",
+      "sha256": "2c7fbff37c926db6c0e80f4dbad84963c15a2b5408215cd3aa56448b7fa4a8f1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T19:33:47.000Z",
+      "id": "2128935818496721164",
+      "path": "content/2026-12-04_x_yes-they-made-a-high-profile-change-to.md",
+      "sha256": "e21e3f05d43f77ce2b527d2ba4ddff0c19ee4b12dc4db419027bd4fdfda27c83",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-04T22:19:30.000Z",
+      "id": "2128977520951541843",
+      "path": "content/2026-12-04_x_yup-thats-in-the-coming-release.md",
+      "sha256": "50db4728eb08939ca6225d8885b5c290979be6e348eb9a7f955002d0be98cddc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T08:23:43.000Z",
+      "id": "2129129577687760901",
+      "path": "content/2026-12-05_x_100-hours-of-h100-is-actually-pretty-powerful.md",
+      "sha256": "38dfd074b22a86faae55d376c94b670a53c1af2370da7069b4e9d7e7fe10f48c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T09:53:54.000Z",
+      "id": "2129152272873734407",
+      "path": "content/2026-12-05_x_as-long-as-you-use-agy-not-hitting.md",
+      "sha256": "1870a90c0b4dbb8d42cda2af0513d695fc49ec796b8e595c45ad6c9d2352ee13",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T09:53:25.000Z",
+      "id": "2129152150475579779",
+      "path": "content/2026-12-05_x_harnesses-can-call-harnesses.md",
+      "sha256": "96973633df105e889faacfc61ebaed12a65126bd62ffe78f6d1bdbb22cd07edf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T10:16:46.000Z",
+      "id": "2129158029153296877",
+      "path": "content/2026-12-05_x_i-think-they-said-pooling-subs-via-a.md",
+      "sha256": "5c644547631be9b43544cf9a4c86a6175c791e2c9016f541b9e74c6387f0fb21",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T09:07:18.000Z",
+      "id": "2129140545310396910",
+      "path": "content/2026-12-05_x_oh-to-be-clear-im-not-speaking-of.md",
+      "sha256": "5b8a3e2722fdebb19af7a42e470966e8c2d35de91ca024c23e42da17158af309",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T08:03:52.000Z",
+      "id": "2129124584263975146",
+      "path": "content/2026-12-05_x_some-pretty-advanced-usage-here-til-gemini-api.md",
+      "sha256": "bbe05810519fc0faa7f659797a96e92550620af41132f6b9d3168e5de586ec88",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T04:56:24.000Z",
+      "id": "2129077403658121392",
+      "path": "content/2026-12-05_x_thanks-i-put-in-the-limit-to-prevent.md",
+      "sha256": "4218b4c847b65f6ffe415feae5dee9882088bdb808628457e2fa580607b5dd89",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-05T09:11:17.000Z",
+      "id": "2129141548675965359",
+      "path": "content/2026-12-05_x_to-clarify-their-new-terms-still-dont-allow.md",
+      "sha256": "e5aa02afc9749f082f28aa81d95b0e10667cc26a9f8697247b62ecf19af2f864",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-04T10:49:37Z",
+  "updated_at": "2026-12-05T10:56:24Z",
   "version": 1
 }
