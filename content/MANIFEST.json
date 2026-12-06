@@ -17149,8 +17149,148 @@
       "path": "content/2026-12-05_x_to-clarify-their-new-terms-still-dont-allow.md",
       "sha256": "e5aa02afc9749f082f28aa81d95b0e10667cc26a9f8697247b62ecf19af2f864",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T08:27:43.000Z",
+      "id": "2129492972400148574",
+      "path": "content/2026-12-06_x_agreed.md",
+      "sha256": "ce13550d080017d2cd5a3e6ffb0c0c7cb41d2aea2e54e5bd8701e8776e4e96c2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T00:39:56.000Z",
+      "id": "2129375249527693432",
+      "path": "content/2026-12-06_x_awesome-to-hear-thats-a-good-point-as.md",
+      "sha256": "e6d55fbf1a109a97df46170e36c613fdf01fa0f27eb9004838166125dad22479",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T03:34:38.000Z",
+      "id": "2129419217275703515",
+      "path": "content/2026-12-06_x_check-out-infinitary.md",
+      "sha256": "fc9cfe21b4aba72f51ffae7fba8627c56a5783e2747588575f8836c2b9bb628f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T08:33:03.000Z",
+      "id": "2129494315420487853",
+      "path": "content/2026-12-06_x_definitely-takes-some-getting-used-to-but-feel.md",
+      "sha256": "30f47ff3056365b31504ce900cf152363bb2b9b46deb8677eea8fac0ca49b97f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T05:49:34.000Z",
+      "id": "2129453173387710734",
+      "path": "content/2026-12-06_x_haha-i-actually-just-finished-that-zone-beautiful.md",
+      "sha256": "dae2676d10fcb2c2185cef69bfa2cd202d2b2bae26f57a39c05086fabcbd06d1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T01:15:13.000Z",
+      "id": "2129384130488258976",
+      "path": "content/2026-12-06_x_hmm-without-knowing-more-details-about-your-repo.md",
+      "sha256": "45f9ad70adeabe76b95362737525e82fb49390ba2282faecc0533b1186153486",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T02:46:27.000Z",
+      "id": "2129407090154406230",
+      "path": "content/2026-12-06_x_hope-being-open-source-makes-it-relatively-easy.md",
+      "sha256": "9843fba024ba2a7d8a2b16f30547fea88256a8a6cc16ffad5be6f98fefabc860",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T01:49:11.000Z",
+      "id": "2129392680841158926",
+      "path": "content/2026-12-06_x_i-m-still-merging-prs-for-og-firstmate.md",
+      "sha256": "a87aaa566c153d160b74ac281c636e0c422d273e4ed4465459c7d94d86dbfdb6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T10:44:57.000Z",
+      "id": "2129527508265775371",
+      "path": "content/2026-12-06_x_i-think-their-solution-is-the-unified-x.md",
+      "sha256": "a7b78b1541f0271007a149cf75c3acfd53670e0b6eb5d391ffb046e57da0585c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T03:27:18.000Z",
+      "id": "2129417370133475417",
+      "path": "content/2026-12-06_x_it-s-coming.md",
+      "sha256": "c1d98da4324f4d5a614cdad02bf9a96b62a997a5888904c3a319146c45fa21c3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T05:29:58.000Z",
+      "id": "2129448241297314231",
+      "path": "content/2026-12-06_x_keen-to-hear-how-it-goes.md",
+      "sha256": "89b87e234b162a9634a7dc57cc58d483499383212337198f604bd72e7f66ba0e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T08:14:47.000Z",
+      "id": "2129489719839088768",
+      "path": "content/2026-12-06_x_mac-can-run-in-mac-vms-on-macs.md",
+      "sha256": "f234ae548b790b97e22f7dfabc4f1582c352b229659a1c6e7a28d54ce281029a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T10:20:57.000Z",
+      "id": "2129521467629113735",
+      "path": "content/2026-12-06_x_more-and-more-people-gave-a-try-over.md",
+      "sha256": "f557c195b7f4630b0cec37edc41884eea1f483b41237cfcdadc7bab84ec1c9c4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T08:27:20.000Z",
+      "id": "2129492876812001721",
+      "path": "content/2026-12-06_x_rt-once-you-try-it-is-hard-to.md",
+      "sha256": "6a503363a5b92d5cc4798c7678a8e82d2d9ba40f959218cb2c0165bfa9d84e97",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T03:30:16.000Z",
+      "id": "2129418116082102779",
+      "path": "content/2026-12-06_x_the-first-generation-of-agent-harnesses-were-designed.md",
+      "sha256": "071a6a87ea037305007a099949573f17748b7b623581dc3a43443b2fe1b16f7a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T01:37:11.000Z",
+      "id": "2129389657498763389",
+      "path": "content/2026-12-06_x_the-infinitary-ios-app-is-also-pretty-awesome.md",
+      "sha256": "ffc35b3545501b4493ef0706bd7646112a3cd3e1612d5a0ef1b7408a130ae52c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T10:31:22.000Z",
+      "id": "2129524089681535032",
+      "path": "content/2026-12-06_x_unfortunately-cursor-subscription-has-different-terms-and-sdk.md",
+      "sha256": "af2ee8387d9d7ea4ae605c99768e686570450a7317e7d01bddabe4496b33430e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T10:02:36.000Z",
+      "id": "2129516850166079702",
+      "path": "content/2026-12-06_x_untitled.md",
+      "sha256": "db611f7dd21eca11165f1c6d6b1400348fb709b2aed63ec49bbe06a4462cc9f7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T00:32:33.000Z",
+      "id": "2129373395322335370",
+      "path": "content/2026-12-06_x_what-are-they-waiting-on-ci-pipelines.md",
+      "sha256": "1ddc5644038581d81984ce8da19e5b5ec27637567c650a62aeb6b1d60af11dc6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T00:55:47.000Z",
+      "id": "2129379239166415177",
+      "path": "content/2026-12-06_x_yes-im-making-a-video-this-week-to.md",
+      "sha256": "d951c75c8477c4e53367ce3a3adc033e243b7e6a153cb33f925a0518139f8da9",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-05T10:56:24Z",
+  "updated_at": "2026-12-06T10:50:34Z",
   "version": 1
 }
