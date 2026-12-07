@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-06_
-_Latest source window: X posts and replies from 2026-12-06 (UTC), public Substack refresh (0 new posts; endpoint still returning 400), and public YouTube RSS refresh (0 new videos; 6 older videos re-surfaced, transcripts blocked so archived files kept)._
-_Latest run analyzed 20 new X items (mostly Infinitary launch support replies plus one harness-direction post), 0 Substack items, and 0 new YouTube transcripts; no voice pattern changed._
+_Last updated: 2026-12-07_
+_Latest source window: X posts and replies from 2026-12-06 to 2026-12-07 (UTC), public Substack refresh (0 new posts; endpoint still returning 400), and public YouTube RSS refresh (0 new videos; 6 older videos re-surfaced with transcripts available, archived files unchanged)._
+_Latest run analyzed 16 new X items (mostly Infinitary launch support replies plus a two-line alignment aphorism and a personal-experience quote post), 0 Substack items, and 0 new YouTube transcripts; no voice pattern changed._
 
 ### Summary
 

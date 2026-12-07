@@ -17165,6 +17165,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-06T19:16:20.000Z",
+      "id": "2129656204565807381",
+      "path": "content/2026-12-06_x_can-you-share-an-example-of-a-done.md",
+      "sha256": "f644aaa0f1de8cc6d926d4a64b455a415a1a8790ba425ef759887392739ac9b7",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-06T03:34:38.000Z",
       "id": "2129419217275703515",
       "path": "content/2026-12-06_x_check-out-infinitary.md",
@@ -17221,6 +17228,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-06T19:38:19.000Z",
+      "id": "2129661734298538375",
+      "path": "content/2026-12-06_x_it-truly-is-only-the-beginning-the-way.md",
+      "sha256": "c891e4470a09ee7703d83772def1afa899b32dac31f2dc1635995cd31d2c19b9",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-06T05:29:58.000Z",
       "id": "2129448241297314231",
       "path": "content/2026-12-06_x_keen-to-hear-how-it-goes.md",
@@ -17263,6 +17277,20 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-06T21:34:37.000Z",
+      "id": "2129691000952279073",
+      "path": "content/2026-12-06_x_the-term-software-factory-is-almost-only-being.md",
+      "sha256": "66ed634b4b763d23989357d7326f5c04ebf67384159874697945ea6832bdf379",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T20:19:21.000Z",
+      "id": "2129672063032131920",
+      "path": "content/2026-12-06_x_theres-no-asian-hate-said-a-non-asian.md",
+      "sha256": "8efe999646e961739a8c4f830e5bfc28305c66e8351675695e44de864eef0663",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-06T10:31:22.000Z",
       "id": "2129524089681535032",
       "path": "content/2026-12-06_x_unfortunately-cursor-subscription-has-different-terms-and-sdk.md",
@@ -17277,10 +17305,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-06T20:43:07.000Z",
+      "id": "2129678041249112491",
+      "path": "content/2026-12-06_x_untitled_49112491.md",
+      "sha256": "529fc1bc0675490dde376b8e5a654c7b1c05b68c447082a3a7c1f20133cf6e9c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T20:30:05.000Z",
+      "id": "2129674761555104148",
+      "path": "content/2026-12-06_x_untitled_55104148.md",
+      "sha256": "e27820cac0c3f1aab3a0c896eee42552745a1485eb888ae4c00c80a280ed185a",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-06T00:32:33.000Z",
       "id": "2129373395322335370",
       "path": "content/2026-12-06_x_what-are-they-waiting-on-ci-pipelines.md",
       "sha256": "1ddc5644038581d81984ce8da19e5b5ec27637567c650a62aeb6b1d60af11dc6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T21:53:18.000Z",
+      "id": "2129695706361589843",
+      "path": "content/2026-12-06_x_why-fix-things-that-should-no-longer-exist.md",
+      "sha256": "c33824913821f601b37b2f29f1605e7afa659e536ea3dd15b548c6115a99818b",
       "source": "x"
     },
     {
@@ -17289,8 +17338,71 @@
       "path": "content/2026-12-06_x_yes-im-making-a-video-this-week-to.md",
       "sha256": "d951c75c8477c4e53367ce3a3adc033e243b7e6a153cb33f925a0518139f8da9",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-06T20:04:29.000Z",
+      "id": "2129668320320459088",
+      "path": "content/2026-12-06_x_yes-its-feedback-in-the-main-chat.md",
+      "sha256": "0f17abb6706fcae7286ca478c8baf791f5334b9bf9976f7f2bdfab7578305665",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T05:17:23.000Z",
+      "id": "2129807462459208023",
+      "path": "content/2026-12-07_x_ai-is-reasonably-well-aligned-with-humans-it.md",
+      "sha256": "cac1eb2b3df0a6f6c081f088fde2a688dc78cf340bb087dd826e28b1ad3fb333",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T10:10:57.000Z",
+      "id": "2129881342343319628",
+      "path": "content/2026-12-07_x_haha-a-bit-of-an-overstatement-about-me.md",
+      "sha256": "af5144b37c990800498782b3760846b805711e5d67d4c5b56a374894f6f5c4bf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T10:09:18.000Z",
+      "id": "2129880923848229214",
+      "path": "content/2026-12-07_x_in-the-intelligence-tab-there-s-a-whole.md",
+      "sha256": "d81ce0f5db0581a518e083c2ddd514f25c59515514e1df102524439f86adba57",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T06:41:15.000Z",
+      "id": "2129828565676114119",
+      "path": "content/2026-12-07_x_infinitary-could-be-a-great-solution-for-you.md",
+      "sha256": "3e472132e36ab10c5e0fbd0fa1e05e88b04d9522911a986f625d6ac20f5e92a3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T00:49:23.000Z",
+      "id": "2129740017136451666",
+      "path": "content/2026-12-07_x_lol-jev-is-the-model-that-worked-the.md",
+      "sha256": "be112c8423b481e0d84406380478bd2f11260ff6232f6e55dff9947e61c4d9cc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T00:47:03.000Z",
+      "id": "2129739431255199778",
+      "path": "content/2026-12-07_x_rt-the-last-24-hours-killing-it.md",
+      "sha256": "9b5060f6cf87ed131138cca7f033bef851d0dd6b3216af0bbea1f7831d809ae4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T06:27:12.000Z",
+      "id": "2129825033845633168",
+      "path": "content/2026-12-07_x_soon.md",
+      "sha256": "0eae6317b88b7f73f7cdbe114a739445909ce840781bb7821d4116249154f4d4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T00:47:01.000Z",
+      "id": "2129739423529283735",
+      "path": "content/2026-12-07_x_wow-200-tasks-done-in-24-hours.md",
+      "sha256": "547e168e097d3f690d0e286a0edea8f6bcd4eb2a2b408d5c8aa499c8481c95a4",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-06T10:50:34Z",
+  "updated_at": "2026-12-07T10:54:04Z",
   "version": 1
 }
