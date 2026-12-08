@@ -17354,6 +17354,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-07T18:38:11.000Z",
+      "id": "2130008991313142263",
+      "path": "content/2026-12-07_x_big-crew-captain.md",
+      "sha256": "684dd3c85abd50b36183cb3273dd24343581390c978fede240bb485597781664",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-07T10:10:57.000Z",
       "id": "2129881342343319628",
       "path": "content/2026-12-07_x_haha-a-bit-of-an-overstatement-about-me.md",
@@ -17368,6 +17375,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-07T19:01:31.000Z",
+      "id": "2130014863871369534",
+      "path": "content/2026-12-07_x_infinitary-comes-with-many-themes-in-both-light.md",
+      "sha256": "c03afbe9f15f3c25c9f57cc83ec573e754d2a12cd15ef2bc123af2b57a73dea6",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-07T06:41:15.000Z",
       "id": "2129828565676114119",
       "path": "content/2026-12-07_x_infinitary-could-be-a-great-solution-for-you.md",
@@ -17375,10 +17389,80 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-07T23:50:50.000Z",
+      "id": "2130087669392982116",
+      "path": "content/2026-12-07_x_installed-ive-actually-never-really-tried-to-find.md",
+      "sha256": "dc30a42d7be413f8d701aa9088d95e3f9667b08be8e5cce9fdd65b0181041555",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T23:02:42.000Z",
+      "id": "2130075558063268304",
+      "path": "content/2026-12-07_x_it-s-a-new-harness-with-literally-no.md",
+      "sha256": "f2acdf2f3632b0d88ed4cdbb78869199a5b87b0c1ec0986b5c6f62394968aae6",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-07T00:49:23.000Z",
       "id": "2129740017136451666",
       "path": "content/2026-12-07_x_lol-jev-is-the-model-that-worked-the.md",
       "sha256": "be112c8423b481e0d84406380478bd2f11260ff6232f6e55dff9947e61c4d9cc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T21:23:14.000Z",
+      "id": "2130050525857247317",
+      "path": "content/2026-12-07_x_love-all-your-custom-panels-there.md",
+      "sha256": "e4739dd78813eac9df9285684a4c6ffef4a5f58f9043c5c28ceada9598e9877f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T23:38:40.000Z",
+      "id": "2130084608284963147",
+      "path": "content/2026-12-07_x_oooh-that-looks-so-good-too-bad-i.md",
+      "sha256": "df471a15edf004eccc9f3e28de21c2455d64e1dcc00ded6bacfbd9da331f8cc0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T16:35:32.000Z",
+      "id": "2129978124876283908",
+      "path": "content/2026-12-07_x_optimizing-ci-is-not-an-easy-problem-that.md",
+      "sha256": "a92150460d63277efc9341bed6edf080dcca9583564eec1f2e0f7aec1fc47ce9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T19:55:24.000Z",
+      "id": "2130028423250898967",
+      "path": "content/2026-12-07_x_proactive-disclosure-gt-progressive-disclosure.md",
+      "sha256": "da4466d06fa508311c4f297f7fd111b648ffddef9d33d4848bca6836e1f1aabb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T23:38:02.000Z",
+      "id": "2130084447743815710",
+      "path": "content/2026-12-07_x_rt-i-made-a-wow-forever-addon-as.md",
+      "sha256": "43f929ebad153238fade33112da338d314d664cb1c91fde106cebde085192e2e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T21:22:52.000Z",
+      "id": "2130050433997816168",
+      "path": "content/2026-12-07_x_rt-never-in-my-life-that-i-have.md",
+      "sha256": "0ff8c5a310a435e2b936644ddab07ede2ae4f098ee5ac2d350c4a968f054ed0e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T18:37:21.000Z",
+      "id": "2130008779764973580",
+      "path": "content/2026-12-07_x_rt-satisfat-rio-cc.md",
+      "sha256": "e7c896b57bd3b81b0c8fcf5a5e44ffe7e2c722054aa9388ffb7d16e629055ab7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T23:17:19.000Z",
+      "id": "2130079237063532874",
+      "path": "content/2026-12-07_x_rt-the-best-harness-ive-ever-used-now.md",
+      "sha256": "d41110d6e6079363e4ae2087b7a314fd1a10ee61890ad84e529bc67ccec0d3fd",
       "source": "x"
     },
     {
@@ -17396,13 +17480,132 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-07T21:50:02.000Z",
+      "id": "2130057270394511530",
+      "path": "content/2026-12-07_x_the-first-community-built-custom-panel-for-infinitary.md",
+      "sha256": "39d44074a7f6ca13b241217ab773166c589b4f84adf0e47115923d266d21bcbf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T17:37:17.000Z",
+      "id": "2129993664063791152",
+      "path": "content/2026-12-07_x_there-are-already-some-systems-in-place-to.md",
+      "sha256": "656299bec0757771f72f62cad02674874bac06867f66e0e74371166bca78a754",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T20:01:31.000Z",
+      "id": "2130029960178143563",
+      "path": "content/2026-12-07_x_untitled.md",
+      "sha256": "8e65aa6a7ce24dfa73053d4b2274cc893bbb07c805ed4d4cdd3c33335ed1ce12",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T20:29:15.000Z",
+      "id": "2130036942549262358",
+      "path": "content/2026-12-07_x_untitled_49262358.md",
+      "sha256": "65e947b93bfd1b77121437ba345be528d613d623de5ebf3d3a9470dc81e75317",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T20:04:36.000Z",
+      "id": "2130030739253334194",
+      "path": "content/2026-12-07_x_untitled_53334194.md",
+      "sha256": "64d8c6deb6893d90ac79041c3647e93c4595ce84765d667b086cde57cf88c623",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T21:56:24.000Z",
+      "id": "2130058874275365254",
+      "path": "content/2026-12-07_x_untitled_75365254.md",
+      "sha256": "41592fcef4ca2d0fd83331a3b9e09e8ac93ef67df2d20c01ff0a6b278f3c98e8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T23:04:07.000Z",
+      "id": "2130075916198146422",
+      "path": "content/2026-12-07_x_which-platform-are-you-on.md",
+      "sha256": "7a0b264730278a40f340c1e6e3a5ca4ef4c697897f8d2bc1c9a5c183306c3657",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-07T00:47:01.000Z",
       "id": "2129739423529283735",
       "path": "content/2026-12-07_x_wow-200-tasks-done-in-24-hours.md",
       "sha256": "547e168e097d3f690d0e286a0edea8f6bcd4eb2a2b408d5c8aa499c8481c95a4",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T22:51:15.000Z",
+      "id": "2130072676974866533",
+      "path": "content/2026-12-07_x_you-may-want-to-give-a-try-it.md",
+      "sha256": "5a8ca620e85fb48302293dac5ae0de92babb9db063ecb33cab6b044aec8437e2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-07T19:50:08.000Z",
+      "id": "2130027097741795345",
+      "path": "content/2026-12-07_x_you-need-an-automation-that-detects-github-outage.md",
+      "sha256": "ea2fb3fa67e2cdddc5f7892262134026006974a0949fe39029bd3de7fffe2233",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T01:13:51.000Z",
+      "id": "2130108562643013638",
+      "path": "content/2026-12-08_x_going-to-disagree-and-add-some-nuance-here.md",
+      "sha256": "770551d6a5c8f21adfef4c2ca817865db8e4a979d4e818dc8c23f9d4e0782615",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T02:54:00.000Z",
+      "id": "2130133767440470174",
+      "path": "content/2026-12-08_x_i-spent-almost-30-years-working-in-the.md",
+      "sha256": "6ad8034691cf438b893d210826332caa91cea01d6caa77d70ddb07f84a3e1e40",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T10:01:54.000Z",
+      "id": "2130241451879731268",
+      "path": "content/2026-12-08_x_i-think-the-idea-is-sound-but-in.md",
+      "sha256": "1210bb7f40d7fc0792d39dd7bdd3522c68b3a86d1ae12f6a76a46fd8801efc00",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T04:53:55.000Z",
+      "id": "2130163945310941660",
+      "path": "content/2026-12-08_x_if-everythings-working-well-you-really-dont-have.md",
+      "sha256": "b4a46131ce839229e5d468deb9eea653697bd166f6f6f6187fe0a3c4d16c5d4c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T05:32:10.000Z",
+      "id": "2130173568390697353",
+      "path": "content/2026-12-08_x_its-worse-when-such-terrible-crime-isnt-going.md",
+      "sha256": "f9adc5c3a9a56e5796364564cfa4c18e899b015dc5d00209600ab32bc015400f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T08:42:53.000Z",
+      "id": "2130221564482535474",
+      "path": "content/2026-12-08_x_software-factory-crash-course-agent-harness-llm-calls.md",
+      "sha256": "77a2388f5aeb258753566b2d386772b612bb2e73ae83a910b053a700c44f9bca",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T04:56:04.000Z",
+      "id": "2130164484857819379",
+      "path": "content/2026-12-08_x_untitled.md",
+      "sha256": "396637c9895a02c01ecfd2d585423c9fcc746bba6204b20e92edbe884fd40ea8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T09:39:02.000Z",
+      "id": "2130235696548085826",
+      "path": "content/2026-12-08_x_yep-you-got-it.md",
+      "sha256": "186e3e52db4a687086309f20ff853fd1bfdc6f03fdca43e3895b04f41e0102d3",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-07T10:54:04Z",
+  "updated_at": "2026-12-08T10:46:15Z",
   "version": 1
 }
