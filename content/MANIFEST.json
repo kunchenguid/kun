@@ -17557,6 +17557,20 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-08T20:42:43.000Z",
+      "id": "2130402719534047517",
+      "path": "content/2026-12-08_x_great-question-i-think-there-is-if-you.md",
+      "sha256": "468b9add2e8a6e44ca164dd720a988714c4ba2a86f7113f00ee23efdec9a3cd5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T20:22:24.000Z",
+      "id": "2130397605108867359",
+      "path": "content/2026-12-08_x_great-to-hear.md",
+      "sha256": "be03a61ae17144a51572d19b5f882f11e2d343e626ba8eb9f434c1e71efcb023",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-08T02:54:00.000Z",
       "id": "2130133767440470174",
       "path": "content/2026-12-08_x_i-spent-almost-30-years-working-in-the.md",
@@ -17585,10 +17599,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-08T20:55:11.000Z",
+      "id": "2130405854893711820",
+      "path": "content/2026-12-08_x_my-quick-explainer.md",
+      "sha256": "5b84c0dcc10cfa47a8c49fd26e0ca3b332f1262e240fea67bb6ab5762dfaf4a3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T18:33:40.000Z",
+      "id": "2130370241679270384",
+      "path": "content/2026-12-08_x_rt-i-second-this-building-with-is-like.md",
+      "sha256": "529515cf90e2dc0d0db9bbbec56530536b718bda0b9387c464682a8e549197f8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T23:46:27.000Z",
+      "id": "2130448954802524356",
+      "path": "content/2026-12-08_x_seen-so-many-of-these-we-vibe-coded.md",
+      "sha256": "184ee1c64769bdcf3c75b374cc7ae577645ba4a480d3453c72cca4b66ea80d79",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-08T08:42:53.000Z",
       "id": "2130221564482535474",
       "path": "content/2026-12-08_x_software-factory-crash-course-agent-harness-llm-calls.md",
       "sha256": "77a2388f5aeb258753566b2d386772b612bb2e73ae83a910b053a700c44f9bca",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-08T22:55:41.000Z",
+      "id": "2130436179757875369",
+      "path": "content/2026-12-08_x_thank-you-right-now-just-helping-spread-the.md",
+      "sha256": "d351e0b162babece22d54c3bd7d7a4bcea720d1dc64bbde5b114133d3a6c7adf",
       "source": "x"
     },
     {
@@ -17599,13 +17641,34 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-08T20:36:07.000Z",
+      "id": "2130401055397822665",
+      "path": "content/2026-12-08_x_with-og-firstmate-you-do-need-second-mates.md",
+      "sha256": "32189f48eaab2e156b8ea297dc33b6120a94dacd2545d8ee70f33fdb921ffa34",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-08T09:39:02.000Z",
       "id": "2130235696548085826",
       "path": "content/2026-12-08_x_yep-you-got-it.md",
       "sha256": "186e3e52db4a687086309f20ff853fd1bfdc6f03fdca43e3895b04f41e0102d3",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T04:18:00.000Z",
+      "id": "2130517294241751116",
+      "path": "content/2026-12-09_x_fun.md",
+      "sha256": "5d45bfe26de890451aa81891429722eaeefa4f9ae881ca62993487a0e404ad3a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T06:18:16.000Z",
+      "id": "2130547559412494618",
+      "path": "content/2026-12-09_x_making-a-video-showing-how-i-work.md",
+      "sha256": "09967fbb3b85aca1f1ed975b3aac34554344ec87a4053084acdf016dd24eba62",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-08T10:46:15Z",
+  "updated_at": "2026-12-09T10:53:27Z",
   "version": 1
 }
