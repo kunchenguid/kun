@@ -17655,10 +17655,52 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-09T19:50:57.000Z",
+      "id": "2130752077903393158",
+      "path": "content/2026-12-09_x_as-you-swipe-left-or-right-a-hint.md",
+      "sha256": "b5a3129831df3182d11ce79ca1636d769fec692d79b291e7dde51a5f9ee6bcad",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-09T04:18:00.000Z",
       "id": "2130517294241751116",
       "path": "content/2026-12-09_x_fun.md",
       "sha256": "5d45bfe26de890451aa81891429722eaeefa4f9ae881ca62993487a0e404ad3a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T22:15:16.000Z",
+      "id": "2130788395710562415",
+      "path": "content/2026-12-09_x_google-just-suspended-my-ai-ultra-subscription-just.md",
+      "sha256": "491e55faa94c77b020851d8953e0ab7f8d13ea5a8d6bf884de3d370127d2d0ab",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T18:57:08.000Z",
+      "id": "2130738534009192813",
+      "path": "content/2026-12-09_x_it-most-certainly-is-not-due-to-infinitary.md",
+      "sha256": "4bdb88bdde42b8cea5e6f7f97e4aca7ae87d862a5fff4fabe73ea7019ba7f357",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T18:16:51.000Z",
+      "id": "2130728397735375270",
+      "path": "content/2026-12-09_x_it-s-infinitary-ios-app.md",
+      "sha256": "b741fd3046919b0ed25a0d5760e3e20618fca64656563bcd74a86bc337beae4c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T18:39:06.000Z",
+      "id": "2130733996573331579",
+      "path": "content/2026-12-09_x_its-wip.md",
+      "sha256": "da0dcf457146b3d9dd7cf3d03f2a8e257d07873af9c84142e8bb31354e9667de",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T22:20:48.000Z",
+      "id": "2130789788634808554",
+      "path": "content/2026-12-09_x_just-agy-fortunately.md",
+      "sha256": "8721e8a08f12d0308e6b848e8b45da73e91a0937f45ebe16e24962ab3bc39419",
       "source": "x"
     },
     {
@@ -17667,8 +17709,99 @@
       "path": "content/2026-12-09_x_making-a-video-showing-how-i-work.md",
       "sha256": "09967fbb3b85aca1f1ed975b3aac34554344ec87a4053084acdf016dd24eba62",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T22:21:52.000Z",
+      "id": "2130790057586135162",
+      "path": "content/2026-12-09_x_right-gmail-etc-is-fine-but-this-is.md",
+      "sha256": "fd4a41fe34ec584d84c3ff66887f8f69724b32eb851c394a21caafffa0d6e1c7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T19:47:33.000Z",
+      "id": "2130751221145411753",
+      "path": "content/2026-12-09_x_rt-i-ve-been-using-infinitary-to-run.md",
+      "sha256": "6dc50f8db23de05d3b7cef7b8503fbcca58b205e1fa1eb0c6d99ca04b7150076",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T22:19:08.000Z",
+      "id": "2130789369720250640",
+      "path": "content/2026-12-09_x_sorry-you-are-right-google-literally-just-suspended.md",
+      "sha256": "1461ab2af13cc4655d5e9b80b6107d4cfd0e4f331477a35d86c9ac706b93044b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T19:47:29.000Z",
+      "id": "2130751203550318735",
+      "path": "content/2026-12-09_x_super-cool.md",
+      "sha256": "689625828f93b493fff4ebb4c79c0a4103642276308777f05ea6f39d864bd1ec",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T19:55:54.000Z",
+      "id": "2130753323259347065",
+      "path": "content/2026-12-09_x_thats-literally-how-it-already-works-today.md",
+      "sha256": "d1bcecfbddf0b30ae28c813660bd621d328eddb8b322295d123c0295e1a381e2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T17:12:23.000Z",
+      "id": "2130712172246552965",
+      "path": "content/2026-12-09_x_this-is-a-must-read-not-just-because.md",
+      "sha256": "4f17aec596394c6fabc748c0c05e5d85701d2f44bef9a975ff1d6e6badbd59dd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T18:15:30.000Z",
+      "id": "2130728055987691671",
+      "path": "content/2026-12-09_x_this-is-the-first-time-i-felt-more.md",
+      "sha256": "48d8ddeae38d24342af8e0e12ce186ab7ccc4b2302d94e519ad4fb72b160d00f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T18:26:22.000Z",
+      "id": "2130730793211453836",
+      "path": "content/2026-12-09_x_untitled.md",
+      "sha256": "14b705a6698341e6944982aa36ea54d0e0ff7f0de26f8b7eb1ba6617b3947894",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T19:57:43.000Z",
+      "id": "2130753781143064698",
+      "path": "content/2026-12-09_x_untitled_43064698.md",
+      "sha256": "d4c41469a328ece3434269d6503ba08f36f13a65cd23c23918a9a3b2275b44d6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T23:22:19.000Z",
+      "id": "2130805269328449656",
+      "path": "content/2026-12-09_x_update-helped-me-get-it-restored-ty-were.md",
+      "sha256": "0de420b0ca02078b322003422c27dacc0b53e80afc34bd3d92a94d15bc1cabf7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T19:38:30.000Z",
+      "id": "2130748943650983993",
+      "path": "content/2026-12-09_x_why-it-works-great.md",
+      "sha256": "39e0333db3a7ed9dad20e45ad03ae82599467efa09362de70e601bad952431a3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-09T18:23:46.000Z",
+      "id": "2130730135959810349",
+      "path": "content/2026-12-09_x_yeah-infinitary-doesnt-run-or-interfere-with-your.md",
+      "sha256": "ea00801470e75864baa30e38d20f981be987ed4bc41b5c089f4fe65afed51f9c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-10T03:52:54.000Z",
+      "id": "2130873362566250887",
+      "path": "content/2026-12-10_x_yes-i-suggest-disconnecting-antigravity-from-infinitary-for.md",
+      "sha256": "5c460590c3dc529e02f42f935712b497fb8e00c534fe4b87d3e92f682d5607c0",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-09T10:53:27Z",
+  "updated_at": "2026-12-10T10:50:34Z",
   "version": 1
 }
