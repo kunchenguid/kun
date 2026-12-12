@@ -17872,10 +17872,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-11T18:42:15.000Z",
+      "id": "2131459562821890450",
+      "path": "content/2026-12-11_x_infinitary-ppt.md",
+      "sha256": "d58387db78e6c9810e1391bac9fbbb81a8f7849e17a6a603eb4f1efe5d22fce4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-11T19:34:45.000Z",
+      "id": "2131472777723232586",
+      "path": "content/2026-12-11_x_is-this-the-big-comeback-like-what-opus.md",
+      "sha256": "a536a084368a723805c7a1ef5f8af866252b7a168550b4819f74419944a5faa8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-11T18:33:51.000Z",
+      "id": "2131457449580478594",
+      "path": "content/2026-12-11_x_lol-glorious.md",
+      "sha256": "032488af11b44f5d22008ede5ba6651ce0e67f8e1f86a275db7ec2608929c5a0",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-11T06:19:48.000Z",
       "id": "2131272719715205578",
       "path": "content/2026-12-11_x_psa-for-folks-using-if-you-also-use.md",
       "sha256": "d987c7b99ad92c4f8fed01b60678778d7309a0ab69b903633f5d07b9f8572803",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-11T18:40:24.000Z",
+      "id": "2131459099409973654",
+      "path": "content/2026-12-11_x_rt-ade-gpt-infinitary-c.md",
+      "sha256": "e3cd25785b46ea5fba65e165fb2516d05f523d7c770274304836e2876e0b92f5",
       "source": "x"
     },
     {
@@ -17912,8 +17940,22 @@
       "path": "content/2026-12-11_x_there-s-a-bit-of-a-mindset-shift.md",
       "sha256": "fca8a27fa18f27dc5e9ed90d901745937621b54205657519a86993874c7409d5",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-12T04:29:46.000Z",
+      "id": "2131607418169897176",
+      "path": "content/2026-12-12_x_if-you-open-the-task-in-the-activity.md",
+      "sha256": "fa93560bfa5177057481830a6072e3b4e17e37239afc328c167555f7c040d853",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-12T03:38:28.000Z",
+      "id": "2131594507166888140",
+      "path": "content/2026-12-12_x_what-did-you-see-as-them-getting-stuck.md",
+      "sha256": "0356494c52c46dfdfe4e8a2c026c71aad4f16ac72040440ee50a19ea4a99cd38",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-11T10:54:21Z",
+  "updated_at": "2026-12-12T10:54:51Z",
   "version": 1
 }
