@@ -17949,13 +17949,97 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-12T11:54:14.000Z",
+      "id": "2131719272229716414",
+      "path": "content/2026-12-12_x_rt-887-crew-hours-and-1-037-tasks.md",
+      "sha256": "21bd38b59167a4202a9776e2994dc5d3b0504c4db7ede1b5b2150ba8d79084d2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-12T11:54:35.000Z",
+      "id": "2131719359668334814",
+      "path": "content/2026-12-12_x_what-a-productive-week-captain.md",
+      "sha256": "c348ef6902c32de8e694c88bb658eb595a5e00a1ea0cebffa88092f9a4726944",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-12T03:38:28.000Z",
       "id": "2131594507166888140",
       "path": "content/2026-12-12_x_what-did-you-see-as-them-getting-stuck.md",
       "sha256": "0356494c52c46dfdfe4e8a2c026c71aad4f16ac72040440ee50a19ea4a99cd38",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T09:19:19.000Z",
+      "id": "2132042672076444104",
+      "path": "content/2026-12-13_x_good-question-infinitary-has-an-advanced-architecture-runbook.md",
+      "sha256": "1ab0c23c56aad8c2751d085a4fbbb136b0f508324c0606d880f17358a5c9c0c6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T04:04:22.000Z",
+      "id": "2131963412477518177",
+      "path": "content/2026-12-13_x_in-the-video-my-first-mate-is-still.md",
+      "sha256": "6d913276ae85378499cb4bceb73b2db0c84809cb405ab97efa6d7aa61f0d23c5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T04:47:17.000Z",
+      "id": "2131974213930303652",
+      "path": "content/2026-12-13_x_means-it-can-t-run-as-first-mate.md",
+      "sha256": "3e6ff2addaf7c2057623b1dd2e4fcd423f89c731b2ff6d2caf1ae2d0f087f4bd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T03:51:24.000Z",
+      "id": "2131960149325783486",
+      "path": "content/2026-12-13_x_my-agentic-engineering-stack-has-completely-changed-over.md",
+      "sha256": "ee567aa9092b910c096d54bcb7c9216e1ea3ccafb7be207cf4067e9e0a43f210",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T02:09:20.000Z",
+      "id": "2131934464267984901",
+      "path": "content/2026-12-13_x_my-video-coming-soon-i-m-very-nice.md",
+      "sha256": "e6a6fb57d756cd707ff63ef506b98f76d63433f381e8ed8206e79e72188a23a2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T04:15:42.000Z",
+      "id": "2131966264113598533",
+      "path": "content/2026-12-13_x_reviews-default-to-hard-models-and-default-to.md",
+      "sha256": "7966323051867cfe2685a53cd6447ace84c1259a07148385e414b5c1a07ef339",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T01:46:40.000Z",
+      "id": "2131928760509399146",
+      "path": "content/2026-12-13_x_there-s-no-inherent-difference-in-speed-but.md",
+      "sha256": "a24ca083dc8f4d324ab90ac8cc53d5a58c1dfd5b69ca7b1d083c5a1e8976c034",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T04:27:06.000Z",
+      "id": "2131969136284794996",
+      "path": "content/2026-12-13_x_untitled.md",
+      "sha256": "0247cb0d24916a008d9dede2f1a4c8bcd5a6ee96460cd54a944ecbcbe50c64ab",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T04:54:14.000Z",
+      "id": "2131975963705745697",
+      "path": "content/2026-12-13_x_untitled_05745697.md",
+      "sha256": "935e4b17b22b86f0a2ec8ecffd09df94d25a97f1021adfb9dd4dc76f0639da67",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T02:45:10+00:00",
+      "id": "qAfbI1Y8hzk",
+      "path": "content/2026-12-13_youtube_kuns-new-agentic-engineering-workflow-ft-gpt-6.md",
+      "sha256": "2811d6af428ecad150bd8b2e63ce7346175178e0449940f3c0ca358959187eaa",
+      "source": "youtube"
     }
   ],
-  "updated_at": "2026-12-12T10:54:51Z",
+  "updated_at": "2026-12-13T10:52:36Z",
   "version": 1
 }
