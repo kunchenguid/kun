@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-13_
-_Latest source window: X posts and replies from 2026-12-12 to 2026-12-13 (UTC), public Substack refresh (0 new posts; box endpoint still returning 400), and public YouTube RSS refresh (1 new video: a 2-hour live agentic engineering session with transcript)._
-_Latest run analyzed 11 new X items (mostly Infinitary support replies and a video launch post), 0 Substack items, and 1 YouTube transcript; one live-demo narration trait was folded into an existing video-script bullet._
+_Last updated: 2026-12-14_
+_Latest source window: X posts and replies from 2026-12-13 to 2026-12-14 (UTC), public Substack refresh (0 new posts; box endpoint still returning 400), and public YouTube RSS refresh (no new videos; 6 already-analyzed videos re-surfaced with transcript metadata)._
+_Latest run analyzed 18 new X items (mostly Infinitary support replies plus a model head-to-head thread and a taste definition post), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 

@@ -17970,6 +17970,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-13T18:12:16.000Z",
+      "id": "2132176796712108524",
+      "path": "content/2026-12-13_x_big-crew.md",
+      "sha256": "e6b87c68b0053e69f199f64347ed6dd534f3cc696499b662c0f5558703da8fe0",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-13T09:19:19.000Z",
       "id": "2132042672076444104",
       "path": "content/2026-12-13_x_good-question-infinitary-has-an-advanced-architecture-runbook.md",
@@ -17977,10 +17984,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-13T22:27:49.000Z",
+      "id": "2132241106767421520",
+      "path": "content/2026-12-13_x_i-compared-gpt-6-3-astra-and-fable.md",
+      "sha256": "d83ba9ecae8980711c04d3b87c7ca62766b6395838ddbf26074d1bdd689b127f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T18:39:17.000Z",
+      "id": "2132183595569828311",
+      "path": "content/2026-12-13_x_i-use-tart-vms-to-constrain-how-much.md",
+      "sha256": "bd1ccc904f3880418863bc80abcebcf768973690364fda276c48e357e84caff0",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-13T04:04:22.000Z",
       "id": "2131963412477518177",
       "path": "content/2026-12-13_x_in-the-video-my-first-mate-is-still.md",
       "sha256": "6d913276ae85378499cb4bceb73b2db0c84809cb405ab97efa6d7aa61f0d23c5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T23:28:58.000Z",
+      "id": "2132256496109109622",
+      "path": "content/2026-12-13_x_it-should-work-pretty-well-out-of-the.md",
+      "sha256": "599d8d8009685c4b1f19d1c9a4b0b991b016f26c8eb04deb2c571eb2d308ff48",
       "source": "x"
     },
     {
@@ -18005,10 +18033,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-13T21:00:46.000Z",
+      "id": "2132219197434548686",
+      "path": "content/2026-12-13_x_no-i-think-thats-a-bit-too-opinionated.md",
+      "sha256": "671c563e76a9729b806a82f4e4aabe8aa199561b0aa32cd8d5fd8a9259b47d75",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-13T04:15:42.000Z",
       "id": "2131966264113598533",
       "path": "content/2026-12-13_x_reviews-default-to-hard-models-and-default-to.md",
       "sha256": "7966323051867cfe2685a53cd6447ace84c1259a07148385e414b5c1a07ef339",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T18:11:51.000Z",
+      "id": "2132176691493761237",
+      "path": "content/2026-12-13_x_rt-cooked-with-cant-recommend-it-enough.md",
+      "sha256": "ca255bc07bb019aa071883d0a27deffa4720ea8fc558e4bb828286aa209d285c",
       "source": "x"
     },
     {
@@ -18033,13 +18075,97 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-13T20:33:04.000Z",
+      "id": "2132212228275470673",
+      "path": "content/2026-12-13_x_untitled_75470673.md",
+      "sha256": "d6aad8c7c3456c5aa4e681c6797e1fe949f5b1eda09bbc68810683f6b9189391",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-13T18:10:57.000Z",
+      "id": "2132176464363790464",
+      "path": "content/2026-12-13_x_yes-to-all-these.md",
+      "sha256": "bccdeb25413603b98395821ca5433249b676e88758fdaaa5937c4c0e17ed6231",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-13T02:45:10+00:00",
       "id": "qAfbI1Y8hzk",
       "path": "content/2026-12-13_youtube_kuns-new-agentic-engineering-workflow-ft-gpt-6.md",
       "sha256": "2811d6af428ecad150bd8b2e63ce7346175178e0449940f3c0ca358959187eaa",
       "source": "youtube"
+    },
+    {
+      "created_at": "2026-12-14T00:30:00.000Z",
+      "id": "2132271854299836434",
+      "path": "content/2026-12-14_x_agree-with-this-for-quite-a-few-releases.md",
+      "sha256": "683c435a9c2ee8dcaa3b6c079ce5cffc15f3d150b88e70aed4f43c8585ffc18d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T04:12:33.000Z",
+      "id": "2132327859457044878",
+      "path": "content/2026-12-14_x_i-hereby-define-taste-as-the-ability-to.md",
+      "sha256": "9f30cb5180b8d0ba7a7df4e74959b8a2ee15c74572eea31c7b6b33a8b4e4fb7e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T03:30:09.000Z",
+      "id": "2132317191743983816",
+      "path": "content/2026-12-14_x_if-you-are-unsure-you-can-keep-both.md",
+      "sha256": "e39bed00c1ecd628b211b644b284d6ba6b9d0bda0835fa7cdb605136447b6d66",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T05:04:05.000Z",
+      "id": "2132340831415869931",
+      "path": "content/2026-12-14_x_nothing-too-different-from-what-it-has-already.md",
+      "sha256": "33d9d88ec23bd79a5d5473ad11b1792fd509aef16f2bf9448f222e9a5ef1c444",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T00:07:55.000Z",
+      "id": "2132266298822582620",
+      "path": "content/2026-12-14_x_rt-larp-mode-activated.md",
+      "sha256": "0ac1dbb53c8491e9cb93235ca0705746385893b05cc4730a017b968d56eb0998",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T04:29:43.000Z",
+      "id": "2132332179967652067",
+      "path": "content/2026-12-14_x_skills-help-to-a-degree-but-sometimes-it.md",
+      "sha256": "a81549f52e3162454235ca9842ae2cdbaba80297ddf0c5099b38f6072119a8ab",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T09:18:31.000Z",
+      "id": "2132404861274935667",
+      "path": "content/2026-12-14_x_thanks-for-the-example-there-are-indeed-a.md",
+      "sha256": "f17959679dafab01a809bf1693071c093f25fd3169e6b8dc3e218da427a58065",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T00:08:54.000Z",
+      "id": "2132266545347014698",
+      "path": "content/2026-12-14_x_untitled.md",
+      "sha256": "62965c045345de634f4431973275b45487599db5f2f25d63a6725277a269cc2e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T01:41:00.000Z",
+      "id": "2132289721636421935",
+      "path": "content/2026-12-14_x_untitled_36421935.md",
+      "sha256": "528309c25e698ded99234f6b7a8846d974ea6c9e2d546e7392f4b37bf2416bcf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T08:56:43.000Z",
+      "id": "2132399376131903931",
+      "path": "content/2026-12-14_x_you-can-just-talk-to-the-first-mate.md",
+      "sha256": "2d1ae0af85836037c13d16755fa71d0bab13868ac0c84021d3d6f20f01aa320c",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-13T10:52:36Z",
+  "updated_at": "2026-12-14T10:52:48Z",
   "version": 1
 }
