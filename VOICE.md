@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-14_
-_Latest source window: X posts and replies from 2026-12-13 to 2026-12-14 (UTC), public Substack refresh (0 new posts; box endpoint still returning 400), and public YouTube RSS refresh (no new videos; 6 already-analyzed videos re-surfaced with transcript metadata)._
-_Latest run analyzed 18 new X items (mostly Infinitary support replies plus a model head-to-head thread and a taste definition post), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-15_
+_Latest source window: X posts and replies from 2026-12-14 to 2026-12-15 (UTC), public Substack refresh (0 new posts; box endpoint still returning 400), and public YouTube RSS refresh (no new videos; 10 already-analyzed videos re-surfaced)._
+_Latest run analyzed 19 new X items (mostly Infinitary launch and support replies plus a Google AGY ban follow-up and a GPT 6.1 Terra question), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 

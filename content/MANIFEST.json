@@ -18110,6 +18110,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-14T20:12:42.000Z",
+      "id": "2132569490185732523",
+      "path": "content/2026-12-14_x_i-was-fine-for-a-week-and-then.md",
+      "sha256": "5690f6f92f811b44bbb5ccc3fbad22618dee5d344bf4b32fa5d429c685b95378",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-14T03:30:09.000Z",
       "id": "2132317191743983816",
       "path": "content/2026-12-14_x_if-you-are-unsure-you-can-keep-both.md",
@@ -18145,6 +18152,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-14T19:38:40.000Z",
+      "id": "2132560927509921974",
+      "path": "content/2026-12-14_x_this-is-honestly-not-very-hard-to-fix.md",
+      "sha256": "5f9b3ab2c0eb0152cb63d4d020b622460d12a111e8cb37590afd23ef7c0222bd",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-14T00:08:54.000Z",
       "id": "2132266545347014698",
       "path": "content/2026-12-14_x_untitled.md",
@@ -18159,13 +18173,132 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-14T19:52:42.000Z",
+      "id": "2132564457574527379",
+      "path": "content/2026-12-14_x_untitled_74527379.md",
+      "sha256": "75f0075537fa7845d137657410d3c9daa434adb0e40e04a2281d55fbb411eafd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T19:39:29.000Z",
+      "id": "2132561132896600362",
+      "path": "content/2026-12-14_x_untitled_96600362.md",
+      "sha256": "9a81fe25bf0bb4eb8d41293e159e65ecfde4078a51c49155ebfeade61d357b6f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-14T19:26:44.000Z",
+      "id": "2132557921666081089",
+      "path": "content/2026-12-14_x_updates-on-google-banning-my-account-i-got.md",
+      "sha256": "d79c69e80c050379e7de3d6b38db86b93fd757d7a5f9e1af1bbb5dfa8b66a3b2",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-14T08:56:43.000Z",
       "id": "2132399376131903931",
       "path": "content/2026-12-14_x_you-can-just-talk-to-the-first-mate.md",
       "sha256": "2d1ae0af85836037c13d16755fa71d0bab13868ac0c84021d3d6f20f01aa320c",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T03:18:02.000Z",
+      "id": "2132676529176092974",
+      "path": "content/2026-12-15_x_beautiful-crew-captain.md",
+      "sha256": "60791ea7c574cbbde832d63c9661588b812e6978b521dbb46cc19ee83a743810",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T04:36:25.000Z",
+      "id": "2132696257064018187",
+      "path": "content/2026-12-15_x_code-is-already-mostly-merged-about-to-start.md",
+      "sha256": "c7783c2e72367500d6659eef00540ae1e44932f967bf5e95bbb8c63fc7a01c48",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T05:45:14.000Z",
+      "id": "2132713573508157861",
+      "path": "content/2026-12-15_x_how-did-they-make-gpt-6-1-terra.md",
+      "sha256": "68a084f918839a220b4351054a894e15ff74d97439414049b220ec5f5f44b810",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T06:07:19.000Z",
+      "id": "2132719131996848288",
+      "path": "content/2026-12-15_x_i-have-zero-business-with-this-i-simply.md",
+      "sha256": "5d9d053ff4f0fea255e9bcb73960b6d59fc3c006945c49132c95fce51c1fc9b0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T00:25:44.000Z",
+      "id": "2132633169895784849",
+      "path": "content/2026-12-15_x_latest-release-addressed-many-top-user-asks-for.md",
+      "sha256": "a9a8b6b0c6b171111b0c5cf52e26fb12eb2f3f0a86aa9c859a062f311ad713ff",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T04:14:46.000Z",
+      "id": "2132690805135643115",
+      "path": "content/2026-12-15_x_rt-first-1k-for-our-open-source-repo.md",
+      "sha256": "6c2b64949af518839abea91887a6e573e42275df70783eb814469e4bc8653f7f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T03:17:11.000Z",
+      "id": "2132676316013207751",
+      "path": "content/2026-12-15_x_rt-in-full-bloom-is-a-beautiful-thing.md",
+      "sha256": "21965861f461c6fdfc97d9e5fef43f92215134c0fc6189db283375809eca9644",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T01:22:24.000Z",
+      "id": "2132647429707342100",
+      "path": "content/2026-12-15_x_rt-unplug-your-primary-machine-mid-run-the.md",
+      "sha256": "add66d47ab7645d6cac17a48b1aa3997f024c35c50f9e8167ab9fc1abf3d20d7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T06:21:52.000Z",
+      "id": "2132722793301287248",
+      "path": "content/2026-12-15_x_skydive-works-i-meant-i-cant-replicate-skydive.md",
+      "sha256": "8d95ac776903ecdfa897cd056979ca438590e310052a2558cc6ce7df50924333",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T06:27:02.000Z",
+      "id": "2132724094340849823",
+      "path": "content/2026-12-15_x_they-published-the-info-it-s-gpt-6.md",
+      "sha256": "ffc87983b07a67403494fb35be7b9e3c63627259506e5ee0a4fa66f8c771d115",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T05:18:32.000Z",
+      "id": "2132706854677729533",
+      "path": "content/2026-12-15_x_this-is-answering-many-people-who-asked-me.md",
+      "sha256": "6c88db2c7df59f076363a3e8f9d20bdea95f28cd9deede9354839ee170692a20",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T01:22:48.000Z",
+      "id": "2132647529133335003",
+      "path": "content/2026-12-15_x_untitled.md",
+      "sha256": "18294a6145dac73b764f09a337907d70cc7a2de533a7201d8c808c6cdd4b446a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T05:16:23.000Z",
+      "id": "2132706314925330797",
+      "path": "content/2026-12-15_x_untitled_25330797.md",
+      "sha256": "53e67c5707b89a0b2b241077671a40ee7f5bb2de59f32347fbb30f6d22a196c2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T00:57:52.000Z",
+      "id": "2132641256614539729",
+      "path": "content/2026-12-15_x_when-you-do-want-to-deliberately-move-it.md",
+      "sha256": "4e0835262f41ecf89fa30595efe252fbadb945b8add62879410e6abd42ab37b2",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-14T10:52:48Z",
+  "updated_at": "2026-12-15T10:51:05Z",
   "version": 1
 }
