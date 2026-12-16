@@ -18092,7 +18092,7 @@
       "created_at": "2026-12-13T02:45:10+00:00",
       "id": "qAfbI1Y8hzk",
       "path": "content/2026-12-13_youtube_kuns-new-agentic-engineering-workflow-ft-gpt-6.md",
-      "sha256": "2811d6af428ecad150bd8b2e63ce7346175178e0449940f3c0ca358959187eaa",
+      "sha256": "8cb80c38f8fffd1fc3c8d8c7ba98f48a38a5c62e208d418aea5fbcc63c62bbe2",
       "source": "youtube"
     },
     {
@@ -18201,10 +18201,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-15T18:02:06.000Z",
+      "id": "2132899011120300292",
+      "path": "content/2026-12-15_x_about-30-minutes.md",
+      "sha256": "9427edb5673db4c9b9cfd9547848dc9863bcf42906947f15a196c285c0ad711d",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-15T03:18:02.000Z",
       "id": "2132676529176092974",
       "path": "content/2026-12-15_x_beautiful-crew-captain.md",
       "sha256": "60791ea7c574cbbde832d63c9661588b812e6978b521dbb46cc19ee83a743810",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T17:56:11.000Z",
+      "id": "2132897523463536967",
+      "path": "content/2026-12-15_x_biggest-difference-for-me-is-how-quickly-it.md",
+      "sha256": "d7423ca4ccacb85d1f1c7b7f64011bf153774f17cb798346b0476dc6351def90",
       "source": "x"
     },
     {
@@ -18215,10 +18229,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-15T16:53:41.000Z",
+      "id": "2132881795163336759",
+      "path": "content/2026-12-15_x_holy-shit-i-actually-made-it-work-reav.md",
+      "sha256": "676439673d60d566910c3dcbccf45a4be6cc19dfc72da71a632b132299ba4571",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-15T05:45:14.000Z",
       "id": "2132713573508157861",
       "path": "content/2026-12-15_x_how-did-they-make-gpt-6-1-terra.md",
       "sha256": "68a084f918839a220b4351054a894e15ff74d97439414049b220ec5f5f44b810",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T16:53:42.000Z",
+      "id": "2132881800548807088",
+      "path": "content/2026-12-15_x_i-created-the-skill-live-during-my-coding.md",
+      "sha256": "75f731a4f2c0f8e7ee700020316dad23a9bbb3fa723dab6743e149c74de1e169",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T21:47:02.000Z",
+      "id": "2132955618973757812",
+      "path": "content/2026-12-15_x_i-have-just-the-thing-for-you.md",
+      "sha256": "1df7380b8d5579a2927e45a9a27fde5aec5c0e8efe47ce398b368804b12ef446",
       "source": "x"
     },
     {
@@ -18229,10 +18264,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-15T16:53:42.000Z",
+      "id": "2132881798661374112",
+      "path": "content/2026-12-15_x_it-then-used-blender-to-create-3d-scenes.md",
+      "sha256": "17d96f4f6897a8a71adc30329ff1f850d05fe041d4d3bd38686b8e6e964f7f16",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-15T00:25:44.000Z",
       "id": "2132633169895784849",
       "path": "content/2026-12-15_x_latest-release-addressed-many-top-user-asks-for.md",
       "sha256": "a9a8b6b0c6b171111b0c5cf52e26fb12eb2f3f0a86aa9c859a062f311ad713ff",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T17:43:37.000Z",
+      "id": "2132894361356816537",
+      "path": "content/2026-12-15_x_not-with-gpt-i-gave-up-on-it.md",
+      "sha256": "4a327ebbf371d8cc1f52d5e4ad9bb0515aba0e5109dcd9c0111b461708af8156",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T17:44:49.000Z",
+      "id": "2132894662709154255",
+      "path": "content/2026-12-15_x_oh-i-actually-wasn-t-aware-of-the.md",
+      "sha256": "bb6ba8e401009323075cb0c77dc67ffdb9e8f009b361f6cb4c138d82e4ea74c2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T17:46:26.000Z",
+      "id": "2132895070609367150",
+      "path": "content/2026-12-15_x_oh-yes-indeed-wasn-t-aware-of-this.md",
+      "sha256": "b810faa3f17e0201c712ef3135dc9d53b18983609dffa5a810d84f878937bdb0",
       "source": "x"
     },
     {
@@ -18261,6 +18324,20 @@
       "id": "2132722793301287248",
       "path": "content/2026-12-15_x_skydive-works-i-meant-i-cant-replicate-skydive.md",
       "sha256": "8d95ac776903ecdfa897cd056979ca438590e310052a2558cc6ce7df50924333",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T16:53:42.000Z",
+      "id": "2132881796840980744",
+      "path": "content/2026-12-15_x_the-skill-broke-down-the-apple-video-extracted.md",
+      "sha256": "68c0648454556fec5b820026273d9ea0ac98fe44cd9e2ac845932539547fff75",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-15T16:53:43.000Z",
+      "id": "2132881802096472309",
+      "path": "content/2026-12-15_x_the-skill-is-open-sourced-here-i-made.md",
+      "sha256": "3bff9d3e5ae2fba65c0ffa911efb3405ff37777c9f993e4f49f000d06a1a5912",
       "source": "x"
     },
     {
@@ -18297,8 +18374,120 @@
       "path": "content/2026-12-15_x_when-you-do-want-to-deliberately-move-it.md",
       "sha256": "4e0835262f41ecf89fa30595efe252fbadb945b8add62879410e6abd42ab37b2",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T06:29:47.000Z",
+      "id": "2133087171938840928",
+      "path": "content/2026-12-16_x_can-you-link-your-pr-happy-to-review.md",
+      "sha256": "d15ef00db098bcf17f549999b5e26dba2d5676c8f9fe6114ee2b86069b77a0c8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T03:50:59.000Z",
+      "id": "2133047210992636080",
+      "path": "content/2026-12-16_x_every-infinitary-card-is-a-lavish-artifact.md",
+      "sha256": "5fbdbf5f4fb69c266c7cfb32a189c1bc854c8b9e4cff59d1ac02e2dd9655c3ea",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T03:37:06.000Z",
+      "id": "2133043713802895470",
+      "path": "content/2026-12-16_x_haha-it-does-take-some-courage-because-it.md",
+      "sha256": "b78e601b5ac995d8cbb78e067e95d774d5e82de1ee6e05026bccb61f7a8cbf9b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T01:38:18.000Z",
+      "id": "2133013818397929725",
+      "path": "content/2026-12-16_x_i-started-doing-formal-verification-on-all-my.md",
+      "sha256": "e8e4d94ad45f81ccf14d94119ac0c631d3db299e11472655639a3b941432c7ba",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T02:50:37.000Z",
+      "id": "2133032019479372032",
+      "path": "content/2026-12-16_x_i-use-and-it-has-a-built-in.md",
+      "sha256": "eca22be2c17c5e217ac06197d8650958b6c78da540fbf7ddc80e051df9adf31d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T01:56:44.000Z",
+      "id": "2133018457994297480",
+      "path": "content/2026-12-16_x_just-waiting-for-microsoft.md",
+      "sha256": "d96d722ff1f9da268f70cb22a546acd1198415e55c7031168c78f35fa43c5914",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T03:36:18.000Z",
+      "id": "2133043513294258537",
+      "path": "content/2026-12-16_x_rt-finally-had-the-courage-to-take-infinitary.md",
+      "sha256": "aa936c318ff16faca5aede96199672a2778aa0bb58cd4c30eaea008c81bcd271",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T02:10:57.000Z",
+      "id": "2133022033202294873",
+      "path": "content/2026-12-16_x_rt-i-was-sceptical-at-first-but-is.md",
+      "sha256": "bf8ffc4d3c2694d3c4c5b509bfd80601b944e700fc8a4a44b2e50a0c87e9825e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T01:56:25.000Z",
+      "id": "2133018378193469453",
+      "path": "content/2026-12-16_x_ty-will-look-into-this.md",
+      "sha256": "43bbd8be3fe1d8bd27ca0159d9b1aaaa8d9501b4e84c7e2c7fa1253b74264628",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T02:09:32.000Z",
+      "id": "2133021676963233856",
+      "path": "content/2026-12-16_x_untitled.md",
+      "sha256": "477cb7bb72f164e67e726b79ca247eeb9f76daceea96684775fc6d621dd70608",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T02:11:32.000Z",
+      "id": "2133022183010283989",
+      "path": "content/2026-12-16_x_untitled_10283989.md",
+      "sha256": "30e83a3a5de04075c96cf33f584dba7e837854a5091ae4952d7dba98da8f9c1d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T01:55:46.000Z",
+      "id": "2133018215722917928",
+      "path": "content/2026-12-16_x_what-do-you-miss-the-most-from-hermes.md",
+      "sha256": "ee1a870d2a720790341532c6b62c53c422d4e4dd5a623cec6c03d573762a2c44",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T03:37:56.000Z",
+      "id": "2133043924445089965",
+      "path": "content/2026-12-16_x_yeah-with-enough-tasks-you-can-actually-a.md",
+      "sha256": "2a74ec1c6885a53cd0e016980bca5c69c2a6b486d5ae2533602a5cfff842b368",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T02:05:19.000Z",
+      "id": "2133020617373069348",
+      "path": "content/2026-12-16_x_yep-empirical-testing-is-still-more-reliable-imo.md",
+      "sha256": "a42793e70af856b65d27b3b34e8a09b9e8dab0e68a9676c9dffae9fa17e1630d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T01:01:16.000Z",
+      "id": "2133004499598106857",
+      "path": "content/2026-12-16_x_yes.md",
+      "sha256": "368706bd213f872ceb8b9ba2cce8e89e67dd71afcf90a4fa26387bd3131fe060",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T09:56:06.000Z",
+      "id": "2133139093567734094",
+      "path": "content/2026-12-16_x_you-can-certainly-specify-any-models-infinitary-itself.md",
+      "sha256": "ccba25707820c6b51fb219f9d14b51b0a8f36b834084ed8fcf152f68ce634b2a",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-15T10:51:05Z",
+  "updated_at": "2026-12-16T10:52:26Z",
   "version": 1
 }
