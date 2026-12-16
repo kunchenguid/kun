@@ -191,3 +191,13 @@ https://github.com/kunchenguid/headless
 It solves the problem of configuring an unattended machine without handing your agent the admin password. The password stays in your secret store (Automic Vault, 1Password, Bitwarden, a command, or a private env file as a last resort), and the scripts read it and pipe it on without it landing in a command line or log. Every step reruns safely, and the last step reads every setting back, restarts the machine, and checks it returns.
 
 Install it with `npx skills add kunchenguid/headless -g`, then ask your agent to set up a machine. You need macOS or Linux with bash, ssh, and tar on your side, and a target machine with an admin account that has a password and remote login on: an Apple silicon Mac, an x86_64 or aarch64 systemd Linux box, or Windows 11 or Server 2025. Nix is needed only to install NixOS.
+
+## reav
+
+https://github.com/kunchenguid/reav
+
+`reav` (reverse engineer any video) is an Agent Skill that reads a video's craft from measured, timecoded evidence. Give your agent a YouTube link or a video file you are allowed to use, and it measures cuts, words, beats, and the finish of picture and sound, then returns an interactive studio and a text teardown. Ask for a recipe and it writes a plan an agent can follow to make an original video with the same choices, then checks that plan, and the video made from it, by measurement.
+
+It solves the gap between knowing a video works and seeing the craft behind it: how many shots there are, how long each one holds, where the cuts fall against the music, and how the picture and sound were finished. An agent asked why a video works usually summarizes what happens in it. reav starts from numbers, cites timecoded frames, and tags each claim as measured, seen, inferred, or unknown, then turns the ranked choices into rules that still hold for another subject and length.
+
+Install it with `npx skills add kunchenguid/reav -g`, then ask your agent to read a video and write a recipe. You need an agent that can run a skills folder and look at images, Node.js 22 or later with `npx`, uv, `ffmpeg` and `ffprobe`, and a browser for the studio (`teardown.md` is the text alternative). Local perception and actually making the video are optional, and they run only when you ask.
