@@ -18376,6 +18376,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-16T23:23:38.000Z",
+      "id": "2133342315653824822",
+      "path": "content/2026-12-16_x_big.md",
+      "sha256": "d903680c2799f788c08f7658dd5d05ff8f76e755000fb60c69c8cd2fa87d28a9",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-16T06:29:47.000Z",
       "id": "2133087171938840928",
       "path": "content/2026-12-16_x_can-you-link-your-pr-happy-to-review.md",
@@ -18390,10 +18397,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-16T18:46:06.000Z",
+      "id": "2133272473865162845",
+      "path": "content/2026-12-16_x_folks-reporting-astra-being-lazy-so-for-now.md",
+      "sha256": "02d06549188cbdcca1d1f517c3a00e20c71555bd9681019874bd3a67c5a29244",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T20:31:06.000Z",
+      "id": "2133298898542420219",
+      "path": "content/2026-12-16_x_great-to-hear-dont-hesitate-to-share-any.md",
+      "sha256": "5e6244a0c810ccc610b131de32cd29148589e74ad022bc1daa4b676e7e1f0fa2",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-16T03:37:06.000Z",
       "id": "2133043713802895470",
       "path": "content/2026-12-16_x_haha-it-does-take-some-courage-because-it.md",
       "sha256": "b78e601b5ac995d8cbb78e067e95d774d5e82de1ee6e05026bccb61f7a8cbf9b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T18:39:21.000Z",
+      "id": "2133270776048681373",
+      "path": "content/2026-12-16_x_i-d-consider-swapping-luna-with-terra-adding.md",
+      "sha256": "c3ebfd59dd731184b2698a6c81179f397fcc6fd66047a59da8cb7e772a538436",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T23:44:14.000Z",
+      "id": "2133347501063483783",
+      "path": "content/2026-12-16_x_i-need-to-go-through-the-process-with.md",
+      "sha256": "a60d5db05c6a1b3c91deb6cf0d30602b1e2cb05a29d1a555af57a6db9660f007",
       "source": "x"
     },
     {
@@ -18418,6 +18453,27 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-16T19:13:42.000Z",
+      "id": "2133279418617659457",
+      "path": "content/2026-12-16_x_neon-is-definitely-not-in-the-same-ballpark.md",
+      "sha256": "bed61d5c761a138ce988cdb20392cb51e80371f65c1fd0a4131334c7fe50f328",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T19:29:41.000Z",
+      "id": "2133283441928278436",
+      "path": "content/2026-12-16_x_oooh-interesting-custom-setup-what-did-you-make.md",
+      "sha256": "4df56c1af975b88dfa4571e04d53435c06fe47e403b34882d02a5dc520a0c272",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T23:23:24.000Z",
+      "id": "2133342257860469230",
+      "path": "content/2026-12-16_x_rt-bom-demais.md",
+      "sha256": "47be59792d156f383dbfcf866239b32b57da9f89090e33d4e422c7bd0533c70d",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-16T03:36:18.000Z",
       "id": "2133043513294258537",
       "path": "content/2026-12-16_x_rt-finally-had-the-courage-to-take-infinitary.md",
@@ -18425,10 +18481,52 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-16T19:48:48.000Z",
+      "id": "2133288251503136782",
+      "path": "content/2026-12-16_x_rt-i-ran-everything-through-one-firstmate-thread.md",
+      "sha256": "2f3f90a0d8cad4cdc918f75f0e795a24053b3cb086ac61489b89f0cc1c509126",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-16T02:10:57.000Z",
       "id": "2133022033202294873",
       "path": "content/2026-12-16_x_rt-i-was-sceptical-at-first-but-is.md",
       "sha256": "bf8ffc4d3c2694d3c4c5b509bfd80601b944e700fc8a4a44b2e50a0c87e9825e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T20:30:30.000Z",
+      "id": "2133298747283255501",
+      "path": "content/2026-12-16_x_rt-this-is-pretty-wild-thank-you-we.md",
+      "sha256": "c50db32dfe19bc930eb6dbd1836e626c9a3c5562f429593d8bad66480f6acebf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T19:49:07.000Z",
+      "id": "2133288332050518221",
+      "path": "content/2026-12-16_x_that-was-exactly-the-same-pain-point-i.md",
+      "sha256": "7458ec7762a691a867e02441b0d56f35f52566d09f5cae30cdd4d3cd919d1c72",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T16:13:15.000Z",
+      "id": "2133234005348913244",
+      "path": "content/2026-12-16_x_the-age-of-personal-software-is-here.md",
+      "sha256": "fbdb6b6f533e7294ab283839bfeca58572a2fe3e08fb26e5b2d926d76abd0244",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T23:27:53.000Z",
+      "id": "2133343384513519786",
+      "path": "content/2026-12-16_x_the-android-app-is-not-a-stable-release.md",
+      "sha256": "f25f13c2c853505d725ccae8cbcb11da60c261de7597c15c30f34262a1229972",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-16T18:30:08.000Z",
+      "id": "2133268456376324311",
+      "path": "content/2026-12-16_x_ty-for-the-fix.md",
+      "sha256": "0bc2e801ea0399ba394ee5bdec5021b29ae552dd9ba3aa08e023dd4a8526907c",
       "source": "x"
     },
     {
@@ -18486,8 +18584,50 @@
       "path": "content/2026-12-16_x_you-can-certainly-specify-any-models-infinitary-itself.md",
       "sha256": "ccba25707820c6b51fb219f9d14b51b0a8f36b834084ed8fcf152f68ce634b2a",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T05:17:41.000Z",
+      "id": "2133431416063222076",
+      "path": "content/2026-12-17_x_because-what-if-is-the-only-way-they.md",
+      "sha256": "f37c62e7b1077fc7d27b7f4ef0966b3e878c703c75c4ae61217d693abe45c0fb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T03:19:21.000Z",
+      "id": "2133401637314232821",
+      "path": "content/2026-12-17_x_can-you-elaborate-what-makes-you-always-send.md",
+      "sha256": "f3300b7467282f71c5876d295fcf7164988406747c77c4327b5776967fdb9bdd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T05:02:35.000Z",
+      "id": "2133427614169854086",
+      "path": "content/2026-12-17_x_go-sam-i-need-the-real-stuff-to.md",
+      "sha256": "2458af77ada0aa3f232b3dbe18f6222db12c253c87fdccb1c0a81cb5564497ab",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T03:31:37.000Z",
+      "id": "2133404722900222320",
+      "path": "content/2026-12-17_x_it-s-not-hard-to-support-but-i.md",
+      "sha256": "4c64aa4ab6d20db7143d7ef960b846a03785d5b8307b5014e6964d3a439b741a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T08:05:39.000Z",
+      "id": "2133473684421804431",
+      "path": "content/2026-12-17_x_the-easiest-way-to-learn-about-how-it.md",
+      "sha256": "dfa23eff71e0d157acb21c8eee34c78660f764b4d700e85c29ccdcb7c626a1cc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T03:18:11.000Z",
+      "id": "2133401340969980146",
+      "path": "content/2026-12-17_x_yes-coming-soon.md",
+      "sha256": "ee3cdb744793d84a7a43c7b3b962f663c6f6b7e69025ea05d5c09abc0f185b1b",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-16T10:52:26Z",
+  "updated_at": "2026-12-17T10:53:00Z",
   "version": 1
 }
