@@ -186,7 +186,7 @@
       "created_at": "2026-06-04T00:27:52+00:00",
       "id": "ayIiOfNQEH4",
       "path": "content/2026-06-04_youtube_llm-tokens-arent-productivity.md",
-      "sha256": "4f02d3033973ed255245d759588388507265306a53c59d50adca0e3f44ff5d85",
+      "sha256": "43a0e45c9da012e8785dcd23e515bc76111711ccb7815a1ed2710b8d66764dbf",
       "source": "youtube"
     },
     {
@@ -207,14 +207,14 @@
       "created_at": "2026-06-05T14:00:35+00:00",
       "id": "2mDEKRTmFtY",
       "path": "content/2026-06-05_youtube_why-middle-management-is-getting-hit.md",
-      "sha256": "11a03cfe0763c735c2e62fa2f19197f36fd4db5e3afdfdb738aa0453da0bcfd9",
+      "sha256": "cb2d6d5df45bb9192ccc70847109557e5f74e818f759d571d02908a0d789251b",
       "source": "youtube"
     },
     {
       "created_at": "2026-06-06T17:00:10+00:00",
       "id": "AOiTGfVp4r8",
       "path": "content/2026-06-06_youtube_how-small-teams-with-ai-move-fast.md",
-      "sha256": "02210ac6ea9a29e20d1c41b6aeae8bb5e70eb5c74ceaffc0536366a6a04bc5e0",
+      "sha256": "9e1dda923230de078a0ae3a58e6cac9468afa91a9aba4ea58abb4491185860a4",
       "source": "youtube"
     },
     {
@@ -18092,7 +18092,7 @@
       "created_at": "2026-12-13T02:45:10+00:00",
       "id": "qAfbI1Y8hzk",
       "path": "content/2026-12-13_youtube_kuns-new-agentic-engineering-workflow-ft-gpt-6.md",
-      "sha256": "8cb80c38f8fffd1fc3c8d8c7ba98f48a38a5c62e208d418aea5fbcc63c62bbe2",
+      "sha256": "72cc1467118d8168a1def6383580ddf2d96fdfb4a26b6fa09d31a5b25a907d5b",
       "source": "youtube"
     },
     {
@@ -18607,10 +18607,73 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-17T17:16:27.000Z",
+      "id": "2133612301702054375",
+      "path": "content/2026-12-17_x_haha-same-journey-here-i-was-a-hard.md",
+      "sha256": "40005ae6e961a7eeabe37d09d1f5367072c534e425b9ee702d75ab1cf7486fe3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T17:14:53.000Z",
+      "id": "2133611905818542206",
+      "path": "content/2026-12-17_x_i-have-done-some-calculations-before-tldr-for.md",
+      "sha256": "edc2d70846d5cbce5e661fc7b324f5da50c29a4f5cfc203a9baab45c3e6436f5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T22:58:31.000Z",
+      "id": "2133698383999287590",
+      "path": "content/2026-12-17_x_it-s-not-built-in-because-it-s.md",
+      "sha256": "6f0c60480c2394aa3e89a2f72a9a464f73e28c9d37097021bb313575b7bfb112",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-17T03:31:37.000Z",
       "id": "2133404722900222320",
       "path": "content/2026-12-17_x_it-s-not-hard-to-support-but-i.md",
       "sha256": "4c64aa4ab6d20db7143d7ef960b846a03785d5b8307b5014e6964d3a439b741a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T20:33:03.000Z",
+      "id": "2133661775405240472",
+      "path": "content/2026-12-17_x_it-s-on-yt-as-well-hope-you.md",
+      "sha256": "6ca436f6734ab3ae605232bb5a48122e46ca97b410b939bc08cb988b7c90fb59",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T20:06:08.000Z",
+      "id": "2133655000492790086",
+      "path": "content/2026-12-17_x_it-starts-with-one-agent-and-when-there.md",
+      "sha256": "8dd78aef07a3d78090626912e47217728ff10445eed4d8425f3f9e32d51e15ce",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T20:05:26.000Z",
+      "id": "2133654824373854413",
+      "path": "content/2026-12-17_x_just-to-be-real-they-cant-fully-match.md",
+      "sha256": "d65e5d1bcc9ab545663cd8e97cc0db47765c83973db6568d32ea6fe3970f1c77",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T16:56:26.000Z",
+      "id": "2133607261608284402",
+      "path": "content/2026-12-17_x_rt-hes-done-it-again-end-game-harness.md",
+      "sha256": "e3a6f33ce6850c3639035e91149c4f463b4051b3a5bd4a8b4c0b82c3e7b57c1c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T17:15:19.000Z",
+      "id": "2133612016044826755",
+      "path": "content/2026-12-17_x_rt-is-absolutely-the-best-i-have-used.md",
+      "sha256": "601a332ba7a050445f882ba7187fb01502989ecd3ae7d037486a60c8e42718c1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T18:53:29.000Z",
+      "id": "2133636717689339941",
+      "path": "content/2026-12-17_x_sharing-an-incredibly-powerful-prompt-i-run-as.md",
+      "sha256": "2e76d09871a5970e077fc1c90bf460fe9503381da802924ed4708269b04236aa",
       "source": "x"
     },
     {
@@ -18621,13 +18684,104 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-17T20:10:07.000Z",
+      "id": "2133656003011039266",
+      "path": "content/2026-12-17_x_this-already-happens-when-you-talk-to-just.md",
+      "sha256": "96f1859655f424005ef33f6feb30a53a29335e82cd484d6fcd4340b331cf95ac",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T20:21:00.000Z",
+      "id": "2133658744164901297",
+      "path": "content/2026-12-17_x_wait-you-mean-this-video.md",
+      "sha256": "9b2de971b6c78aab9bfca9f317d0660251fba409457859309c7847e96c99a4d6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T20:20:28.000Z",
+      "id": "2133658608160424339",
+      "path": "content/2026-12-17_x_yeah-the-best-thing-about-it-is-that.md",
+      "sha256": "778b032ac3f8bdd2ceb49b51d1f2bf7601639b4396ce621582407bcc58b5ead8",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-17T03:18:11.000Z",
       "id": "2133401340969980146",
       "path": "content/2026-12-17_x_yes-coming-soon.md",
       "sha256": "ee3cdb744793d84a7a43c7b3b962f663c6f6b7e69025ea05d5c09abc0f185b1b",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-17T16:56:10.000Z",
+      "id": "2133607195313049834",
+      "path": "content/2026-12-17_x_your-crew-animations-look-different-did-you-build.md",
+      "sha256": "5ea96b5965bc754e8702c669d986ce974f73bbb9954f69ad0077dfbb87ac9e3a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T08:22:06.000Z",
+      "id": "2133840212874915841",
+      "path": "content/2026-12-18_x_big-crew.md",
+      "sha256": "0c031ebafb23f2c2bb6a0526229df5b86113497c8fc1fd7ebcab7b02955efae6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T08:23:05.000Z",
+      "id": "2133840460301156668",
+      "path": "content/2026-12-18_x_for-better-separation-yes-but-even-if-you.md",
+      "sha256": "dc3291103f6876817420d9216d81078edf382ab8b913093d5ccbb05083e7c3f9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T00:58:23.000Z",
+      "id": "2133728550805188719",
+      "path": "content/2026-12-18_x_good-question-imo-there-are-two-types-of.md",
+      "sha256": "d1f6c87e51cd241f902a91bd682cfa2dda1545b2f8fdb686f0f4f354abd80cbc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T08:24:19.000Z",
+      "id": "2133840773712085350",
+      "path": "content/2026-12-18_x_i-did-everything-i-could-imagine-but-ultimately.md",
+      "sha256": "cdb11bd82e067d46b49256df6a005d8e5dae04ea3e1e91b2dcf00a61a29dbd45",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T06:38:49.000Z",
+      "id": "2133814221569941991",
+      "path": "content/2026-12-18_x_just-turned-this-into-a-grok-as-well.md",
+      "sha256": "7a76d680586a764ffc5f7658873211e5cbaf8ae8b9c7a61427e707a98cabe05a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T07:16:26.000Z",
+      "id": "2133823687161954508",
+      "path": "content/2026-12-18_x_lol-what-llm-did-you-use.md",
+      "sha256": "2afc80ff03a7f7d6a95472e59ce76df3fbdca5cd7e720c75c1d1eb1c731d94ef",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T06:50:04.000Z",
+      "id": "2133817052809064559",
+      "path": "content/2026-12-18_x_yeah-you-can-give-whatever-custom-instruction-you.md",
+      "sha256": "42da21b8972b8ea98603dc1281df5523db1cfc30e622c6410b976b9bba155859",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T08:27:59.000Z",
+      "id": "2133841694953279583",
+      "path": "content/2026-12-18_x_yes-even-if-you-work-on-one-task.md",
+      "sha256": "ce3fe63fc8e0b8bb8b5cdcceab978c0bd924aaa5747c1880f4f59c2e9571deda",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T06:49:31.000Z",
+      "id": "2133816915181310405",
+      "path": "content/2026-12-18_x_you-mean-this-particular-bot-or-something-else.md",
+      "sha256": "cf75605d7af1d232d13e0ec5289573777eac7edbb8ef8963a5cfe7aa7634af94",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-17T10:53:00Z",
+  "updated_at": "2026-12-18T10:53:14Z",
   "version": 1
 }

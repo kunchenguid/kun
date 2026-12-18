@@ -6,10 +6,10 @@ created_at: "2026-12-13T02:45:10+00:00"
 type: youtube_video
 conversation_id: null
 thread_complete: true
-title: "Kun's New Agentic Engineering Workflow ft. GPT 6.3 Astra, Fable 5.2, Infinitary"
+title: "Agentic Engineering: State of the Art"
 ---
 
-# Kun's New Agentic Engineering Workflow ft. GPT 6.3 Astra, Fable 5.2, Infinitary
+# Agentic Engineering: State of the Art
 
 ## Description
 
