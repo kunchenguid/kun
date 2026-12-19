@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-18_
-_Latest source window: X posts and replies from 2026-12-17 to 2026-12-18 (UTC), public Substack refresh (0 new posts; box endpoint still returning 400), and public YouTube RSS refresh (0 new videos; 4 already-analyzed or transcript-less videos resurfaced)._
-_Latest run analyzed 22 new X items (weekly retroactive decision-card rule extraction, asymmetric rule pruning, Infinitary single-task decision UX, VPS vs owned hardware, REAV Grok bot), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-19_
+_Latest source window: X posts and replies from 2026-12-18 to 2026-12-19 (UTC), public Substack refresh (0 new posts; public endpoint returned HTTP 400), and public YouTube RSS refresh (0 new videos; 3 already-analyzed June 2026 shorts recovered transcripts)._
+_Latest run analyzed 11 new X items (real-time voice calls and live user interaction with agents, custom panels / personal software and shared panel/runbook repo, agent conflict resolution without human ego, GPT vs Claude judgment), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 

@@ -18719,10 +18719,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-18T21:31:11.000Z",
+      "id": "2134038792353001497",
+      "path": "content/2026-12-18_x_all-gpt-models-still-suffer-a-bit-in.md",
+      "sha256": "eec58e54054115fa7174cdb9a48e26602b40bb43e3bbfd514a42c4e8f3199638",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T17:59:32.000Z",
+      "id": "2133985528085426228",
+      "path": "content/2026-12-18_x_and-it-s-beautiful-to-see-everyone-s.md",
+      "sha256": "42580e2fe03d12b0cb8992126c07427858fe246d19920cc27e6854a38f773e41",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-18T08:22:06.000Z",
       "id": "2133840212874915841",
       "path": "content/2026-12-18_x_big-crew.md",
       "sha256": "0c031ebafb23f2c2bb6a0526229df5b86113497c8fc1fd7ebcab7b02955efae6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T21:20:55.000Z",
+      "id": "2134036211354550583",
+      "path": "content/2026-12-18_x_conflict-resolution-is-so-easy-with-agents-i.md",
+      "sha256": "d7039033f74674b228822427af3201e396efefe89e9df4de2fce4871ec8358cf",
       "source": "x"
     },
     {
@@ -18747,6 +18768,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-18T18:11:00.000Z",
+      "id": "2133988416572494015",
+      "path": "content/2026-12-18_x_it-s-very-interesting-to-see-that-openai.md",
+      "sha256": "a0a10553762a05700c6150d590c53b6bdfaa8f2a356d4f24a0f7bfd776f77710",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-18T06:38:49.000Z",
       "id": "2133814221569941991",
       "path": "content/2026-12-18_x_just-turned-this-into-a-grok-as-well.md",
@@ -18758,6 +18786,20 @@
       "id": "2133823687161954508",
       "path": "content/2026-12-18_x_lol-what-llm-did-you-use.md",
       "sha256": "2afc80ff03a7f7d6a95472e59ce76df3fbdca5cd7e720c75c1d1eb1c731d94ef",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T18:55:51.000Z",
+      "id": "2133999700965720505",
+      "path": "content/2026-12-18_x_looking-great-yes-i-m-planning-to-spin.md",
+      "sha256": "541a647ef814ef7d998b8a91226d025fe57451ce0d35a5f90b66667a8f191054",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-18T20:55:20.000Z",
+      "id": "2134029769838850238",
+      "path": "content/2026-12-18_x_thanks-for-the-report-taking-a-look-asap.md",
+      "sha256": "a9c24495e6952d377e6ef40b0627a5fbcc3756cf8cfc532ce37a59cfe134d252",
       "source": "x"
     },
     {
@@ -18775,13 +18817,48 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-18T21:46:12.000Z",
+      "id": "2134042573186678993",
+      "path": "content/2026-12-18_x_you-can-look-into-the-usage-tab-in.md",
+      "sha256": "2a5ae5254c19b3e58c6022ede962fe8af27d4f5329792d6713ddbc3647093c97",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-18T06:49:31.000Z",
       "id": "2133816915181310405",
       "path": "content/2026-12-18_x_you-mean-this-particular-bot-or-something-else.md",
       "sha256": "cf75605d7af1d232d13e0ec5289573777eac7edbb8ef8963a5cfe7aa7634af94",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T08:38:35.000Z",
+      "id": "2134206749645361209",
+      "path": "content/2026-12-19_x_great-idea-will-plan-it.md",
+      "sha256": "6a9a84bfc20b353d2043068f498830867882a9ecdfed831742e67b193d7c6911",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T07:26:18.000Z",
+      "id": "2134188559880048946",
+      "path": "content/2026-12-19_x_it-absolutely-is.md",
+      "sha256": "3ad29e6e93182c02a4931a78bea0b7ef45bdb7b122e57645053dfbdcf3568c14",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T06:38:13.000Z",
+      "id": "2134176456708428010",
+      "path": "content/2026-12-19_x_real-time-voice-call-with-agents-is-going.md",
+      "sha256": "39a00df90e8e18a05b68e25001e420e8357f0641f4d044ada029c339fb6b1240",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T02:47:10.000Z",
+      "id": "2134118311776694329",
+      "path": "content/2026-12-19_x_wow-congrats-well-deserved.md",
+      "sha256": "cca4b92f2bb7c5de9f3cfcda8d3f66fef2f6a61dd932cad6a5c12ea97d28db14",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-18T10:53:14Z",
+  "updated_at": "2026-12-19T10:51:52Z",
   "version": 1
 }
