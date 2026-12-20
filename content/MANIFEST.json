@@ -18838,10 +18838,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-19T23:08:37.000Z",
+      "id": "2134425702300872706",
+      "path": "content/2026-12-19_x_i-havent-found-another-model-thats-so-well.md",
+      "sha256": "5d40972233807c980a161fff5999d234bee62bda074f80adc7b3e489122c3352",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-19T07:26:18.000Z",
       "id": "2134188559880048946",
       "path": "content/2026-12-19_x_it-absolutely-is.md",
       "sha256": "3ad29e6e93182c02a4931a78bea0b7ef45bdb7b122e57645053dfbdcf3568c14",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T23:12:55.000Z",
+      "id": "2134426784854839426",
+      "path": "content/2026-12-19_x_it-s-on-my-roadmap-but-will-take.md",
+      "sha256": "0553a4d03f7e72773af8206b06699b29d8606fad551bbabd9073395b79bae235",
       "source": "x"
     },
     {
@@ -18852,13 +18866,118 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-19T23:17:28.000Z",
+      "id": "2134427929128174030",
+      "path": "content/2026-12-19_x_right-i-try-to-make-sure-the-defaults.md",
+      "sha256": "0d9488ee97f19f23b0283483bc68bb7519f19e3c1df979b2a53c9ec0f49893ab",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T23:12:07.000Z",
+      "id": "2134426582559359253",
+      "path": "content/2026-12-19_x_rt-after-trying-and-i-think-i-like.md",
+      "sha256": "21179e77aca81fbd3905c03ee823e278b5289fc41a11de84bf9c8da303080c30",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T22:55:50.000Z",
+      "id": "2134422483721933279",
+      "path": "content/2026-12-19_x_save-cost-by-using-a-cheaper-model-is.md",
+      "sha256": "02be7765ddab9dd433839258a99718878a1069382589e837f1c4807f43070c22",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T23:15:17.000Z",
+      "id": "2134427380622282765",
+      "path": "content/2026-12-19_x_thank-you-and-that-s-a-really-good.md",
+      "sha256": "32376e7f6c81811a279d5c2a1297dd2505c033af1e4eac76dce948c2598f1adb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T21:38:33.000Z",
+      "id": "2134403036097425408",
+      "path": "content/2026-12-19_x_that-shouldnt-be-the-normal-case-did-you.md",
+      "sha256": "8269dafa17e342b9cb879ba8ea1cedd4fa48ab9765fa5fe6a06d36768085b623",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T22:07:39.000Z",
+      "id": "2134410358039421421",
+      "path": "content/2026-12-19_x_there-shouldnt-be-much-difference-if-you-used.md",
+      "sha256": "b28d1333ca4d0a47ad5b5583ebd3b8efd1bb5141b5095d15ba0696e9235a4a83",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-19T02:47:10.000Z",
       "id": "2134118311776694329",
       "path": "content/2026-12-19_x_wow-congrats-well-deserved.md",
       "sha256": "cca4b92f2bb7c5de9f3cfcda8d3f66fef2f6a61dd932cad6a5c12ea97d28db14",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-19T22:14:22.000Z",
+      "id": "2134412049069519160",
+      "path": "content/2026-12-19_x_yeah-this-sounds-like-you-ended-up-with.md",
+      "sha256": "4fa7cadfbce719366bfe346fb7843afe9c66b9e7aee3119d36c6a31a1c066e5b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T02:12:36.000Z",
+      "id": "2134472001104531653",
+      "path": "content/2026-12-20_x_agree.md",
+      "sha256": "c052b4c11336328c5b05720f2104370853bec5d26c174c17b56c6f2afbee8be4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T03:10:55.000Z",
+      "id": "2134486679583064192",
+      "path": "content/2026-12-20_x_cracked-setup.md",
+      "sha256": "52e80e276bd07f2abc5c094903db74ec9c85f6cbca4fda676f2ff2ced49c148c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T00:08:18.000Z",
+      "id": "2134440721268830287",
+      "path": "content/2026-12-20_x_haha-that-s-what-it-feels-like-to.md",
+      "sha256": "f72413870bd813e542c15af3423851ca3e3b0badf0cfccda9d9ba3a53e6d5a9f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T03:32:55.000Z",
+      "id": "2134492215653351548",
+      "path": "content/2026-12-20_x_immediately-went-to-check-this-in-my-claude.md",
+      "sha256": "a26730f0362076579f0d6dfcc56c44b0d56e26e64751c73a07ff6eb0e6d331eb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T03:10:07.000Z",
+      "id": "2134486475098194196",
+      "path": "content/2026-12-20_x_it-s-still-waiting-on-microsoft-they-are.md",
+      "sha256": "6bd43cbb28eb938e3c82dddb4c9eedfaf00fd976bd4abe893b81c24d8c4b0e74",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T03:10:40.000Z",
+      "id": "2134486615498342454",
+      "path": "content/2026-12-20_x_rt-is-pretty-cool-being-able-to-work.md",
+      "sha256": "83c15560447ce339b82cbdfce7ac574eb6374be0b960b823ca45fcca5ee31fdb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T01:01:50.000Z",
+      "id": "2134454193419358549",
+      "path": "content/2026-12-20_x_you-can-actually-ask-infinitary-to-analyze-your.md",
+      "sha256": "1bf08211a9e6a071a1cc2910d0c6abee350c98ec41ea0a0764e6bc7ad9954d5e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T00:12:38.000Z",
+      "id": "2134441812224082420",
+      "path": "content/2026-12-20_x_you-don-t-need-infinite-tokens-the-point.md",
+      "sha256": "102430c2ea917d4a66d31f3732e4ea8823e8f575be9444b7f68eb987753c0af0",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-19T10:51:52Z",
+  "updated_at": "2026-12-20T10:51:16Z",
   "version": 1
 }
