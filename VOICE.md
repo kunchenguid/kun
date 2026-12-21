@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-20_
-_Latest source window: X posts and replies from 2026-12-19 to 2026-12-20 (UTC), public Substack refresh (0 new posts; public endpoint returned HTTP 400), and public YouTube RSS refresh (0 new videos; 5 older videos returned no transcript on this fetch, existing archived transcripts preserved)._
-_Latest run analyzed 17 new X items (cheaper-model cost-saving delusion vs Opus 5.5 interactive default, eval-backed automations and cheap-miss tasks, unopinionated configurable defaults, Infinitary product support), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-21_
+_Latest source window: X posts and replies from 2026-12-20 to 2026-12-21 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 2 older videos returned no transcript on this fetch, existing archived transcripts preserved)._
+_Latest run analyzed 21 new X items (brand strategy and product/marketing alignment as moat, weekly repeated-patch architecture-smoothing automation, giving up control as the mindset shift for 100+ concurrent agents, Infinitary 0.8.20 release and support), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 

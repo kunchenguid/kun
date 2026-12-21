@@ -18929,6 +18929,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-20T22:30:03.000Z",
+      "id": "2134778383515160677",
+      "path": "content/2026-12-20_x_another-high-value-prompt-i-started-running-as.md",
+      "sha256": "a3e3c452269a65075a793c6e432b4c17c0e15bbafab284f4f7d4a622bef22273",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-20T03:10:55.000Z",
       "id": "2134486679583064192",
       "path": "content/2026-12-20_x_cracked-setup.md",
@@ -18943,10 +18950,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-20T20:18:43.000Z",
+      "id": "2134745330206072937",
+      "path": "content/2026-12-20_x_if-you-are-building-software-you-really-need.md",
+      "sha256": "5355a1071cf3aa16d83a2a8397edd3dc5184d5f1377b66a7290db61894473587",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-20T03:32:55.000Z",
       "id": "2134492215653351548",
       "path": "content/2026-12-20_x_immediately-went-to-check-this-in-my-claude.md",
       "sha256": "a26730f0362076579f0d6dfcc56c44b0d56e26e64751c73a07ff6eb0e6d331eb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T20:29:31.000Z",
+      "id": "2134748051550167185",
+      "path": "content/2026-12-20_x_it-s-a-brand-strategy-marketing-and-product.md",
+      "sha256": "381b444660a419b52b3334b397ad4b193b0746bec369e749d92fca4914e937a9",
       "source": "x"
     },
     {
@@ -18957,10 +18978,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-20T23:32:38.000Z",
+      "id": "2134794132170346749",
+      "path": "content/2026-12-20_x_it-uses-voice-models-from-your-existing-subscriptions.md",
+      "sha256": "b5c952abd86401a82d4afafafa9d08b6a3c364785f37a951e8230c9085079dd4",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-20T03:10:40.000Z",
       "id": "2134486615498342454",
       "path": "content/2026-12-20_x_rt-is-pretty-cool-being-able-to-work.md",
       "sha256": "83c15560447ce339b82cbdfce7ac574eb6374be0b960b823ca45fcca5ee31fdb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T22:49:23.000Z",
+      "id": "2134783248358379610",
+      "path": "content/2026-12-20_x_thats-why-the-prompt-says-repeated-patches-which.md",
+      "sha256": "88ef01626c3e29d531d9eb4197211f939a9b1bae75bda03314243f4bf9539dee",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T23:23:41.000Z",
+      "id": "2134791881909510438",
+      "path": "content/2026-12-20_x_this-is-a-massive-update-live-voice-call.md",
+      "sha256": "a66fd0255c80bc8f0ef094963b8a794727f9f23c6b52bb8a4784bdf8cc3e0a86",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-20T23:32:46.000Z",
+      "id": "2134794166052044970",
+      "path": "content/2026-12-20_x_untitled.md",
+      "sha256": "bd7ce8cb9c531ad4ba6731edf62d3728e67379f2b7c0e886649a4e5f0de35ff3",
       "source": "x"
     },
     {
@@ -18976,8 +19025,106 @@
       "path": "content/2026-12-20_x_you-don-t-need-infinite-tokens-the-point.md",
       "sha256": "102430c2ea917d4a66d31f3732e4ea8823e8f575be9444b7f68eb987753c0af0",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T02:38:16.000Z",
+      "id": "2134840849658003610",
+      "path": "content/2026-12-21_x_always-allow-is-coming-in-the-next-release.md",
+      "sha256": "3c7d41357a7904b8d49b1bd6fbf7d3eb9850b4232fcaaee16c841a58c16cc7b4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T02:05:34.000Z",
+      "id": "2134832620538339643",
+      "path": "content/2026-12-21_x_but-grok-voice-is-part-of-its-subscription.md",
+      "sha256": "f6bf5850281e0d95bd234025448c4d8905ef03c4ff9fe687a0da6e7b67e9b102",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T07:20:01.000Z",
+      "id": "2134911753792483335",
+      "path": "content/2026-12-21_x_giving-away-control-is-exactly-the-mindset-shift.md",
+      "sha256": "eb7c1f12d770e635f801143272895ecde1b7fcaaa7ef0b048beb9fd0878df1c8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T01:15:23.000Z",
+      "id": "2134819991543570479",
+      "path": "content/2026-12-21_x_grok-voice-gemini-real-time-gpt-live-i.md",
+      "sha256": "cd8e3942a0d338d6893df9f421a82e152bac1574dba9f4a3c71333fcfa87096c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T06:50:25.000Z",
+      "id": "2134904302942728359",
+      "path": "content/2026-12-21_x_i-can-tell-you-the-reasons-but-you.md",
+      "sha256": "95ac6e09b2f094bb5a26f9670e7e8649a9475d16e3fbafec604ecc7aadf5024d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T06:48:34.000Z",
+      "id": "2134903837316329689",
+      "path": "content/2026-12-21_x_infinitary-is-the-swarmest-swarm-amongst-all-swarms.md",
+      "sha256": "06c3b37bd8713c3139bfcb06430cac789d1c464de0dd175bb4b81db875b3d828",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T04:30:17.000Z",
+      "id": "2134869040032309508",
+      "path": "content/2026-12-21_x_infinitary-never-required-two-subscriptions-antigravity-cannot-be.md",
+      "sha256": "f5057bb76da02da25d2a3732b219655bfee4eab615733c250a211fc8bb25b41f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T05:02:07.000Z",
+      "id": "2134877051714953477",
+      "path": "content/2026-12-21_x_its-already-there-theres-a-runbook-called-heartbeat.md",
+      "sha256": "8697c86f116cb88b32ec79666ab9826a141b9562026ba50627bcccd8954c6a9c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T00:56:49.000Z",
+      "id": "2134815317679628493",
+      "path": "content/2026-12-21_x_not-at-the-moment-google-s-policy-doesn.md",
+      "sha256": "285fcf1443d01511734e6c3f73b3a172ebc96a3871e598bffdfdbd3555b9bd50",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T05:29:36.000Z",
+      "id": "2134883967082143814",
+      "path": "content/2026-12-21_x_oh-i-wouldnt-suggest-moving-your-bots-over.md",
+      "sha256": "1625846dfc695126fb6ff29b2938cd85d0fb83625779de5699440c15095b1a66",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T02:05:19.000Z",
+      "id": "2134832558118682672",
+      "path": "content/2026-12-21_x_oh-worth-nothing-gpt-live-needs-an-api.md",
+      "sha256": "88c3dd8242b0beb361f4d91ea21c71cbc4151e65232cd3b71faa551c42aac670",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T05:35:20.000Z",
+      "id": "2134885410841260373",
+      "path": "content/2026-12-21_x_rt-784-changes-in-6-days-i-dont.md",
+      "sha256": "5b01792895ed627ead80dbc98140c5d7220b8c53de5e81d8059a35e5b4638f29",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T05:57:03.000Z",
+      "id": "2134890875394392209",
+      "path": "content/2026-12-21_x_these-explainers-are-so-good.md",
+      "sha256": "bd1e7cd9a6892f0337a9b66d5648548d2c34924117393b583bd7ab86cc32548d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T05:34:52.000Z",
+      "id": "2134885289860673602",
+      "path": "content/2026-12-21_x_wow-killer-animation-here-i-was-just-thinking.md",
+      "sha256": "a076f0c454739f1182d287bca097b3412ee84e7966ea6c1e24cf2e77ba4f9e9d",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-20T10:51:16Z",
+  "updated_at": "2026-12-21T10:51:27Z",
   "version": 1
 }
