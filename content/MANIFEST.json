@@ -19083,6 +19083,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-21T20:04:01.000Z",
+      "id": "2135104020553650465",
+      "path": "content/2026-12-21_x_nooooo-seattle-snow-took-down-my-internet-today.md",
+      "sha256": "74f8dbab21686e9d005322b8596b8ed7b17d5c8ff7100360aa8b3cbff790d01c",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-21T00:56:49.000Z",
       "id": "2134815317679628493",
       "path": "content/2026-12-21_x_not-at-the-moment-google-s-policy-doesn.md",
@@ -19104,10 +19111,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-21T19:34:19.000Z",
+      "id": "2135096544500359483",
+      "path": "content/2026-12-21_x_ok-seriously-looking-into-this-now-the-productivity.md",
+      "sha256": "eb997a47f210c134c7bda306f7ef6bdeaf5cfc759d1de752b022f8d11d566ca9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T22:56:27.000Z",
+      "id": "2135147415099646155",
+      "path": "content/2026-12-21_x_people-who-like-to-stay-with-themselves-are.md",
+      "sha256": "4bea2cdf1506c12e68b6feccb081db6d5e0120ffc540d91b487cf2e725f97d40",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-21T05:35:20.000Z",
       "id": "2134885410841260373",
       "path": "content/2026-12-21_x_rt-784-changes-in-6-days-i-dont.md",
       "sha256": "5b01792895ed627ead80dbc98140c5d7220b8c53de5e81d8059a35e5b4638f29",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-21T18:45:15.000Z",
+      "id": "2135084196607774769",
+      "path": "content/2026-12-21_x_seattle-got-like-one-inch-of-snow-yesterday.md",
+      "sha256": "04c64d4670cbae434e556a563f883bff9741ede36f380ddefd1edc88e1285f2f",
       "source": "x"
     },
     {
@@ -19118,13 +19146,251 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-21T18:50:39.000Z",
+      "id": "2135085556535296395",
+      "path": "content/2026-12-21_x_to-people-who-used-to-live-in-wisconsin.md",
+      "sha256": "ed69839ab829f75c41191778d3f99b60717ab3362bfd030aff34d2acf82893e5",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-21T05:34:52.000Z",
       "id": "2134885289860673602",
       "path": "content/2026-12-21_x_wow-killer-animation-here-i-was-just-thinking.md",
       "sha256": "a076f0c454739f1182d287bca097b3412ee84e7966ea6c1e24cf2e77ba4f9e9d",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T03:34:52.000Z",
+      "id": "2135217480054591963",
+      "path": "content/2026-12-22_x_def-getting-a-starlink-now.md",
+      "sha256": "0efff7cdb1b0e2907422411334f76a6243e45b043e463708923d34af53378d87",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T05:59:12.000Z",
+      "id": "2135253805017243783",
+      "path": "content/2026-12-22_x_definitely-a-different-view-here-1-when-the.md",
+      "sha256": "c7844ebb9dc69490df44e1b63977defb9f6d3384835983bbd672e784acac8d73",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:55:38.000Z",
+      "id": "2135237804494045634",
+      "path": "content/2026-12-22_x_done.md",
+      "sha256": "b48eedf8f3aad9e1e5b6d8968b1d01ef10a9afe8cca9c7260349c6efbe8c1cf2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T05:19:57.000Z",
+      "id": "2135243927288676539",
+      "path": "content/2026-12-22_x_everything-automatically-resumed-i-simply-started-receiving-push.md",
+      "sha256": "23178eacdce13699f2dd3f05238c555e6c2c9f4419327bcf2f6485d1389b8b31",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:22:54.000Z",
+      "id": "2135229567665356917",
+      "path": "content/2026-12-22_x_famous-chinese-poem-translated-when-my-internet-outage.md",
+      "sha256": "8f4e91fb6df26553d44b691eea4b5762f432da0aee8300ca512eff7c3669e66f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T00:13:09.000Z",
+      "id": "2135166716548411661",
+      "path": "content/2026-12-22_x_finally-a-stable-for-my-stallions.md",
+      "sha256": "8db0a04652d4e6954e7d0e156e4e623f55bb8cc4b50f2ca56a4869fcdb42aeef",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:16:16.000Z",
+      "id": "2135227899083206980",
+      "path": "content/2026-12-22_x_here-you-go.md",
+      "sha256": "c0ce6bff2f4cceac00cd5948067142e72c0e9b82335a4ace9c6795d70b6bd900",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T01:43:29.000Z",
+      "id": "2135189451123134521",
+      "path": "content/2026-12-22_x_i-can-t-do-it-only-because-the.md",
+      "sha256": "bfa50695ace77279efa631252841e18aeed0c806acac866dacc63484fdd1090f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T05:27:42.000Z",
+      "id": "2135245875379368011",
+      "path": "content/2026-12-22_x_i-tinder-them-like-this.md",
+      "sha256": "2133c14f57447397b8e2014945ed7a0b9fb4bb9e7c7f36b8964326d5ab4f5e2d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:42:31.000Z",
+      "id": "2135234506458304594",
+      "path": "content/2026-12-22_x_i-use-them-mostly-to-self-host-github.md",
+      "sha256": "bb02b41c15fff1bc4215b8499eb7bdb525721c2b5030fa85a5848228c5e2f3c6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T03:39:36.000Z",
+      "id": "2135218670507077978",
+      "path": "content/2026-12-22_x_i-ve-been-okay-with-a-few-hours.md",
+      "sha256": "87172c5120bcd417a441e525f7b83abc376c7e49d00834a386671605d9a4571e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T06:24:35.000Z",
+      "id": "2135260189716803805",
+      "path": "content/2026-12-22_x_im-getting-one.md",
+      "sha256": "c7c32ef79c4a0206109182457eb1c58be9a73b05dba024ad3d5637ec9a039be2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T05:43:35.000Z",
+      "id": "2135249873553567814",
+      "path": "content/2026-12-22_x_infinitary-is-a-lot-more-opinionated-about-a.md",
+      "sha256": "d2722b2c8faaa92a819652f48676e4b3bfa5ee73e5713ba053463bd4dc4bdf9c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T03:37:02.000Z",
+      "id": "2135218025041478041",
+      "path": "content/2026-12-22_x_interesting-i-m-guessing-milk-doesn-t-need.md",
+      "sha256": "1f72ac2215d0b8822c1efa6a7914512f5306894e42bb33ce7708f74ce1a0a096",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T05:41:05.000Z",
+      "id": "2135249246035349513",
+      "path": "content/2026-12-22_x_live-voice-call-is-so-good.md",
+      "sha256": "5dd5f8becffbc61c881c6375522124b562ee4715d77d86077555cf1b2740dfdb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T03:22:13.000Z",
+      "id": "2135214296250634592",
+      "path": "content/2026-12-22_x_my-wife-got-it-from-taobao-in-china.md",
+      "sha256": "4c5f790ddccd15565780aaa86647e656a32a7100e36e79dfa1cfee91bd02042f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:16:39.000Z",
+      "id": "2135227994897801284",
+      "path": "content/2026-12-22_x_my-wife-got-it-from-taobao-in-china_97801284.md",
+      "sha256": "97ad86d231e7ad4d3bd9563281a12d0641c5ae3de5e50574f9a66fd94d3591fb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:31:26.000Z",
+      "id": "2135231718240211099",
+      "path": "content/2026-12-22_x_ok-next-time-they-knock-on-my-door.md",
+      "sha256": "1c596b3ae859118ec6d41d348e14315dabc70c129f8edebb12beecdfb1f5f591",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T01:34:46.000Z",
+      "id": "2135187255811801263",
+      "path": "content/2026-12-22_x_only-power-no-internet.md",
+      "sha256": "c21b20a3765f5fe6338b7d6dfaded6f304753b0cb25a0070ee7c5c0f5bdfc218",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T03:26:59.000Z",
+      "id": "2135215498619167198",
+      "path": "content/2026-12-22_x_people-in-the-great-seattle-area-which-provider.md",
+      "sha256": "b51112bdfe24aea77a91cba911f713aa5e355b878302f0cab5f2f3da983eb5a2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T01:49:51.000Z",
+      "id": "2135191051505934644",
+      "path": "content/2026-12-22_x_runs-mostly-on-a-headless-m4-mac-mini.md",
+      "sha256": "29a7907228dd89dd529432f612b76a992ed5ea04184e667853b546a9d2a07c9b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:18:44.000Z",
+      "id": "2135228519898816560",
+      "path": "content/2026-12-22_x_some-beefy-machines-there.md",
+      "sha256": "ba22dccdeb88610da5b2a87baaa9a68af6f81db3f63455d34fa99a689f786764",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T07:44:09.000Z",
+      "id": "2135280216335610094",
+      "path": "content/2026-12-22_x_taste-is-being-misunderstood.md",
+      "sha256": "13fbbcc8309fd0522ed474c03b544abcf8bba2e6a726643f1ed48990e689bb21",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T03:33:41.000Z",
+      "id": "2135217183479435272",
+      "path": "content/2026-12-22_x_that-incident-report-is-also-a-joke-eta.md",
+      "sha256": "10e091bfa919715c8c17c16b22e2aa1a5884b2ffe68bc773d39e763ca100a83c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T00:24:49.000Z",
+      "id": "2135169654092079384",
+      "path": "content/2026-12-22_x_they-are-mostly-my-custom-ci-runners.md",
+      "sha256": "5988d0ef71705dd1014677ae1a2c95e94829f33c72b00c04267723aba323b2be",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T07:39:59.000Z",
+      "id": "2135279166182318521",
+      "path": "content/2026-12-22_x_this-is-a-fundamental-misunderstanding-of-what-taste.md",
+      "sha256": "f40d55fc9c5adad02ba9a1a4eb643811f158b2c83e712e9d608cd36643e1e4b9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T02:01:18.000Z",
+      "id": "2135193935995974128",
+      "path": "content/2026-12-22_x_untitled.md",
+      "sha256": "a07d3b0a4edbb8be13c05f8fab54a949713e1c83725d2b5f39aa88e3ccb5b994",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T02:01:37.000Z",
+      "id": "2135194014504919322",
+      "path": "content/2026-12-22_x_untitled_04919322.md",
+      "sha256": "9ccdee323031080def4dbe0b8d79080df7ff70dc6d8a721f349c5c103de7f24e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T06:24:54.000Z",
+      "id": "2135260270733967705",
+      "path": "content/2026-12-22_x_untitled_33967705.md",
+      "sha256": "cc5c65b6d1e0c60ba8e4f191e803d78f309ec4c2b935d5d813a049ad09e0a0d6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T05:41:48.000Z",
+      "id": "2135249425538969841",
+      "path": "content/2026-12-22_x_what-do-you-like-the-most-from-each.md",
+      "sha256": "f6e0aaa70f6bccb1449c746a7efd338dcee06eda134c0061b145056e737aa8ef",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T02:02:09.000Z",
+      "id": "2135194145899823564",
+      "path": "content/2026-12-22_x_will-improve-but-there-is-a-workaround.md",
+      "sha256": "89d450240a4bb40bebf5d5e6586502c6ba0c6df21f09ec0536b4f54fbfdc31cc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:50:02.000Z",
+      "id": "2135236398177550778",
+      "path": "content/2026-12-22_x_x-just-started-showing-me-this.md",
+      "sha256": "95c68ad265801e85bc79ab4376573f117a0aeb0fc234a6c3ca3b75ce5b6c581b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T04:18:12.000Z",
+      "id": "2135228386327081450",
+      "path": "content/2026-12-22_x_yes-definitely-ask-an-agent-to-analyze-your.md",
+      "sha256": "458f09aefc9747fd325f4ed4244479d5a5c587e79df8b9cfc9d5b6aef9a53f0b",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-21T10:51:27Z",
+  "updated_at": "2026-12-22T10:48:59Z",
   "version": 1
 }
