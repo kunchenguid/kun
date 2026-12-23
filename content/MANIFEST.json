@@ -19160,6 +19160,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-22T21:02:38.000Z",
+      "id": "2135481159660564545",
+      "path": "content/2026-12-22_x_dario-said-they-treat-claude-as-a-dog.md",
+      "sha256": "4568b6ce9a96d31c32e184041cff1b29b9295b12127a1697d531736af0180375",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-22T03:34:52.000Z",
       "id": "2135217480054591963",
       "path": "content/2026-12-22_x_def-getting-a-starlink-now.md",
@@ -19216,6 +19223,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-22T22:39:17.000Z",
+      "id": "2135505482077151368",
+      "path": "content/2026-12-22_x_i-learned-it-mostly-by-reading-published-materials.md",
+      "sha256": "ca1853a7b447288b91de2883e66fcc213c0f386ef1f13e3c214a194126731c8e",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-22T05:27:42.000Z",
       "id": "2135245875379368011",
       "path": "content/2026-12-22_x_i-tinder-them-like-this.md",
@@ -19234,6 +19248,13 @@
       "id": "2135218670507077978",
       "path": "content/2026-12-22_x_i-ve-been-okay-with-a-few-hours.md",
       "sha256": "87172c5120bcd417a441e525f7b83abc376c7e49d00834a386671605d9a4571e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T21:17:51.000Z",
+      "id": "2135484991111152079",
+      "path": "content/2026-12-22_x_if-you-dont-mind-a-long-tutorial-here.md",
+      "sha256": "80342376851403131a16380d653782eef7dae997260f1a884e9905b17985f830",
       "source": "x"
     },
     {
@@ -19279,6 +19300,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-22T21:21:56.000Z",
+      "id": "2135486015666303073",
+      "path": "content/2026-12-22_x_no-one-truly-understands-how-life-and-consciousness.md",
+      "sha256": "c2a186387b07e8fa4238d3c9269451e655a3f4f50c989c51d62275f2804723e1",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-22T04:31:26.000Z",
       "id": "2135231718240211099",
       "path": "content/2026-12-22_x_ok-next-time-they-knock-on-my-door.md",
@@ -19318,6 +19346,13 @@
       "id": "2135280216335610094",
       "path": "content/2026-12-22_x_taste-is-being-misunderstood.md",
       "sha256": "13fbbcc8309fd0522ed474c03b544abcf8bba2e6a726643f1ed48990e689bb21",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-22T17:29:58.000Z",
+      "id": "2135427639255142614",
+      "path": "content/2026-12-22_x_thanks-are-you-in-my-discord-server-link.md",
+      "sha256": "275be5cb66b22052a0bf4ccb42d9a18e3a2d3e3639cab9dff4bd9dc5013f2d8d",
       "source": "x"
     },
     {
@@ -19363,6 +19398,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-22T22:19:45.000Z",
+      "id": "2135500567225180279",
+      "path": "content/2026-12-22_x_we-cant-set-reasoning-effort-based-on-benchmark.md",
+      "sha256": "dad8aafb2c2ec286ca9a6e593b557579347fcd235a52c75af4664e9276be9225",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-22T05:41:48.000Z",
       "id": "2135249425538969841",
       "path": "content/2026-12-22_x_what-do-you-like-the-most-from-each.md",
@@ -19389,8 +19431,71 @@
       "path": "content/2026-12-22_x_yes-definitely-ask-an-agent-to-analyze-your.md",
       "sha256": "458f09aefc9747fd325f4ed4244479d5a5c587e79df8b9cfc9d5b6aef9a53f0b",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T02:44:13.000Z",
+      "id": "2135567123334451540",
+      "path": "content/2026-12-23_x_but-it-only-makes-sense-as-crewmates-not.md",
+      "sha256": "ea7502612bbcfb92bfdb13bffed4993e166f1183baf3453007a81d8a44584fd7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T01:54:03.000Z",
+      "id": "2135554497871233481",
+      "path": "content/2026-12-23_x_gotta-catch-up-with-the-cool-kids.md",
+      "sha256": "d1dd5f2642d8e7e1b6b705fccd55e6ed0a72975d4816b68c696f0248a08ec93b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T02:41:18.000Z",
+      "id": "2135566388970574193",
+      "path": "content/2026-12-23_x_holy-crap-that-s-a-big-crew.md",
+      "sha256": "4c28868789d83f3415af089d2527534cb493b62fb0316d1e41c7985921402ed8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T09:52:50.000Z",
+      "id": "2135674985217933484",
+      "path": "content/2026-12-23_x_how-does-this-work-looks-really-cool.md",
+      "sha256": "7f891d66bb7d80b43d8126397a9b42955dcc06c223be2b3b01675914c6ed2d4d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T02:43:33.000Z",
+      "id": "2135566955709190311",
+      "path": "content/2026-12-23_x_it-s-coming.md",
+      "sha256": "1cc5242d836a0bffc616eb0f1dbed08a57d3749701d5076b4ee4970ba3bb0fb4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T02:44:32.000Z",
+      "id": "2135567200169886132",
+      "path": "content/2026-12-23_x_it-s-coming_69886132.md",
+      "sha256": "657869ba63c640685cf9ae0942c0cbfcf1d4c19febcc29f8de692cdd306f8f4e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T02:40:39.000Z",
+      "id": "2135566224088338564",
+      "path": "content/2026-12-23_x_rt-ive-lost-count-of-how-many-ades.md",
+      "sha256": "93f229ee67aea03a09a084b0b3bcee407be5456117a8d251d07126a6b3f456c4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T01:08:58.000Z",
+      "id": "2135543151591096564",
+      "path": "content/2026-12-23_x_spin-up-a-mega-swarm-of-ai-guys.md",
+      "sha256": "dba71a86189aac9b5302514df839bcabdc03e357ac424f530160b59a39689a1a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T02:41:07.000Z",
+      "id": "2135566340111081534",
+      "path": "content/2026-12-23_x_that-s-exactly-the-feeling-infinitary-aims-to.md",
+      "sha256": "40b3b89f79c6cea56058ae2c58726078d8e183ea4e1dcc1462448c034f9d59a2",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-22T10:48:59Z",
+  "updated_at": "2026-12-23T10:53:47Z",
   "version": 1
 }

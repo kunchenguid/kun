@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-22_
-_Latest source window: X posts and replies from 2026-12-21 to 2026-12-22 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 older videos hit YouTube IP transcript block, existing archived transcripts preserved)._
-_Latest run analyzed 38 new X items (taste as relative/scarcity-defined and why AI mass-replication defines the average rather than taste, API-enforced structured-output schemas for deterministic apps, Infinitary opinionated calm UX vs composable Lego blocks, self-hosted Mac Mini iOS CI runners, Seattle internet outage), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-23_
+_Latest source window: X posts and replies from 2026-12-22 to 2026-12-23 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
+_Latest run analyzed 15 new X items (benchmark averages vs tail-risk outliers for reasoning effort, open-weight technical reports as a window into closed frontier training, precautionary AI model-welfare skepticism/humility, Astra 6.3 Persistent for crewmates rather than first mate, Infinitary calm UX and holiday mega-swarm satire), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 
