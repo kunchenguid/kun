@@ -19433,6 +19433,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-23T18:00:15.000Z",
+      "id": "2135797649559405045",
+      "path": "content/2026-12-23_x_banger-visualization.md",
+      "sha256": "060c65c4c6509ca3083c42ea657bedaea6fb69a62cd911c7a0a096285f9c7033",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-23T02:44:13.000Z",
       "id": "2135567123334451540",
       "path": "content/2026-12-23_x_but-it-only-makes-sense-as-crewmates-not.md",
@@ -19440,10 +19447,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-23T20:35:12.000Z",
+      "id": "2135836643944972529",
+      "path": "content/2026-12-23_x_everyone-already-has-free-access-it-s-usually.md",
+      "sha256": "e590ef360ce99b4e79c055daf0157c4c5eb7d6f4068e2c4599dcee59d5bfc269",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T22:10:25.000Z",
+      "id": "2135860607874380235",
+      "path": "content/2026-12-23_x_good-one.md",
+      "sha256": "0a7e53e4447b586d4fa7537a84b67f258e0dc8dba994c49185d4a1b2d56ce4f7",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-23T01:54:03.000Z",
       "id": "2135554497871233481",
       "path": "content/2026-12-23_x_gotta-catch-up-with-the-cool-kids.md",
       "sha256": "d1dd5f2642d8e7e1b6b705fccd55e6ed0a72975d4816b68c696f0248a08ec93b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T18:39:18.000Z",
+      "id": "2135807475089870970",
+      "path": "content/2026-12-23_x_haha-yup-i-m-enjoying-the-same-let.md",
+      "sha256": "a256e9182ab40912d502a1b49196310d47b3da45b4205fdf287019e52be96367",
       "source": "x"
     },
     {
@@ -19475,6 +19503,34 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-23T21:57:53.000Z",
+      "id": "2135857451429966267",
+      "path": "content/2026-12-23_x_it-s-not-just-for-coding-many-users.md",
+      "sha256": "fbc43455f9675cb1cd48395d4ef7ed3f95be31d801c3011bf519c677958cd2e3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T22:05:04.000Z",
+      "id": "2135859259581899072",
+      "path": "content/2026-12-23_x_it-works-already-have-you-tried-this.md",
+      "sha256": "398bad9acc05e438bbd7912ed599b9e4d444f8d584da73d8cfc2eda438a8d676",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T22:03:46.000Z",
+      "id": "2135858931037769834",
+      "path": "content/2026-12-23_x_people-are-wondering-why-latest-frontier-llms-obsess.md",
+      "sha256": "58447c9610cbad2bde1610168e15e2f4e69e97adcc79c3d3cf0072337ba4fa3b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T18:29:34.000Z",
+      "id": "2135805026362949844",
+      "path": "content/2026-12-23_x_rt-after-using-it-just-for-a-week.md",
+      "sha256": "7f84eddd910371279238bbd633e279e6def5a667dbc38bfe480b76c73d20bf1c",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-23T02:40:39.000Z",
       "id": "2135566224088338564",
       "path": "content/2026-12-23_x_rt-ive-lost-count-of-how-many-ades.md",
@@ -19494,8 +19550,78 @@
       "path": "content/2026-12-23_x_that-s-exactly-the-feeling-infinitary-aims-to.md",
       "sha256": "40b3b89f79c6cea56058ae2c58726078d8e183ea4e1dcc1462448c034f9d59a2",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T18:30:11.000Z",
+      "id": "2135805181656957411",
+      "path": "content/2026-12-23_x_that-s-some-beautiful-customizations-right-there.md",
+      "sha256": "2a9cccf72ea5a724b3cd0bca2d3ad6f65830f033db6539ff61bfc85229842e4c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-23T22:11:10.000Z",
+      "id": "2135860793283617213",
+      "path": "content/2026-12-23_x_untitled.md",
+      "sha256": "51947e866328fff7100b1cab8ec17f7350087c6a6057121a34e7dc9c78b3aa74",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T04:25:14.000Z",
+      "id": "2135954931593171324",
+      "path": "content/2026-12-24_x_5-crewmates-already-a-productive-start.md",
+      "sha256": "a4dacc6a845bbecabdc57a58a8e408aef53a7626d0d5e333ff137e286c08648a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T06:25:41.000Z",
+      "id": "2135985244704796700",
+      "path": "content/2026-12-24_x_alright-sonnet-5-6-and-opus-5-6.md",
+      "sha256": "e30d33359cb069ca8f3f251b4ce5b0d66a5f17c7790a015308fd12877804a284",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T07:56:00.000Z",
+      "id": "2136007971851383204",
+      "path": "content/2026-12-24_x_i-now-only-do-live-voice-call-it.md",
+      "sha256": "072547ac3083b6ee8a21a898207a8fe14236d9aa3548bee7b517c7ad9531763c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T06:39:04.000Z",
+      "id": "2135988610738561463",
+      "path": "content/2026-12-24_x_i-suspect-they-started-working-under-the-assumption.md",
+      "sha256": "f27147618534f20219312038c351f31cfc2893b5d00c99936a0397e5ecd3717e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T04:49:51.000Z",
+      "id": "2135961124629860381",
+      "path": "content/2026-12-24_x_oh-something-odd-with-the-background-color-will.md",
+      "sha256": "02b49c63602c3aa443cc2be579d979e298daf3db8e1c49d8f849c54de1f82e89",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T04:07:44.000Z",
+      "id": "2135950528295444623",
+      "path": "content/2026-12-24_x_ok-android-is-now-in-closed-beta-and.md",
+      "sha256": "18018f38297f1ab8a34c6d4862f447cf37fce7243c57a1fbf2e9b9bae6f96118",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T06:25:42.000Z",
+      "id": "2135985247095316660",
+      "path": "content/2026-12-24_x_the-biggest-difference-ive-witnessed-from-opus-5.md",
+      "sha256": "241f2fa5fdd5cd474da6572f5dd0fcab6efe4b0b71dc4052bfca321b3dd14357",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T02:36:13.000Z",
+      "id": "2135927498647216193",
+      "path": "content/2026-12-24_x_you-meant-the-ios-app.md",
+      "sha256": "9704ec6b5c46eb7b455b0a315ed3e0d5ec0b9ed9215fc98185aec8716e809c1a",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-23T10:53:47Z",
+  "updated_at": "2026-12-24T10:50:01Z",
   "version": 1
 }

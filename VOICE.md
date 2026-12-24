@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-23_
-_Latest source window: X posts and replies from 2026-12-22 to 2026-12-23 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
-_Latest run analyzed 15 new X items (benchmark averages vs tail-risk outliers for reasoning effort, open-weight technical reports as a window into closed frontier training, precautionary AI model-welfare skepticism/humility, Astra 6.3 Persistent for crewmates rather than first mate, Infinitary calm UX and holiday mega-swarm satire), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-24_
+_Latest source window: X posts and replies from 2026-12-23 to 2026-12-24 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
+_Latest run analyzed 18 new X items (Sonnet 5.6 vs Opus 5.6 real-world first-mate and planning/implementation comparison, why frontier LLMs pursue 3D simulations for world models/robotics/virality, Infinitary Android closed beta and live voice call updates, casual user replies), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 
