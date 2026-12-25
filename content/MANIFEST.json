@@ -19580,6 +19580,27 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-24T20:07:26.000Z",
+      "id": "2136192042695065828",
+      "path": "content/2026-12-24_x_curious-in-practice-which-way-do-you-typically.md",
+      "sha256": "1a51eaeb5d0a1db81e79e5cfd0a12ed7ae9d87f6212fbe39cbbee1936ba01f99",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T18:39:06.000Z",
+      "id": "2136169814288924779",
+      "path": "content/2026-12-24_x_do-you-run-every-single-agent-in-its.md",
+      "sha256": "090c6653aec27e72d1227e2c2c0e4d37d7ab6fccd5145c3036c5074b9b73ecd9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T17:29:29.000Z",
+      "id": "2136152294509134225",
+      "path": "content/2026-12-24_x_everything-supported-in-the-app-is-safe-to.md",
+      "sha256": "2fc13caf8462f691aea3747e22f06b0f544d86d012fe9e70901b6a67d38dc41b",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-24T07:56:00.000Z",
       "id": "2136007971851383204",
       "path": "content/2026-12-24_x_i-now-only-do-live-voice-call-it.md",
@@ -19591,6 +19612,13 @@
       "id": "2135988610738561463",
       "path": "content/2026-12-24_x_i-suspect-they-started-working-under-the-assumption.md",
       "sha256": "f27147618534f20219312038c351f31cfc2893b5d00c99936a0397e5ecd3717e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T20:04:38.000Z",
+      "id": "2136191341193494923",
+      "path": "content/2026-12-24_x_i-urge-everyone-to-drop-this-mindset-that.md",
+      "sha256": "db8e9649885dd2db6e991cbc51954b71669702a3f36c70b23411489cd7bfe72c",
       "source": "x"
     },
     {
@@ -19608,10 +19636,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-24T20:28:48.000Z",
+      "id": "2136197419750899838",
+      "path": "content/2026-12-24_x_people-say-losing-control-as-if-it-s.md",
+      "sha256": "f5b4d060019774f9631b75c8e9b1d1fba73d638a813e5b15e6e3f5e187e00c6d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T17:29:55.000Z",
+      "id": "2136152404697751762",
+      "path": "content/2026-12-24_x_rt-100-agree-increase-my-productivity-significantly-and.md",
+      "sha256": "116541c83f6a8d17702c5aad7eab285bff759a059962e37d68c9bc5e970637ac",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T17:30:27.000Z",
+      "id": "2136152538294743300",
+      "path": "content/2026-12-24_x_that-s-great-to-hear.md",
+      "sha256": "d0ae3694390bd5bdc34e2a7fc83a3fae460d1b9445c85e132e944514ad4bba54",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-24T06:25:42.000Z",
       "id": "2135985247095316660",
       "path": "content/2026-12-24_x_the-biggest-difference-ive-witnessed-from-opus-5.md",
       "sha256": "241f2fa5fdd5cd474da6572f5dd0fcab6efe4b0b71dc4052bfca321b3dd14357",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-24T19:07:16.000Z",
+      "id": "2136176903929397489",
+      "path": "content/2026-12-24_x_well-said-it-s-actually-wild-to-witness.md",
+      "sha256": "8cd5fc96d610d6d11960a59475209181a02929838da7e959efeabee0b04c968a",
       "source": "x"
     },
     {
@@ -19620,8 +19676,36 @@
       "path": "content/2026-12-24_x_you-meant-the-ios-app.md",
       "sha256": "9704ec6b5c46eb7b455b0a315ed3e0d5ec0b9ed9215fc98185aec8716e809c1a",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T08:05:34.000Z",
+      "id": "2136372767805370508",
+      "path": "content/2026-12-25_x_merry-xmas-everyone-a-big-release-to-go.md",
+      "sha256": "08e3b2fe2795fb27379342a9de751fd7ee2be6c1db66a396da25d81e907072a1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T01:15:38.000Z",
+      "id": "2136269606918713508",
+      "path": "content/2026-12-25_x_the-more-you-rely-on-ai-for-generating.md",
+      "sha256": "9df64e6c15fb827c3c947abb7a0bdb9cb294558f8ec91b31ae195b17ca4affcd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T09:01:12.000Z",
+      "id": "2136386770933874852",
+      "path": "content/2026-12-25_x_ultra-or-dynamic-workflows-are-natively-supported-in.md",
+      "sha256": "4f7baeb18387551cf9f109524bb973f25838e111fdfbb3fe675c35f3804c6daa",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T01:17:36.000Z",
+      "id": "2136270098151387220",
+      "path": "content/2026-12-25_x_were-increasingly-shifting-towards-designing-the-rules-under.md",
+      "sha256": "1cde6dc104c13ea89db92eaee6aa649ad84783a82dd25ff8cc31e7f681407991",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-24T10:50:01Z",
+  "updated_at": "2026-12-25T10:49:39Z",
   "version": 1
 }

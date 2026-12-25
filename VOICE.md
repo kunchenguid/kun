@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-24_
-_Latest source window: X posts and replies from 2026-12-23 to 2026-12-24 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
-_Latest run analyzed 18 new X items (Sonnet 5.6 vs Opus 5.6 real-world first-mate and planning/implementation comparison, why frontier LLMs pursue 3D simulations for world models/robotics/virality, Infinitary Android closed beta and live voice call updates, casual user replies), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-25_
+_Latest source window: X posts and replies from 2026-12-24 to 2026-12-25 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 9 transcripts fetched / 6 IP-blocked on existing videos and skipped to preserve archived transcripts)._
+_Latest run analyzed 12 new X items (competing with vs utilizing AI mindset, losing line-level control as a prerequisite to leading at scale, shifting toward designing rules for agents, host OS vs VM-per-agent operational tradeoff, Infinitary 0.8.21 release and replies), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 
