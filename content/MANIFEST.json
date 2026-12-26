@@ -19678,10 +19678,66 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-25T21:09:41.000Z",
+      "id": "2136570098991390796",
+      "path": "content/2026-12-25_x_antigravity-as-crewmates-is-supported-and-the-integration.md",
+      "sha256": "a13992c440f619d3c849e54b0997afbe15ad577480c56cd43e52feb9bff06695",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T19:00:57.000Z",
+      "id": "2136537699108696560",
+      "path": "content/2026-12-25_x_awesome-pretty-cool-to-hear-stories-where-custom.md",
+      "sha256": "1e36d9d55ee91fc9569b010cb96f59eb61588beb3b1438d7feeefc1f7aadc563",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T17:18:46.000Z",
+      "id": "2136511983612821712",
+      "path": "content/2026-12-25_x_check-this-out.md",
+      "sha256": "347e4ca02b5f361c7def53a4ff96641e56e50510360acc1ef832d52a3205eaeb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T18:09:44.000Z",
+      "id": "2136524811795149188",
+      "path": "content/2026-12-25_x_check-this-out_95149188.md",
+      "sha256": "3c27793101178d716a71bd50ede23bdca480aa508ce68dcc5a61e0072a088ced",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T21:04:45.000Z",
+      "id": "2136568854658830455",
+      "path": "content/2026-12-25_x_haha-nice-gotta-introduce-them-to-typing-properly.md",
+      "sha256": "81e9015629a4677ae554a812586edd22874f1b31f8342c5ef04826de59782c0a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T21:03:23.000Z",
+      "id": "2136568513951367559",
+      "path": "content/2026-12-25_x_love-seeing-apps-built-for-kids-i-definitely.md",
+      "sha256": "cfdc173a1adcd499ac3d045b6e6fe32bb1fcbc660be21f22b91a3fdda1d8efc1",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-25T08:05:34.000Z",
       "id": "2136372767805370508",
       "path": "content/2026-12-25_x_merry-xmas-everyone-a-big-release-to-go.md",
       "sha256": "08e3b2fe2795fb27379342a9de751fd7ee2be6c1db66a396da25d81e907072a1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T17:53:17.000Z",
+      "id": "2136520672583340157",
+      "path": "content/2026-12-25_x_not-at-the-moment-but-will-think-about.md",
+      "sha256": "ba8cfab01f50f9c1bcc9c7653b3b27dcc0490d9dc4aeef0e511a02f3769880f3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T18:59:13.000Z",
+      "id": "2136537263530267019",
+      "path": "content/2026-12-25_x_not-region-restricted-the-download-page-shows-not.md",
+      "sha256": "88b73ff1cc6bec049367e6c9202fc9738d8e417e28cbdee508c106e88d2a5bc6",
       "source": "x"
     },
     {
@@ -19699,13 +19755,125 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-25T18:24:32.000Z",
+      "id": "2136528534361591818",
+      "path": "content/2026-12-25_x_very-cool-what-s-your-heuristic-for-the.md",
+      "sha256": "a5c8c1d8c3d4c6827dee246bb718e61822d82534376b113f2b206ef53ce72bca",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-25T01:17:36.000Z",
       "id": "2136270098151387220",
       "path": "content/2026-12-25_x_were-increasingly-shifting-towards-designing-the-rules-under.md",
       "sha256": "1cde6dc104c13ea89db92eaee6aa649ad84783a82dd25ff8cc31e7f681407991",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T17:51:27.000Z",
+      "id": "2136520212476502345",
+      "path": "content/2026-12-25_x_what-are-you-building-with-what-do-you.md",
+      "sha256": "74f323b007a07ea4e6dc10bff3a4463a88f7e5747de63b9c64498fb64c06d113",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T23:53:04.000Z",
+      "id": "2136611212838552027",
+      "path": "content/2026-12-25_x_when-claude-quota-just-reset-and-is-at.md",
+      "sha256": "7fd20f4c161b13dcf552b2672cf47e9cc48c99be44877375445041fd1ecf73bf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T18:40:36.000Z",
+      "id": "2136532581630013780",
+      "path": "content/2026-12-25_x_you-got-200-crewmates-running-big-ship.md",
+      "sha256": "45ce5f781f8dbc4ae8e8f22a40eb2edc0ed36af6dfe8b436e9a2c7549c0cde1c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-25T18:53:45.000Z",
+      "id": "2136535890394779693",
+      "path": "content/2026-12-25_x_your-factory-looks-absolutely-gorgeous.md",
+      "sha256": "3a798c96ce3e0bc60504953f742291863e5a4a0faad2cc1a14536c79631353e2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T05:32:23.000Z",
+      "id": "2136696607475441990",
+      "path": "content/2026-12-26_x_anthropics-2x-holiday-quota-is-a-trap-now.md",
+      "sha256": "13fe863245925642fab110e525da9b1276992e83ed16c7b19b1f37e052bf9402",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T05:47:50.000Z",
+      "id": "2136700496102748343",
+      "path": "content/2026-12-26_x_any-reason-tailscale-doesnt-fit.md",
+      "sha256": "9a2931a7767f42b6427587286d82355b3ab17a1802a54d85a6c58eee8b34943f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T08:03:42.000Z",
+      "id": "2136734686898774307",
+      "path": "content/2026-12-26_x_great-to-hear-it-clicked-so-quickly.md",
+      "sha256": "8d32d769a4b176de795b0f10d1ee423d7266c6be36d2eb851da7f117b40acf07",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T08:37:43.000Z",
+      "id": "2136743248324649090",
+      "path": "content/2026-12-26_x_haha-i-appreciate-all-the-github-issues-they.md",
+      "sha256": "1d36f4ff772e1f720cb11e51b4c6d1495f6c0cbb27c087560b595a07c31f8ac3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T06:04:23.000Z",
+      "id": "2136704658420965548",
+      "path": "content/2026-12-26_x_hmm-i-currently-just-sign-in-to-tailscale.md",
+      "sha256": "5d8f3d2185e97598c3a9cc23a6123755eb01fc237c6bc5a049ff243f17cb780e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T08:29:41.000Z",
+      "id": "2136741223893176787",
+      "path": "content/2026-12-26_x_i-do-200-tasks-a-day-right-now.md",
+      "sha256": "6495965603dad7bd4acf224d25c539ee231ffe896b129a79dd6277659c09fcf9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T08:38:31.000Z",
+      "id": "2136743449168957867",
+      "path": "content/2026-12-26_x_i-ran-into-it-myself-lately-definitely-should.md",
+      "sha256": "a6db09c1227ac06c6e1a2aca15f309a9b7ce6dcff21f92894e241779d57b5905",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T02:44:03.000Z",
+      "id": "2136654245617422433",
+      "path": "content/2026-12-26_x_just-waiting-for-app-review-now.md",
+      "sha256": "c4af389d4db12bba3789518f1afc5093199612286fe26e18d4e8edf945694358",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T02:58:42.000Z",
+      "id": "2136657930074399112",
+      "path": "content/2026-12-26_x_merry-christmas-x2-here-are-200-improvements-since.md",
+      "sha256": "72732e720649ace56d6948877f0fa697a7082eea2581d48de217d0a1295d16f1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T08:03:14.000Z",
+      "id": "2136734568963313804",
+      "path": "content/2026-12-26_x_rt-i-was-on-the-fence-for-the.md",
+      "sha256": "fcb854b5e94eb82ee2a754438baf32943e15fa3e3eb6c45935eed76262697e15",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T03:25:42.000Z",
+      "id": "2136664725014692012",
+      "path": "content/2026-12-26_x_there-are-still-1000-open-issues-on-github.md",
+      "sha256": "fe524630c2ff3c31bc8045584ca5e742f55e302f8706bd8e9b455eb0fce11b73",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-25T10:49:39Z",
+  "updated_at": "2026-12-26T10:55:37Z",
   "version": 1
 }
