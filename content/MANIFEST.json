@@ -19797,6 +19797,27 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-26T23:52:55.000Z",
+      "id": "2136973563848745462",
+      "path": "content/2026-12-26_x_a-bunch-of-open-source-projects-a-mobile.md",
+      "sha256": "9d9380f49761afc838301ead871c2d6673b19b9b88e125128714dfa6f4100357",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T23:03:47.000Z",
+      "id": "2136961201766838549",
+      "path": "content/2026-12-26_x_a-whole-day-is-too-much-lol-but.md",
+      "sha256": "036a06defd657d754e58038f7330d45fd5ee6ffac8ab236bc195abae857e18f5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T23:47:57.000Z",
+      "id": "2136972313375678587",
+      "path": "content/2026-12-26_x_an-opt-in-does-makes-sense-adding-to.md",
+      "sha256": "58430438a7aac64a348b529a6db446ebda2924f2243b4930e9af016023f49950",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-26T05:32:23.000Z",
       "id": "2136696607475441990",
       "path": "content/2026-12-26_x_anthropics-2x-holiday-quota-is-a-trap-now.md",
@@ -19839,6 +19860,20 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-26T22:37:28.000Z",
+      "id": "2136954575966097469",
+      "path": "content/2026-12-26_x_i-just-talk-to-people-and-they-bring.md",
+      "sha256": "a920f348d183ff994e6d8904e00ff3ecc5db20e4c05eb82d3b79d550585008c4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T21:30:40.000Z",
+      "id": "2136937767645093946",
+      "path": "content/2026-12-26_x_i-m-actually-doing-it-every-dot-is.md",
+      "sha256": "a0879bc31a3c994131248a36ed748646751f8b2bada5221964e30399fc961dbd",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-26T08:38:31.000Z",
       "id": "2136743449168957867",
       "path": "content/2026-12-26_x_i-ran-into-it-myself-lately-definitely-should.md",
@@ -19846,10 +19881,45 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-26T23:16:29.000Z",
+      "id": "2136964394340986881",
+      "path": "content/2026-12-26_x_if-you-didnt-have-a-jev-key-it.md",
+      "sha256": "0fe10bc29bc5f2bec011b2be8796960d336ac912df47b24d795898eb4913ea4f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T22:54:36.000Z",
+      "id": "2136958887488295204",
+      "path": "content/2026-12-26_x_it-invokes-the-first-mate-agent-behind-the.md",
+      "sha256": "efa47341a0cad617c47d9a674ef65edb55a7ee0c35c7f014c9be707d4aa07006",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T23:19:13.000Z",
+      "id": "2136965083385471445",
+      "path": "content/2026-12-26_x_its-quiet-a-security-risk-to-let-your.md",
+      "sha256": "2e4c4a0170bc9d84da38de042867c0685c5c2c58a45aae92b8f3d0840c815b01",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-26T02:44:03.000Z",
       "id": "2136654245617422433",
       "path": "content/2026-12-26_x_just-waiting-for-app-review-now.md",
       "sha256": "c4af389d4db12bba3789518f1afc5093199612286fe26e18d4e8edf945694358",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T22:36:46.000Z",
+      "id": "2136954402124841269",
+      "path": "content/2026-12-26_x_looks-like-you-even-created-a-wormhole.md",
+      "sha256": "1d4d955aa45be250942b2a48bf7b435d898726b956381799a6e5d6106b96d624",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T22:35:29.000Z",
+      "id": "2136954076294467836",
+      "path": "content/2026-12-26_x_many-cool-things-people-using-mainstream-harnesses-and.md",
+      "sha256": "8a09d6e4b90f45ad40aa70d8d7294f34b834b1ba4f359be1315ec30440098198",
       "source": "x"
     },
     {
@@ -19867,13 +19937,181 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-26T23:35:41.000Z",
+      "id": "2136969227362066770",
+      "path": "content/2026-12-26_x_shows-up-when-there-are-gt-96-crewmates.md",
+      "sha256": "f21244e30f099b7c7ba90bc82945578cf6d9ba6c59f7ec93f735895a3213d4ce",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-26T03:25:42.000Z",
       "id": "2136664725014692012",
       "path": "content/2026-12-26_x_there-are-still-1000-open-issues-on-github.md",
       "sha256": "fe524630c2ff3c31bc8045584ca5e742f55e302f8706bd8e9b455eb0fce11b73",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T21:45:58.000Z",
+      "id": "2136941618645327961",
+      "path": "content/2026-12-26_x_turn-on-self-improvement-runbook-it-learns-from.md",
+      "sha256": "05ff5822c16ae2725fa723a66ceba322db0cd466bc2ee59c5d034f35014aad22",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T23:03:10.000Z",
+      "id": "2136961044425879617",
+      "path": "content/2026-12-26_x_untitled.md",
+      "sha256": "1604ba943ea761d1dfb1c32b268a8bbf06d96a942a46e084ba713468dc8054d0",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T23:17:01.000Z",
+      "id": "2136964528399413450",
+      "path": "content/2026-12-26_x_use-my-main-machine-as-thin-client-and.md",
+      "sha256": "35f83f5284d681914d2da84bd176e6294d7cf7b3535e20fe67ab1248d386baf7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T22:55:29.000Z",
+      "id": "2136959109916463432",
+      "path": "content/2026-12-26_x_what-s-limiting-it-from-running-on-your.md",
+      "sha256": "f695df1130e015cc662a033b9048130bd53690cc9502379bab33212207c1dfdb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-26T23:25:44.000Z",
+      "id": "2136966723576422812",
+      "path": "content/2026-12-26_x_yeah-i-suspect-theres-something-wrong-there-if.md",
+      "sha256": "f17aa36d75b91f0c6caccaf3c4540406a8fab14c0ea3298bc319472f0879aff1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T00:50:24.000Z",
+      "id": "2136988031169253881",
+      "path": "content/2026-12-27_x_a-plan-would-come-back-as-a-card.md",
+      "sha256": "e75a31c56cc5738512ce9677f3b6328495311b4a3ba31de947bb81e0062da46d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T10:05:34.000Z",
+      "id": "2137127743527805199",
+      "path": "content/2026-12-27_x_anyone-today-can-theoretically-build-a-better-harness.md",
+      "sha256": "8b8373ca1153ac7f583747ed91c404b931de1b859938b49f6e8402a0b750d484",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T09:23:20.000Z",
+      "id": "2137117112846176673",
+      "path": "content/2026-12-27_x_awesome-definitely-try-the-voice-call-and-mobile.md",
+      "sha256": "3397c6f8025c92cc27af30b5ad5c514a193dba7bcf29b24180f88046874ab3a5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T04:54:06.000Z",
+      "id": "2137049361112830440",
+      "path": "content/2026-12-27_x_grok-its-very-good.md",
+      "sha256": "3fa442accd40b8d7620d8bcbdc180918796aa3aedaab5f59a795f0b0d3d6d1a7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T07:23:04.000Z",
+      "id": "2137086847746474161",
+      "path": "content/2026-12-27_x_haha-thanks-i-definitely-want-to-keep-infinitary.md",
+      "sha256": "70416406617451e45d025545f9c879ae825398f2fc234c8bd3bb36a6391fab2a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T07:01:19.000Z",
+      "id": "2137081376025477282",
+      "path": "content/2026-12-27_x_i-believe-everybody-is-building-their-own-thing.md",
+      "sha256": "a80e384456d7772de18c2d9ec23f02630db62f51ff2b52d3bb984ed582ef34a6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T00:00:14.000Z",
+      "id": "2136975405672448287",
+      "path": "content/2026-12-27_x_i-don-t-expect-the-entire-world-will.md",
+      "sha256": "f5e73ea67afef3cf6bdc58c81dea274d25c1734031778046a43e8e36dcd68b6b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T04:21:36.000Z",
+      "id": "2137041182400413996",
+      "path": "content/2026-12-27_x_is-your-agent-fleet-resilient-enough-to-survive.md",
+      "sha256": "898d631aa6da9a15c5725b0c289c0c8ce38031ac920ead6ad97c2ca75594ab73",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T08:24:32.000Z",
+      "id": "2137102318525100504",
+      "path": "content/2026-12-27_x_its-hard-to-believe-the-200-month-plans.md",
+      "sha256": "250c41f8ca56839e7facbea10b819121154c182c2626eda4720214394d89ff67",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T00:36:55.000Z",
+      "id": "2136984639583797452",
+      "path": "content/2026-12-27_x_its-very-deliberate-that-the-first-mate-is.md",
+      "sha256": "7ed43db1341c4e9c31bdf55de66f2c1cc7277309fcfbdf188fd67640121d811a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T09:20:58.000Z",
+      "id": "2137116518718783893",
+      "path": "content/2026-12-27_x_thanks-trevin-your-early-feedback-really-shaped-a.md",
+      "sha256": "e70e9cab210af04762338c1b039f48abbb952c1c13a518aac4f1edbc12edada2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T07:20:43.000Z",
+      "id": "2137086256882561486",
+      "path": "content/2026-12-27_x_theres-a-reasonable-argument-that-models-will-eventually.md",
+      "sha256": "95698f5b16625eb0b8d5bd5093beddd01a2c26bf327c75ddbafa2157a5a30d07",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T04:55:14.000Z",
+      "id": "2137049644777820598",
+      "path": "content/2026-12-27_x_we-have-a-backup-battery-system-which-was.md",
+      "sha256": "ec3b17d3964915ea94bf2bc64f51e996e3441df1e013c629f3ac2086766eecf9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T05:53:38.000Z",
+      "id": "2137064342655025298",
+      "path": "content/2026-12-27_x_wow-real-screenshots-and-everything.md",
+      "sha256": "9e26bb22e8de5a8d8fe1ea15507fd561b11342357c84b159e9a9cbbff5c13c9a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T01:10:28.000Z",
+      "id": "2136993080008155430",
+      "path": "content/2026-12-27_x_yeah-i-would-highly-recommend-not-forcing-all.md",
+      "sha256": "466223aaea762bc2dbf7556457b8de65a9512e6a8b8f2cd4740c6dbaada733bd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T04:56:32.000Z",
+      "id": "2137049970826158537",
+      "path": "content/2026-12-27_x_yeah-its-a-very-simple-topology-all-devices.md",
+      "sha256": "c4f5c001b7908b0d777b63b5e3ad614b2b4546a3369b485b5bb019c91caae77b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T08:53:17.000Z",
+      "id": "2137109550788731285",
+      "path": "content/2026-12-27_x_yes-and-no-over-a-year-ago-our.md",
+      "sha256": "3bbb52774a5fa42a5d09ba0ce41ff26ffe2a65b09f4fd9a428082ce8fe1235bc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T05:04:46.000Z",
+      "id": "2137052043135311962",
+      "path": "content/2026-12-27_x_yes.md",
+      "sha256": "e15a1e2818bfd7e5ee81dbac431b33a00f2a0adde2484386426b1afedfed3f66",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-26T10:55:37Z",
+  "updated_at": "2026-12-27T10:58:16Z",
   "version": 1
 }
