@@ -20035,10 +20035,24 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-27T19:46:15.000Z",
+      "id": "2137273875843215838",
+      "path": "content/2026-12-27_x_is-everybody-making-indie-music-today-and-does.md",
+      "sha256": "cdbde94af0d8aea80b02e99268e8b6ec8705643008e6b70d523d0c6d9be108d4",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-27T04:21:36.000Z",
       "id": "2137041182400413996",
       "path": "content/2026-12-27_x_is-your-agent-fleet-resilient-enough-to-survive.md",
       "sha256": "898d631aa6da9a15c5725b0c289c0c8ce38031ac920ead6ad97c2ca75594ab73",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T21:50:05.000Z",
+      "id": "2137305041862341099",
+      "path": "content/2026-12-27_x_its-built-but-still-stuck-waiting-for-app.md",
+      "sha256": "3728e6b6a48f14509d5e45b0be64ba42e7a48567cf6dd072c4a42169254094f1",
       "source": "x"
     },
     {
@@ -20056,6 +20070,20 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-27T23:17:42.000Z",
+      "id": "2137327089527492855",
+      "path": "content/2026-12-27_x_looks-like-your-route-to-the-download-is.md",
+      "sha256": "a32d9b7a94f446adeecdb1e573243baab1a21748ee45c8831614f8b6a92d727c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T18:54:06.000Z",
+      "id": "2137260752436449767",
+      "path": "content/2026-12-27_x_rt-read-this-post-from-and-thought-it.md",
+      "sha256": "fa0ea7d3cac4e1dba7e4ce2f683b9bc882f23fa89f0ca3581b583f9e327d83ff",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-27T09:20:58.000Z",
       "id": "2137116518718783893",
       "path": "content/2026-12-27_x_thanks-trevin-your-early-feedback-really-shaped-a.md",
@@ -20067,6 +20095,13 @@
       "id": "2137086256882561486",
       "path": "content/2026-12-27_x_theres-a-reasonable-argument-that-models-will-eventually.md",
       "sha256": "95698f5b16625eb0b8d5bd5093beddd01a2c26bf327c75ddbafa2157a5a30d07",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T17:02:00.000Z",
+      "id": "2137232541228638628",
+      "path": "content/2026-12-27_x_til-i-have-50-agents-working-for-me.md",
+      "sha256": "2b5cd3c101be4e458b0778200b31e84b11daa47be169cb2f16fc864c469ba2e5",
       "source": "x"
     },
     {
@@ -20110,8 +20145,120 @@
       "path": "content/2026-12-27_x_yes.md",
       "sha256": "e15a1e2818bfd7e5ee81dbac431b33a00f2a0adde2484386426b1afedfed3f66",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-27T19:20:51.000Z",
+      "id": "2137267483371524502",
+      "path": "content/2026-12-27_x_yup-it-s-a-great-thing-that-everyone.md",
+      "sha256": "a3609e1118378663b92e02062e46bd5dfa075ad94b0dabf8e75ee3399df6592b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:56:42.000Z",
+      "id": "2137382203655106874",
+      "path": "content/2026-12-28_x_and-dude-seemed-to-be-renting-one-perhaps.md",
+      "sha256": "d5511d29a5f2f0b95f1d09c4798bea398a179fd64d37cc3fd6cb6ab82e748729",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:52:50.000Z",
+      "id": "2137381229494513691",
+      "path": "content/2026-12-28_x_beautiful-is-not-the-word-that-comes-to.md",
+      "sha256": "038a5120ad8e4f0986a7cc7d160c74a74b51a3e58746e954864ee0cdb11b478a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T03:33:27.000Z",
+      "id": "2137391450681946375",
+      "path": "content/2026-12-28_x_btw-here-s-a-real-agent-fleet-that.md",
+      "sha256": "e6a6f7906a34c644793469229029519870a0098a50071bf555bd9b4d2cf3b3df",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T10:11:07.000Z",
+      "id": "2137491527652069653",
+      "path": "content/2026-12-28_x_check-this-out.md",
+      "sha256": "4562ede78289d8e622567b9941777c92ba501f8d927d6e3691d5bbb98633b856",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:58:54.000Z",
+      "id": "2137382757441630708",
+      "path": "content/2026-12-28_x_even-as-marketing-i-don-t-think-it.md",
+      "sha256": "90515b2822c506a3b2faca887d09df22ebb1ae0d6decffc20aac49df09e58ba7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T09:07:42.000Z",
+      "id": "2137475568966996224",
+      "path": "content/2026-12-28_x_hey-there-if-you-liked-my-post-perhaps.md",
+      "sha256": "517b1446d4eef5c2ceb99656223aed5f3721f9835b8bc2089768535ca2967417",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:50:11.000Z",
+      "id": "2137380562746900572",
+      "path": "content/2026-12-28_x_it-s-absolutely-possible-to-be-highly-productive.md",
+      "sha256": "f0644c003ce80a5f960c8536281e915860250f36725fb3a11b93e37adb36c66d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T10:10:50.000Z",
+      "id": "2137491456654967267",
+      "path": "content/2026-12-28_x_it-should-be-available-to-all-regions-have.md",
+      "sha256": "584199551d327892c76d7d2e806321a30345158fd58b570d4cb67b62db772f07",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:39:04.000Z",
+      "id": "2137377766895169586",
+      "path": "content/2026-12-28_x_met-no-expectations.md",
+      "sha256": "86cb940f34ff151c581f79d34fa8110b48f9150a51daa34f7fa9494771cbe446",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T03:38:07.000Z",
+      "id": "2137392627083526196",
+      "path": "content/2026-12-28_x_rt-long-awaited-ios-update-finally-passed-apple.md",
+      "sha256": "277fc033cfd98fbf0172c16921c2588e82de7efd9858b34b5feeb8ee23da116c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T07:10:16.000Z",
+      "id": "2137446016274321419",
+      "path": "content/2026-12-28_x_that-s-the-way-to-go.md",
+      "sha256": "670cce8cb433fae11c55dc3b48c2b4af7a6c0c581d0d69c0adb6faca7e427db3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:26:38.000Z",
+      "id": "2137374636879106298",
+      "path": "content/2026-12-28_x_there-s-suddenly-a-trend-of-tweeting-look.md",
+      "sha256": "8dd666d0a4abecf1a8b0dc515aa7adf637d4e601a62707451c9f00d8f59dd4cb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:39:11.000Z",
+      "id": "2137377796263641154",
+      "path": "content/2026-12-28_x_untitled.md",
+      "sha256": "cc92381512750529d8ee8c8ff7624f317f2ed91bbd7b6bea241f6ba20e895728",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T02:53:33.000Z",
+      "id": "2137381411921535190",
+      "path": "content/2026-12-28_x_untitled_21535190.md",
+      "sha256": "5b6e6f88f5b0f7ff6b3df446eeb9b13501e2a7051766c7cd4a0f9ed210acc546",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T07:10:47.000Z",
+      "id": "2137446146935267751",
+      "path": "content/2026-12-28_x_untitled_35267751.md",
+      "sha256": "225d955ad28608572d42c63694adda08117be018535edfd0b3a8196035a430d8",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-27T10:58:16Z",
+  "updated_at": "2026-12-28T10:50:38Z",
   "version": 1
 }
