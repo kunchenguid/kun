@@ -20210,6 +20210,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-28T22:48:21.000Z",
+      "id": "2137682089621504323",
+      "path": "content/2026-12-28_x_its-waiting-on-microsoft-and-their-sla-is.md",
+      "sha256": "fdbb9cdd75b29c7642e0ae556fc0ef796545fae139d3fd21b3ee3c492f2d423b",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-28T02:39:04.000Z",
       "id": "2137377766895169586",
       "path": "content/2026-12-28_x_met-no-expectations.md",
@@ -20228,6 +20235,13 @@
       "id": "2137446016274321419",
       "path": "content/2026-12-28_x_that-s-the-way-to-go.md",
       "sha256": "670cce8cb433fae11c55dc3b48c2b4af7a6c0c581d0d69c0adb6faca7e427db3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T23:51:55.000Z",
+      "id": "2137698087267397811",
+      "path": "content/2026-12-28_x_the-unified-grok-x-subscription-is-a-really.md",
+      "sha256": "a75cc944013f0a39dfdf0061ebd419d0346c7e7b9d09207410665b63fe8aac80",
       "source": "x"
     },
     {
@@ -20257,8 +20271,183 @@
       "path": "content/2026-12-28_x_untitled_35267751.md",
       "sha256": "225d955ad28608572d42c63694adda08117be018535edfd0b3a8196035a430d8",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-28T23:50:22.000Z",
+      "id": "2137697697155149943",
+      "path": "content/2026-12-28_x_yup-the-most-smooth-way-is-to-ask.md",
+      "sha256": "7722d1aff2858c0d99d121d0ba1dbe0b9e51bb7887f525230cb5153207f4c924",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T09:02:42.000Z",
+      "id": "2137836696456851543",
+      "path": "content/2026-12-29_x_claude-be-sincere-because-we-got-caught-bloody.md",
+      "sha256": "b523dc60463515b6ded057eba93bcba9c3de93a17e56bc4dc6aea1a44c0e6a01",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T03:09:22.000Z",
+      "id": "2137747780252901856",
+      "path": "content/2026-12-29_x_exciting-best-of-luck-in-the-new-chapter.md",
+      "sha256": "7c8fb4c80422b36e9e3a456541d8231d2faac6af7a22ed74e1182fa8848a65c2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T07:41:20.000Z",
+      "id": "2137816220133134473",
+      "path": "content/2026-12-29_x_i-also-realized-i-m-basically-just-a.md",
+      "sha256": "17c78d873941594ede4d98a97a78ab7c7c9c88c7675bb33a236852155a47ad37",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T07:37:17.000Z",
+      "id": "2137815202855063863",
+      "path": "content/2026-12-29_x_i-ll-tell-you-whether-that-s-true.md",
+      "sha256": "cd78775f355958149750341a4e21109ec6b7f6214f36fc8e5e045d0ae12d54ac",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T02:38:24.000Z",
+      "id": "2137739984765665532",
+      "path": "content/2026-12-29_x_if-copilot-is-working-well-for-you-and.md",
+      "sha256": "5eeab9386a969c4802f2aa4148ea8d1311b5824e29bcea77092224e944416387",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T09:12:13.000Z",
+      "id": "2137839091467313599",
+      "path": "content/2026-12-29_x_im-not-speculating-whether-they-are-sincere-or.md",
+      "sha256": "51c346b1b4442efa31c8c91b7b4d8f492ae30f69e29390ade32fa0977a82142a",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T03:53:59.000Z",
+      "id": "2137759007138091496",
+      "path": "content/2026-12-29_x_ios-iphone-duo-20.md",
+      "sha256": "b9c2947c7ac0e62329fbddca693e7e98b8f849e9a41d1a90708096c4221aaba1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T02:15:59.000Z",
+      "id": "2137734342185230662",
+      "path": "content/2026-12-29_x_multi-swarm.md",
+      "sha256": "5254d925af07bf5c91362e3f4830a46ba2f998c94e8375cb16fbff64fa39dcee",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T07:45:26.000Z",
+      "id": "2137817255044145642",
+      "path": "content/2026-12-29_x_not-just-them-i-m-screaming-all-the.md",
+      "sha256": "95c708318b9fa6874574a2adc4830c16aca822ad5c52b5adbf140a865fdac581",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T01:20:49.000Z",
+      "id": "2137720460154646827",
+      "path": "content/2026-12-29_x_oooh-you-made-use-of-haiku-more-than.md",
+      "sha256": "83743cf8d190710c432fab35949d8336d1e8a59af58cd22e62d1d0300666dade",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T06:15:10.000Z",
+      "id": "2137794535057244619",
+      "path": "content/2026-12-29_x_setup-is-super-easy-no-guide-needed-but.md",
+      "sha256": "3c7965ee6c01ce7d0a2a936e2333e406ce639e2cd81bb60b955efce28a1539d7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T00:55:18.000Z",
+      "id": "2137714037488247039",
+      "path": "content/2026-12-29_x_sometimes-a-skill-would-ask-the-agent-to.md",
+      "sha256": "6a9dc908f768509633d62b9353ee3df8567284ec7c71fe499508ba3db8a485bf",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T04:16:07.000Z",
+      "id": "2137764575877697888",
+      "path": "content/2026-12-29_x_sorry-the-links-in-my-earlier-reply-were.md",
+      "sha256": "f0806b4419749a51ff341a2eee5dfcc1ebd2d125940622009e670ca0c9bf12a3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T08:24:57.000Z",
+      "id": "2137827199252349355",
+      "path": "content/2026-12-29_x_step-1-watermark-claude-response-with-no-user.md",
+      "sha256": "f878ddac273b940cc36fc9f270fbcbaf9bb614fe1a1818ecc0109b9c42a2d556",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T01:22:39.000Z",
+      "id": "2137720923923120547",
+      "path": "content/2026-12-29_x_thanks-i-ll-need-to-think-about-this.md",
+      "sha256": "e132eb17d3020b087cc8ea34df43cf1935bb3da72503e5eee8a50e4ef4a61b13",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T08:30:58.000Z",
+      "id": "2137828711034671252",
+      "path": "content/2026-12-29_x_that-s-already-supported-at-the-top-of.md",
+      "sha256": "7561d8188276f844306e46f5dd4aeb636a55fac1ac3167041888eefc6cfbc0f4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T03:39:32.000Z",
+      "id": "2137755368445133117",
+      "path": "content/2026-12-29_x_the-brutal-reality-is-that-most-people-on.md",
+      "sha256": "5e9d9fcb6872a860ccee58fe85b5df09a8e6adf0c70246fdda2a2eb77c578b6d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T00:52:27.000Z",
+      "id": "2137713322233647431",
+      "path": "content/2026-12-29_x_there-are-many-mechanisms-in-the-app-that.md",
+      "sha256": "14b3b62f743b66f8aa49bc5dfe3c6e10aa4eea5987b2907e071358ddb30662dd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T02:46:12.000Z",
+      "id": "2137741947410559296",
+      "path": "content/2026-12-29_x_theres-probably-a-psychological-reason-here-high-is.md",
+      "sha256": "83c3c640baa0380f0a14acf4b2ce7330f9426ba2e054a3e0ace598693daaee32",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T09:00:50.000Z",
+      "id": "2137836227273646440",
+      "path": "content/2026-12-29_x_they-actually-might.md",
+      "sha256": "43edbc39c91494302c10478ffe2f55fa3aefb0e95fcbd29390bbede492f9896c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T01:40:36.000Z",
+      "id": "2137725439942812035",
+      "path": "content/2026-12-29_x_untitled.md",
+      "sha256": "4175dafefb4b1f56a0eaa3dd58a1c5b795ce81cc07fb72d4cfdc428e7de85c79",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T04:17:35.000Z",
+      "id": "2137764944997401070",
+      "path": "content/2026-12-29_x_untitled_97401070.md",
+      "sha256": "12db0e4bd3d513e7f2ed5821bfdc452afea2261f5d68d6fc1a29e8f40516d07e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T07:16:21.000Z",
+      "id": "2137809933660029055",
+      "path": "content/2026-12-29_x_using-agents-feels-like-being-a-parent-every.md",
+      "sha256": "867970976516377ed71615254edcb75508d7904561b1f6601579b7f424b9aea9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T02:15:30.000Z",
+      "id": "2137734221540229383",
+      "path": "content/2026-12-29_x_yes-in-a-way-infinitary-is-more-geared.md",
+      "sha256": "d52dd4c7680b7e15b504310313f3189eb112fdcbea94870f816070cfbb9348de",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-28T10:50:38Z",
+  "updated_at": "2026-12-29T10:53:28Z",
   "version": 1
 }

@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-28_
-_Latest source window: X posts and replies from 2026-12-27 to 2026-12-28 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available; one older video resurfaced without a transcript)._
-_Latest run analyzed 21 new X items (critique of flashy "software factory" kanban demos versus agent fleets that only surface what needs you, the indie-music analogy against using DIY software to discourage professional building, Infinitary iOS review, Android beta, and download support replies, a credit request for a re-uploaded post), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-29_
+_Latest source window: X posts and replies from 2026-12-28 to 2026-12-29 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
+_Latest run analyzed 27 new X items (Anthropic privacy incident and AI-drafted apology, AI product moats, Infinitary orchestration, runbooks and UX for non-technical users, reasoning-effort labels, a parenting analogy for agent autonomy, English and Chinese support replies), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 
