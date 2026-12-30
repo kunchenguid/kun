@@ -20294,6 +20294,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-29T21:55:31.000Z",
+      "id": "2138031182382301552",
+      "path": "content/2026-12-29_x_haha-overwhelming-power.md",
+      "sha256": "0184b4eac2ddebdf9d5c69680bb06f170c8fbfacf0b4ebcc3c785aad5fb0f33a",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-29T07:41:20.000Z",
       "id": "2137816220133134473",
       "path": "content/2026-12-29_x_i-also-realized-i-m-basically-just-a.md",
@@ -20326,6 +20333,13 @@
       "id": "2137759007138091496",
       "path": "content/2026-12-29_x_ios-iphone-duo-20.md",
       "sha256": "b9c2947c7ac0e62329fbddca693e7e98b8f849e9a41d1a90708096c4221aaba1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T20:33:08.000Z",
+      "id": "2138010452492013999",
+      "path": "content/2026-12-29_x_it-already-support-custom-themes.md",
+      "sha256": "339babba19e854115efce331d6e02c1ba8c124e570d96df6ee69e961401edb57",
       "source": "x"
     },
     {
@@ -20427,6 +20441,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-29T19:47:58.000Z",
+      "id": "2137999085747708227",
+      "path": "content/2026-12-29_x_untitled_47708227.md",
+      "sha256": "100dfe15a89b46adc3afa848619a535e56ced0fdb9128b33fac02dcb3375c740",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-29T04:17:35.000Z",
       "id": "2137764944997401070",
       "path": "content/2026-12-29_x_untitled_97401070.md",
@@ -20446,8 +20467,225 @@
       "path": "content/2026-12-29_x_yes-in-a-way-infinitary-is-more-geared.md",
       "sha256": "d52dd4c7680b7e15b504310313f3189eb112fdcbea94870f816070cfbb9348de",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-29T22:28:45.000Z",
+      "id": "2138039546545860614",
+      "path": "content/2026-12-29_x_youre-close-gpt-live-isnt-added-as-a.md",
+      "sha256": "832b30244bf093a9851d57915f5d39ce077c924dd5015d474bd1aa8625b94cdb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T04:19:50.000Z",
+      "id": "2138127899106717874",
+      "path": "content/2026-12-30_x_appreciate-the-feedback-however-the-innovation-is-not.md",
+      "sha256": "7c9d05b25f5a305c23a165ac1bd6cb17d428d3a3411c839560094c7744b90656",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T06:51:35.000Z",
+      "id": "2138166087250591794",
+      "path": "content/2026-12-30_x_big-realization-if-you-are-building-complex-software.md",
+      "sha256": "1e5fbb58337a680498cec7742b08a201cb70ca3903f1b6c069ff6a199bb110ac",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T07:50:03.000Z",
+      "id": "2138180800986157310",
+      "path": "content/2026-12-30_x_curious-what-was-the-setup-you-were-trying.md",
+      "sha256": "aae623bfe2f6fb8a68ef6ba7d465c2954c58ea13381c8921f40a1fcc604cb911",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:26:10.000Z",
+      "id": "2138114392969658831",
+      "path": "content/2026-12-30_x_do-you-have-some-examples-for-what-lavish.md",
+      "sha256": "fa53761ff0de453c4d61e31a29f49abaa32292d9801c805c564218e94c500f09",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T08:44:11.000Z",
+      "id": "2138194426497470817",
+      "path": "content/2026-12-30_x_except-it-gets-more-and-more-expensive-to.md",
+      "sha256": "f3d3b59a66cc26aa3b816ce8b2df17d34bd1467c21f808b89331e793c9bc8293",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T04:23:45.000Z",
+      "id": "2138128885019730057",
+      "path": "content/2026-12-30_x_follow-the-goat.md",
+      "sha256": "9d06f6bb14fc2f6cab305ec6f3927b787e09224ac091497d2212f17699ea83bb",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T09:07:56.000Z",
+      "id": "2138200403678470307",
+      "path": "content/2026-12-30_x_i-have-seen-so-many-vibe-coded-projects.md",
+      "sha256": "b81a307fd56eda42e01197b98566aafc2eff2ddb999bc9359ad0fa5a1a179194",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T09:17:58.000Z",
+      "id": "2138202928150401416",
+      "path": "content/2026-12-30_x_it-s-explained-more-in-the-quoted-post.md",
+      "sha256": "f304bc85365a71a40382a2e3a031d743320d7c49150f32915b5d0cff7311900d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T01:43:08.000Z",
+      "id": "2138088463371255810",
+      "path": "content/2026-12-30_x_keen-to-hear-how-it-goes.md",
+      "sha256": "3696ff70e449a8764d678938e0081cfb418f5b8d3ee13848276dbf3b9cbfb880",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T09:24:13.000Z",
+      "id": "2138204500943143392",
+      "path": "content/2026-12-30_x_ok-ty-i-ll-take-a-closer-look.md",
+      "sha256": "e7e86e331334dd7bef962e752e63100ed37b8b1739fdc9db034343dca88b2cf4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:58:30.000Z",
+      "id": "2138122529168564261",
+      "path": "content/2026-12-30_x_protecting-and-prioritizing-our-attention-is-going-to.md",
+      "sha256": "5294bfcf9a196ea609eb2e8d727f50e3c6847a3f1b95e182837b9e0e98b5a648",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T07:26:24.000Z",
+      "id": "2138174850766393819",
+      "path": "content/2026-12-30_x_requested-access.md",
+      "sha256": "66f10e2f39497c314be8a809b20cd366b571073ebf8779d2648c555db929799d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T01:55:33.000Z",
+      "id": "2138091591386730700",
+      "path": "content/2026-12-30_x_some-great-thoughts-about-software-resonates-a-lot.md",
+      "sha256": "cad88cafd142e4e18b12e2894e44167dc6b638474417fa1b903da5201f368554",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:30:28.000Z",
+      "id": "2138115477989945461",
+      "path": "content/2026-12-30_x_speaking-of-which-the-android-app-literally-just.md",
+      "sha256": "90979151aaaacc700e2552d061aa0ea8d6b1bbcfb54dbfbc15fb4ddf0f397f4e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T09:17:11.000Z",
+      "id": "2138202730254753839",
+      "path": "content/2026-12-30_x_thanks-for-sharing-just-to-confirm-did-you.md",
+      "sha256": "d19951739f94e8ecf89344723c0dabb873ca1ab2fa0e3a8894b191f4a60a6387",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:41:13.000Z",
+      "id": "2138118181608989136",
+      "path": "content/2026-12-30_x_thanks-you-can-definitely-ask-your-first-mate.md",
+      "sha256": "7d6008b6f1a162e32e47acc70eb63446348fa897a5079cf37432797261f7c53c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T09:49:27.000Z",
+      "id": "2138210852407017832",
+      "path": "content/2026-12-30_x_that-s-partly-the-point-most-people-don.md",
+      "sha256": "e7c78cdc4670a0003f97d0b93f1477efa8c735b2a3b11150b02f777037aa28de",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T09:15:34.000Z",
+      "id": "2138202323952545912",
+      "path": "content/2026-12-30_x_that-s-so-great-to-hear-i-hope.md",
+      "sha256": "51284fc9f3f9f254edc8ee307f7839968298f7b6881421de04697cfcecc32936",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:17:03.000Z",
+      "id": "2138112097942946051",
+      "path": "content/2026-12-30_x_the-ones-that-need-me-put-a-decision.md",
+      "sha256": "8d5d9e6d265b77c4c7508c074c3b59b3cfe61207ef3531f4c104d837011e9b30",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:51:01.000Z",
+      "id": "2138120648115523801",
+      "path": "content/2026-12-30_x_there-are-some-general-token-efficiency-improvements-coming.md",
+      "sha256": "dc98fe484a27ca51a0ae754395be7d29a350ecbeedce40237f2319fe899de48d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:42:13.000Z",
+      "id": "2138118432289919298",
+      "path": "content/2026-12-30_x_untitled.md",
+      "sha256": "3658703b74d422f860180ae4a40fa63a7973bac9761ccb5b7930542361000ea9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T07:46:24.000Z",
+      "id": "2138179884463927691",
+      "path": "content/2026-12-30_x_untitled_63927691.md",
+      "sha256": "c0de80826aba28c12ba07073cc259e4b173ae07cb0171545d016542fd2b40fc3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T06:08:43.000Z",
+      "id": "2138155302688338009",
+      "path": "content/2026-12-30_x_untitled_88338009.md",
+      "sha256": "04f55021228a7781087ba57dcb08be2536e765f3900b096cbfa3d20350405899",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T02:46:00.000Z",
+      "id": "2138104286022365377",
+      "path": "content/2026-12-30_x_when-people-first-try-out-there-is-a.md",
+      "sha256": "b1cde6772bf00e2e92e0ef9019e681a0e89fb2816634ede70deee1382b53f8ed",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T04:25:08.000Z",
+      "id": "2138129232953999559",
+      "path": "content/2026-12-30_x_yeah-its-just-sitting-for-microsofts-approval-2.md",
+      "sha256": "82572ace934e442ee77d839158ad3ef4ac655dc2b1efa2d7392687967d4c1f34",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:59:29.000Z",
+      "id": "2138122777714622634",
+      "path": "content/2026-12-30_x_yep-the-out-of-the-box-capability-of.md",
+      "sha256": "371f05fe5ed42a3f7296bf5eefb86b0a240e01174254f22bbb85b19c170edaf7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:27:27.000Z",
+      "id": "2138114718263124218",
+      "path": "content/2026-12-30_x_yes-it-is-and-theres-a-heartbeat-playbook.md",
+      "sha256": "700a8235a64bd42e282d01fcf70fd741454d0cd5288b3d8216b0f366bc702ef7",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:48:43.000Z",
+      "id": "2138120070731829296",
+      "path": "content/2026-12-30_x_yes-this-is-actually-very-much-customizable-you.md",
+      "sha256": "f9a84bb7fcac45881a1e76b3d1e55c78709c57b18395a49107b425ca2848d161",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:57:36.000Z",
+      "id": "2138122306648199567",
+      "path": "content/2026-12-30_x_yes-what-models-to-use-is-configured-in.md",
+      "sha256": "ce28cdd8b90e2153af1f7ff4b08121906555d098333bec25c403592b4e37ca3e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T03:33:19.000Z",
+      "id": "2138116194179932569",
+      "path": "content/2026-12-30_x_yup-its-all-about-high-velocity-most-people.md",
+      "sha256": "95858c20345aa8b9e80e7e249ba096c57d1b80211fa460910b312eb70386052c",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-29T10:53:28Z",
+  "updated_at": "2026-12-30T10:53:18Z",
   "version": 1
 }

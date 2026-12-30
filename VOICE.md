@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-29_
-_Latest source window: X posts and replies from 2026-12-28 to 2026-12-29 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
-_Latest run analyzed 27 new X items (Anthropic privacy incident and AI-drafted apology, AI product moats, Infinitary orchestration, runbooks and UX for non-technical users, reasoning-effort labels, a parenting analogy for agent autonomy, English and Chinese support replies), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2026-12-30_
+_Latest source window: X posts and replies from 2026-12-29 to 2026-12-30 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
+_Latest run analyzed 34 new X items (Infinitary's deliberately different agent UX and customization, product support replies, maintainability as a competitive advantage), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 
