@@ -20504,6 +20504,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-30T18:56:43.000Z",
+      "id": "2138348574002045321",
+      "path": "content/2026-12-30_x_exactly.md",
+      "sha256": "f90fb19027e0c99df6b520e409a69f8bedc176fde05a3899fe8970128bb7ec6d",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-30T08:44:11.000Z",
       "id": "2138194426497470817",
       "path": "content/2026-12-30_x_except-it-gets-more-and-more-expensive-to.md",
@@ -20518,10 +20525,45 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-30T18:58:59.000Z",
+      "id": "2138349143617917334",
+      "path": "content/2026-12-30_x_great-question-i-don-t-separate-them-because.md",
+      "sha256": "61b2868e19a12f3bef60884099c240fe768587c727c3cab8e7e6489e860dffb2",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T21:28:18.000Z",
+      "id": "2138386723344355799",
+      "path": "content/2026-12-30_x_how-do-i-break-out-of-this-loop.md",
+      "sha256": "b147f9baa9abfde334a31bd0ef5451ee5f268fa7a01490aec2b3d32997c40ee1",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T18:56:18.000Z",
+      "id": "2138348471082176744",
+      "path": "content/2026-12-30_x_i-actually-do-still-use-grok-bots-but.md",
+      "sha256": "a8bba2005182e6c9cb7ac6ed04bcbe3203034d4c3e0b8a55b86943de558ae04c",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-30T09:07:56.000Z",
       "id": "2138200403678470307",
       "path": "content/2026-12-30_x_i-have-seen-so-many-vibe-coded-projects.md",
       "sha256": "b81a307fd56eda42e01197b98566aafc2eff2ddb999bc9359ad0fa5a1a179194",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T18:42:09.000Z",
+      "id": "2138344910944383431",
+      "path": "content/2026-12-30_x_i-knew-someone-would-throw-out-this-meme.md",
+      "sha256": "9c90b1924f47c70c7e8619781afeabc84b20a8e1be0aa752c4b734f84db7be2d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T20:47:49.000Z",
+      "id": "2138376535304528031",
+      "path": "content/2026-12-30_x_i-think-that-s-changing-quickly-as-everything.md",
+      "sha256": "142ed3caf317e531dd83b0316236af81474aa2fa4b8f080e31b5b17aea20bf27",
       "source": "x"
     },
     {
@@ -20539,10 +20581,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-30T20:16:18.000Z",
+      "id": "2138368601807786367",
+      "path": "content/2026-12-30_x_nope-i-want-everything-in-one-place.md",
+      "sha256": "59b1827fb0d399d4c94ac33b680abd237de649d683ebfd8350c8713a75f0745c",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-30T09:24:13.000Z",
       "id": "2138204500943143392",
       "path": "content/2026-12-30_x_ok-ty-i-ll-take-a-closer-look.md",
       "sha256": "e7e86e331334dd7bef962e752e63100ed37b8b1739fdc9db034343dca88b2cf4",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T18:32:00.000Z",
+      "id": "2138342354025140405",
+      "path": "content/2026-12-30_x_one-big-problem-i-don-t-see-many.md",
+      "sha256": "4abbcfd9991cb80ae109df8bd1b3dafa7381823b6b4be579f735d8cd9404244b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T18:44:09.000Z",
+      "id": "2138345412658659360",
+      "path": "content/2026-12-30_x_pi-is-very-much-developer-facing-tough.md",
+      "sha256": "f6a5f5f249c1474629587d15ee20c59d9d3b51766e72aee75355e4806307cc78",
       "source": "x"
     },
     {
@@ -20588,6 +20651,13 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-30T19:01:17.000Z",
+      "id": "2138349723220402586",
+      "path": "content/2026-12-30_x_that-s-already-what-s-in-a-single.md",
+      "sha256": "a5296a6c4b8a0b68bcdc097bb2d331b1a64ed68b0fb0a71b669f45ce53320849",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-30T09:49:27.000Z",
       "id": "2138210852407017832",
       "path": "content/2026-12-30_x_that-s-partly-the-point-most-people-don.md",
@@ -20599,6 +20669,20 @@
       "id": "2138202323952545912",
       "path": "content/2026-12-30_x_that-s-so-great-to-hear-i-hope.md",
       "sha256": "51284fc9f3f9f254edc8ee307f7839968298f7b6881421de04697cfcecc32936",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T21:51:34.000Z",
+      "id": "2138392578597007552",
+      "path": "content/2026-12-30_x_thats-actually-doable-but-im-not-sure-if.md",
+      "sha256": "e7b88fab0ae8a37c5a29794156eebc5f97160a21f6219a7027bc74e3eb96e915",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T21:32:48.000Z",
+      "id": "2138387854497853870",
+      "path": "content/2026-12-30_x_thats-why-infinitary-doesnt-show-a-chat-every.md",
+      "sha256": "07262be5dda58efd7bbd9146b148d1b3691a0ac54a4ffe385674240017419a00",
       "source": "x"
     },
     {
@@ -20616,10 +20700,31 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-30T22:01:54.000Z",
+      "id": "2138395177777815912",
+      "path": "content/2026-12-30_x_this-101-is-really-cool-did-a-pretty.md",
+      "sha256": "3a8e9b3f660cecfb5028da77119157da9285df9e28ccdb1aa494aecea88dfe5c",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T22:03:24.000Z",
+      "id": "2138395554325668171",
+      "path": "content/2026-12-30_x_this-happens-when-the-claude-code-cli-on.md",
+      "sha256": "456fb02ae3219988cd6aef0fc96ad8572372e49bcf04736c2cc04d122f7c195c",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-30T03:42:13.000Z",
       "id": "2138118432289919298",
       "path": "content/2026-12-30_x_untitled.md",
       "sha256": "3658703b74d422f860180ae4a40fa63a7973bac9761ccb5b7930542361000ea9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T19:04:38.000Z",
+      "id": "2138350565424050195",
+      "path": "content/2026-12-30_x_untitled_24050195.md",
+      "sha256": "0903db38242dccdd2210ae4651f1e5446573708e12879586ac7931d56aab1ebc",
       "source": "x"
     },
     {
@@ -20648,6 +20753,13 @@
       "id": "2138129232953999559",
       "path": "content/2026-12-30_x_yeah-its-just-sitting-for-microsofts-approval-2.md",
       "sha256": "82572ace934e442ee77d839158ad3ef4ac655dc2b1efa2d7392687967d4c1f34",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-30T21:39:35.000Z",
+      "id": "2138389563165004125",
+      "path": "content/2026-12-30_x_yep-in-fact-we-should-not-get-rid.md",
+      "sha256": "031c16a1ed4d146ef2e294de765f4f7d00eec360121a30642e857a518719cf41",
       "source": "x"
     },
     {
@@ -20684,8 +20796,99 @@
       "path": "content/2026-12-30_x_yup-its-all-about-high-velocity-most-people.md",
       "sha256": "95858c20345aa8b9e80e7e249ba096c57d1b80211fa460910b312eb70386052c",
       "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T01:44:14.000Z",
+      "id": "2138451128358691246",
+      "path": "content/2026-12-31_x_1-make-the-execution-extremely-efficient-not-everything.md",
+      "sha256": "f935944864d255cb715f7b19250c5bf5dd382f1b0db8fb7a8da3a2afb4c85bfc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T02:14:46.000Z",
+      "id": "2138458815557484686",
+      "path": "content/2026-12-31_x_a-million-is-a-little-too-much.md",
+      "sha256": "2cd7217458ce044e0a076750127c8753c4ba79f62315964b87de53654a09b43e",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T04:17:44.000Z",
+      "id": "2138489761111343146",
+      "path": "content/2026-12-31_x_for-ci-search-for-runner-up-its-my.md",
+      "sha256": "13bbf7ddef2c90e2bf6e68d7325ee2fd97238ef99390f92dae9859fcdc3367e5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T00:35:50.000Z",
+      "id": "2138433914901537206",
+      "path": "content/2026-12-31_x_haha-its-actually-very-hard-to-copy-infinitary.md",
+      "sha256": "8b585b0a790cc667c74711575a83a01565049b7960f037b4958716d22724ffc8",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T01:45:36.000Z",
+      "id": "2138451473453474094",
+      "path": "content/2026-12-31_x_i-believe-the-majority-can-use-the-same.md",
+      "sha256": "0cd2d26ce4d209b9a717b9a426ff77f28a61ba66589fd73385c8750641c81d3b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T02:01:02.000Z",
+      "id": "2138455356934369378",
+      "path": "content/2026-12-31_x_it-s-already-fully-automated-and-weekly-would.md",
+      "sha256": "a55e8e832cec04d1042b92b3a7ebe105baed144f822a9e24fdca9089022d4a3f",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T02:25:07.000Z",
+      "id": "2138461419192582610",
+      "path": "content/2026-12-31_x_it-s-usually-cpu-that-runs-out-first.md",
+      "sha256": "63a6215a3176661c7b71860d5aa662b52ab1c61b3fc04901c2472a5115df52d6",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T01:01:29.000Z",
+      "id": "2138440371462148273",
+      "path": "content/2026-12-31_x_local-dev-doesnt-work-they-said-you-must.md",
+      "sha256": "0db905d00f409be74c56eb3f8195abf5e4237f633ca9ef7dcae291ed327fef98",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T02:23:24.000Z",
+      "id": "2138460987699396776",
+      "path": "content/2026-12-31_x_running-jobs-in-ci-is-fine-i-just.md",
+      "sha256": "23b79797d0e9e9b9040852bc95bfe89d5b160f815e31e3d80210f112a515043d",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T01:44:47.000Z",
+      "id": "2138451267307630935",
+      "path": "content/2026-12-31_x_untitled.md",
+      "sha256": "c0f5574787d24d47ec2c13be912e8ca4cd05c380de653333a069e1514251409b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T01:44:55.000Z",
+      "id": "2138451301558321472",
+      "path": "content/2026-12-31_x_untitled_58321472.md",
+      "sha256": "91c818b41e8421a78ea3a952fd19b7f614313f1d2fb134899cf9fc173c4b0b86",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T01:44:28.000Z",
+      "id": "2138451186995114487",
+      "path": "content/2026-12-31_x_working.md",
+      "sha256": "069e37016e993c9845d923f2bb0edb11c1d4fc547c67cb40e514e0ea1bfae7d3",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T01:58:51.000Z",
+      "id": "2138454806499041299",
+      "path": "content/2026-12-31_x_yes-the-download-page-already-explained-this-is.md",
+      "sha256": "a7c5c5df473f818658ae5754d1112933ff2415095dc30a68bd25cef732a3bc2e",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-30T10:53:18Z",
+  "updated_at": "2026-12-31T10:56:53Z",
   "version": 1
 }
