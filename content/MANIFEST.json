@@ -20812,10 +20812,38 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-31T18:53:15.000Z",
+      "id": "2138710089863442444",
+      "path": "content/2026-12-31_x_are-you-sure-a-few-credible-people-actually.md",
+      "sha256": "4313eb6ccdd5e6f147c906e683acd69d23455a9f8b5790ab10c6848efeddbed9",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T18:05:00.000Z",
+      "id": "2138697947856462138",
+      "path": "content/2026-12-31_x_at-the-end-of-such-a-magical-year.md",
+      "sha256": "346659875180711d5da83bf7e3e41aeb848e19156675dac9019fb6525c295902",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T21:54:04.000Z",
+      "id": "2138755594081435906",
+      "path": "content/2026-12-31_x_dont-let-that-scare-you-away-though-you.md",
+      "sha256": "c0f0c1536d145ff33cc9f6be1bf93ab06f02a3390d373708660d9a1eb0bfbafe",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-31T04:17:44.000Z",
       "id": "2138489761111343146",
       "path": "content/2026-12-31_x_for-ci-search-for-runner-up-its-my.md",
       "sha256": "13bbf7ddef2c90e2bf6e68d7325ee2fd97238ef99390f92dae9859fcdc3367e5",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T21:18:03.000Z",
+      "id": "2138746532459642936",
+      "path": "content/2026-12-31_x_grok-5-is-here-cant-wait-to-try.md",
+      "sha256": "64169634f380adc2f83393234b31ff4c7daf510c60d2784c418d93679164a225",
       "source": "x"
     },
     {
@@ -20830,6 +20858,20 @@
       "id": "2138451473453474094",
       "path": "content/2026-12-31_x_i-believe-the-majority-can-use-the-same.md",
       "sha256": "0cd2d26ce4d209b9a717b9a426ff77f28a61ba66589fd73385c8750641c81d3b",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T18:28:14.000Z",
+      "id": "2138703792623538663",
+      "path": "content/2026-12-31_x_i-review-almost-every-change-but-most-often.md",
+      "sha256": "b9caca7619c847fe392014be68d8939a3c17ce9d9902947e56ea26c4503b78cd",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T19:48:59.000Z",
+      "id": "2138724116022902973",
+      "path": "content/2026-12-31_x_if-you-have-a-setup-that-works-well.md",
+      "sha256": "fa68055e77f5a818edb45aaa912eafa9e5bfec710751b309669e7eb76977bbb6",
       "source": "x"
     },
     {
@@ -20875,6 +20917,20 @@
       "source": "x"
     },
     {
+      "created_at": "2026-12-31T19:06:07.000Z",
+      "id": "2138713327778099490",
+      "path": "content/2026-12-31_x_will-plan-it.md",
+      "sha256": "6f3aaa5f9d7d9a8009ab2400701ebae39307f65b23c14e4cc982add752f2f0fc",
+      "source": "x"
+    },
+    {
+      "created_at": "2026-12-31T18:33:04.000Z",
+      "id": "2138705009818878121",
+      "path": "content/2026-12-31_x_working-on-one-it-s-a-bit-tricky.md",
+      "sha256": "b011abf0c87f5a115ce7244adef500442e6edab2311e3c69f142bba97b68e811",
+      "source": "x"
+    },
+    {
       "created_at": "2026-12-31T01:44:28.000Z",
       "id": "2138451186995114487",
       "path": "content/2026-12-31_x_working.md",
@@ -20887,8 +20943,43 @@
       "path": "content/2026-12-31_x_yes-the-download-page-already-explained-this-is.md",
       "sha256": "a7c5c5df473f818658ae5754d1112933ff2415095dc30a68bd25cef732a3bc2e",
       "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T07:27:46.000Z",
+      "id": "2138899970950656048",
+      "path": "content/2027-01-01_x_a-lot-of-work-done-indeed.md",
+      "sha256": "5e84c1463e78ff5c977aa0490bc66ed324beea2e52eaf5ec310d0de06cda1795",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T03:40:52.000Z",
+      "id": "2138842867946930593",
+      "path": "content/2027-01-01_x_antigravity-is-supported-as-crewmates-in-infinitary-the.md",
+      "sha256": "8ad26ce9a2cf29011124da723663c5eccfc82f7dc66c86cc76ab8fdc630fbb50",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T10:39:51.000Z",
+      "id": "2138948309683433621",
+      "path": "content/2027-01-01_x_converting-a-lot-of-tools-to-axis-and.md",
+      "sha256": "68c27f53de7de82dcdffce28d9c174b36d2951fbd795803f0795c493cb9959e5",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T00:22:16.000Z",
+      "id": "2138792890923098522",
+      "path": "content/2027-01-01_x_some-major-updates-to-close-out-the-year.md",
+      "sha256": "591e504e59fd38af9c1293450c6e31febbf35c7acb1b482300ae7395b415f38c",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T04:52:51.000Z",
+      "id": "2138860985066877286",
+      "path": "content/2027-01-01_x_untitled.md",
+      "sha256": "9794f6462ad7c8d2afbfa491bcd81437755b8e30b5f61d5df5ae7a2dadfb738e",
+      "source": "x"
     }
   ],
-  "updated_at": "2026-12-31T10:56:53Z",
+  "updated_at": "2027-01-01T10:56:01Z",
   "version": 1
 }

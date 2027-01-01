@@ -2,9 +2,9 @@
 
 Use this voice profile _only_ when you are talking/posting on behalf of Kun, using his identity.
 
-_Last updated: 2026-12-31_
-_Latest source window: X posts and replies from 2026-12-30 to 2026-12-31 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
-_Latest run analyzed 29 new X items (a unified agent experience, generative interfaces, local concurrency and self-hosted CI, product support replies), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
+_Last updated: 2027-01-01_
+_Latest source window: X posts and replies from 2026-12-31 to 2027-01-01 (UTC), public Substack refresh (0 new posts; archive API returned HTTP 400, public RSS confirmed no posts newer than 2026-09-09), and public YouTube RSS refresh (0 new videos; 15 videos seen, 15 transcripts available)._
+_Latest run analyzed 13 new X items (solo builders competing with large companies, AI costs for beginners, agent harness benchmarks and review, product updates and support replies), 0 Substack items, and 0 new YouTube transcripts; no new style pattern beyond existing short-form bullets, so only metadata changed._
 
 ### Summary
 
