@@ -20945,6 +20945,20 @@
       "source": "x"
     },
     {
+      "created_at": "2027-01-01T21:42:38.000Z",
+      "id": "2139115103547166870",
+      "path": "content/2027-01-01_x_1-better-harnesses-can-help-users-run-more.md",
+      "sha256": "31211f539c4d61be0d04f5cca58224cd3867bb139807983cb0d11baedde72f4d",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T21:00:48.000Z",
+      "id": "2139104579002446326",
+      "path": "content/2027-01-01_x_2026-allowed-many-people-to-make-software-2027.md",
+      "sha256": "82edc82be5d081162e410cc120cfda6c48dcfa6a411236db15a4bb5f93480fab",
+      "source": "x"
+    },
+    {
       "created_at": "2027-01-01T07:27:46.000Z",
       "id": "2138899970950656048",
       "path": "content/2027-01-01_x_a-lot-of-work-done-indeed.md",
@@ -20966,10 +20980,52 @@
       "source": "x"
     },
     {
+      "created_at": "2027-01-01T23:49:27.000Z",
+      "id": "2139147020514529715",
+      "path": "content/2027-01-01_x_haha-that-would-be-a-pretty-good-outcome.md",
+      "sha256": "f104146e53536cde59fabad9ca3100c2318966c395253137b6b17f246f21188f",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T22:29:54.000Z",
+      "id": "2139127000006812069",
+      "path": "content/2027-01-01_x_how-many-other-harnesses-have-you-meaningfully-evaluated.md",
+      "sha256": "770b99c78f0a50d9cba53aa4bb9df89ce7fb3bc58cdddfb138dccb4b8cb31515",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T20:13:56.000Z",
+      "id": "2139092782627385356",
+      "path": "content/2027-01-01_x_i-self-host-my-ci-workload-i-did.md",
+      "sha256": "6b7aa1b942d28ce7f2abf1b400a01f1a4575043172cf48913a1841e9f34dcdb3",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T21:02:02.000Z",
+      "id": "2139104887661330941",
+      "path": "content/2027-01-01_x_rt-best-software-sdlc-experience-i-ve-ever.md",
+      "sha256": "5c503c9f66d0ee2e5d9b0b1ef6681ef68818da7c63d9cb27f42ea7d2054e53da",
+      "source": "x"
+    },
+    {
       "created_at": "2027-01-01T00:22:16.000Z",
       "id": "2138792890923098522",
       "path": "content/2027-01-01_x_some-major-updates-to-close-out-the-year.md",
       "sha256": "591e504e59fd38af9c1293450c6e31febbf35c7acb1b482300ae7395b415f38c",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T23:07:48.000Z",
+      "id": "2139136538965651670",
+      "path": "content/2027-01-01_x_thats-a-pretty-good-explanation.md",
+      "sha256": "b6465bf6b85012fcedd82e702dc006243d925bacebb7e92034fa481b9bcb9b50",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T20:11:19.000Z",
+      "id": "2139092125610618911",
+      "path": "content/2027-01-01_x_the-labs-are-so-behind-in-the-application.md",
+      "sha256": "e9f79ad1211d0f7a7f6fac7abe8e32d48a550782151213a49d843ee2e4678482",
       "source": "x"
     },
     {
@@ -20978,8 +21034,36 @@
       "path": "content/2027-01-01_x_untitled.md",
       "sha256": "9794f6462ad7c8d2afbfa491bcd81437755b8e30b5f61d5df5ae7a2dadfb738e",
       "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T19:45:09.000Z",
+      "id": "2139085537332068730",
+      "path": "content/2027-01-01_x_untitled_32068730.md",
+      "sha256": "f589f2629e6a46774ebe416082e1321690786b8892156abdac22cc4f0ab8fe91",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-01T23:17:54.000Z",
+      "id": "2139139079619174546",
+      "path": "content/2027-01-01_x_you-mean-apple-maps.md",
+      "sha256": "a17a3db91308f3e634b2da2b43ddd7a2b03b0dcf4318d55492ead95d49ff29c9",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-02T08:26:40.000Z",
+      "id": "2139277181436248304",
+      "path": "content/2027-01-02_x_i-tend-to-agree-the-current-defaults-were.md",
+      "sha256": "06dbc7ac75c259b30ae40d0c3e92815fe57924dea9cedc9027361636166e4731",
+      "source": "x"
+    },
+    {
+      "created_at": "2027-01-02T08:23:21.000Z",
+      "id": "2139276345679241329",
+      "path": "content/2027-01-02_x_untitled.md",
+      "sha256": "972c3c96b4aff4dadd0ec25d53f9a00f3d966a313556fcaf47a4684d13c0b454",
+      "source": "x"
     }
   ],
-  "updated_at": "2027-01-01T10:56:01Z",
+  "updated_at": "2027-01-02T10:51:59Z",
   "version": 1
 }
